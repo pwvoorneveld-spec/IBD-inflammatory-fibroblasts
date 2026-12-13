@@ -1,0 +1,79 @@
+signature,rank,gene,construction,source_and_outcome_use
+S1,1,IL11,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,2,IL13RA2,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,3,TNFRSF11B,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,4,PDPN,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,5,FAP,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,6,IL24,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,7,CXCL6,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,8,IL1R1,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,9,MMP3,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S1,10,TNFAIP6,10-gene v1 mechanism set; note in gene_sets.json says literature-informed and fixed 2026-11-22,Project gene set; no single source paper or gene-by-gene selection rule documented
+S2,1,MMP3,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,2,IL11,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,3,MMP1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,4,MMP13,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,5,PTPRN,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,6,TNFRSF11B,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,7,WNT2,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,8,IL24,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,9,IL13RA2,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,10,FMO1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,11,CXCL6,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,12,CHI3L1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,13,THBS2,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,14,GAS1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,15,COL10A1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,16,SBSN,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,17,DAB1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,18,STEAP1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,19,FDCSP,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,20,ACKR4,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,21,AOX1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,22,AC093772.1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,23,CEMIP,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,24,COL7A1,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S2,25,CRABP2,First 25 ranked inflammatory-fibroblast markers,GSE214695 (Garrido-Trigo et al. 2023); no treatment outcomes
+S3,1,MMP3,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,2,IL11,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,3,MMP1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,4,MMP13,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,5,TNFRSF11B,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,6,WNT2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,7,IL24,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,8,IL13RA2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,9,CXCL6,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,10,CHI3L1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,11,THBS2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,12,GAS1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,13,SBSN,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,14,DAB1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,15,STEAP1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,16,AOX1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,17,CEMIP,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,18,COL7A1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,19,COL8A1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,20,POPDC3,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,21,WNT5A,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,22,CHI3L2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,23,WISP1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,24,SHC3,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,25,UCN2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,26,MASP1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,27,STEAP2,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,28,PTGES,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,29,TNC,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,30,COL12A1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,31,TWIST1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+S3,32,CYP26B1,Markers with item-rest r >= 0.5 in baseline UC of each RCT,"Trial baseline expression in UNIFI, PURSUIT, ACT1; selection code does not use outcomes"
+IL11,1,IL11,Single marker gene,Literature marker; no multi-gene signature construction
+Arijs-5,1,TNFRSF11B,Five infliximab non-responder-associated genes used in the project definition,Arijs et al. 2009; published outcome-associated source genes
+Arijs-5,2,STC1,Five infliximab non-responder-associated genes used in the project definition,Arijs et al. 2009; published outcome-associated source genes
+Arijs-5,3,PTGS2,Five infliximab non-responder-associated genes used in the project definition,Arijs et al. 2009; published outcome-associated source genes
+Arijs-5,4,IL13RA2,Five infliximab non-responder-associated genes used in the project definition,Arijs et al. 2009; published outcome-associated source genes
+Arijs-5,5,IL11,Five infliximab non-responder-associated genes used in the project definition,Arijs et al. 2009; published outcome-associated source genes
+Li-5,1,IL11,Published five-gene anti-TNF response signature,Li W et al. 2026; published outcome-derived signature
+Li-5,2,PI15,Published five-gene anti-TNF response signature,Li W et al. 2026; published outcome-derived signature
+Li-5,3,IL13RA2,Published five-gene anti-TNF response signature,Li W et al. 2026; published outcome-derived signature
+Li-5,4,TWIST1,Published five-gene anti-TNF response signature,Li W et al. 2026; published outcome-derived signature
+Li-5,5,TNFRSF11B,Published five-gene anti-TNF response signature,Li W et al. 2026; published outcome-derived signature

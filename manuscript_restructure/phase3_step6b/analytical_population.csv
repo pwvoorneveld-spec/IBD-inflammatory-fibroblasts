@@ -1,0 +1,5 @@
+combination,cohort,endpoint,drug_label,n,events,n_drug,events_drug,n_placebo,events_placebo
+UNIFI_mucosal_healing,UNIFI,"Mucosal healing, week 8",Ustekinumab,542,83,358,56,184,27
+UNIFI_clinical_remission,UNIFI,"Clinical remission, week 8",Ustekinumab,550,63,364,49,186,14
+PURSUIT_clinical_response,PURSUIT,"Clinical response, week 6",Golimumab,87,43,59,32,28,11
+ACT1_clinical_response,ACT1,"Clinical response, week 8",Infliximab,44,29,31,24,13,5

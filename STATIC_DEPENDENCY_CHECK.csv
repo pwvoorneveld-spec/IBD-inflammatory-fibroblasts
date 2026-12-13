@@ -1,0 +1,245 @@
+script,line,operation,input_expression,static_status,staged_basename_candidates
+manuscript_restructure/figures/build_Figure_5_combined.py,9,read_csv,P / p,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/figures/build_Figure_6_final.py,20,read_csv,root / paths[n],Dynamic path or non-file expression; inspect code,
+manuscript_restructure/figures/build_Figure_7.py,9,read_csv,input_dir / f,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step2/build_signature_validation.py,406,read_csv,ROOT / 'data/reference/sc_ref_signature.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2/build_signature_validation.py,730,read_csv,ROOT / 'data/scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2/build_signature_validation.py,732,read_csv,ROOT / 'data/cell_scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2/build_signature_validation.py,249,read_csv,io.StringIO(''.join(annotation_lines)),Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step2/build_signature_validation.py,746,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2/build_signature_validation.py,245,open,path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step2/build_signature_validation.py,415,read_csv,ROOT / 'data/reference/sc_ref_groups.csv',Staged basename; inspect the original path expression,data/reference/sc_ref_groups.csv
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,86,read_csv,ROOT / 'data/scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,191,read_excel,SOURCE_TABLES / 'Friedrich_2021_MOESM3_WGCNA_modules.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,213,read_excel,SOURCE_TABLES / 'Thomas_2024_MOESM9_baseline_response.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,579,read_csv,prior_path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,631,read_csv,ROOT / 'data/reference/sc_ref_signature.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,674,read_csv,SOURCE_TABLES / 'GSE14580_sample_metadata.tsv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,98,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,85,read_csv,ROOT / 'data/scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,638,read_csv,ROOT / 'data/reference/sc_ref_groups.csv',Staged basename; inspect the original path expression,data/reference/sc_ref_groups.csv
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,207,read_excel,li_workbook,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step2c/build_step2c_figure.py,120,read_csv,STEP2B / 'signature_source_manifest.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/signature_source_manifest.csv
+manuscript_restructure/phase1_step2c/build_step2c_figure.py,122,read_csv,STEP2B / 'extended_gene_overlap.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_gene_overlap.csv
+manuscript_restructure/phase1_step2c/build_step2c_figure.py,123,read_csv,STEP2B / 'extended_celltype_specificity.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_celltype_specificity.csv
+manuscript_restructure/phase1_step2c/build_step2c_figure.py,124,read_csv,STEP2B / 'extended_score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_score_correlations.csv
+manuscript_restructure/phase1_step3/build_step3_analysis.py,53,read_csv,SIGNATURES_CSV,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase1_step3/build_step3_analysis.py,154,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase1_step3/build_step3_analysis.py,155,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4/build_step4_unadjusted.py,66,read_csv,STEP2C / 'Figure2_source_tables/panelA_signature_overview.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelA_signature_overview.csv
+manuscript_restructure/phase2_step4/build_step4_unadjusted.py,74,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step4/build_step4_unadjusted.py,110,read_csv,STEP2D / 'existing_cohort_outcome_counts.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2d/existing_cohort_outcome_counts.csv
+manuscript_restructure/phase2_step4/build_step4_unadjusted.py,83,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4/build_step4_unadjusted.py,84,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,64,read_csv,ROOT / 'data/UNIFI_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,209,read_csv,ROOT / 'data/UNIFI_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,210,read_csv,ROOT / 'data/UNIFI_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,261,read_csv,ROOT / 'results/standard_models_v1/models_long.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,265,read_csv,ROOT / 'results/interaction_models_all.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,269,read_csv,ROOT / 'manuscript_restructure/phase2_step4/unadjusted_arm_associations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step4/unadjusted_arm_associations.csv
+manuscript_restructure/phase2_step4b/verify_step4b.py,197,open,ROOT / 'scripts/gene_sets.json',Staged basename; inspect the original path expression,scripts/gene_sets.json
+manuscript_restructure/phase2_step4b/verify_step4b.py,38,open,path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase2_step4b/verify_step4b.py,63,read_csv,ROOT / 'raw/GSE206285_additional_sample_metadata.tsv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,229,open,ROOT / 'scripts/03_models.py',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step4b/verify_step4b.py,200,read_csv,ROOT / 'manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,86,read_csv,STEP2C / 'Figure2_source_tables/panelA_signature_overview.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelA_signature_overview.csv
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,96,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,287,read_csv,STEP4 / 'unadjusted_arm_associations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step4/unadjusted_arm_associations.csv
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,325,read_csv,ROOT / 'results/standard_models_v1/models_long.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,107,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5a/build_step5a_interactions.py,108,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5b/build_step5b_adjustment.py,37,read_csv,STEP2C / 'Figure2_source_tables/panelA_signature_overview.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelA_signature_overview.csv
+manuscript_restructure/phase2_step5b/build_step5b_adjustment.py,43,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step5b/build_step5b_adjustment.py,47,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5b/build_step5b_adjustment.py,48,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5c/build_step5c_inflammation.py,31,read_csv,STEP2C / 'Figure2_source_tables/panelA_signature_overview.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelA_signature_overview.csv
+manuscript_restructure/phase2_step5c/build_step5c_inflammation.py,36,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step5c/build_step5c_inflammation.py,40,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5c/build_step5c_inflammation.py,41,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5c_supplementary/build_supplementary.py,118,read_csv,ROOT / 'results/interaction_models_all.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5c_supplementary/build_supplementary.py,12,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5c_supplementary/build_supplementary.py,8,open,ROOT / 'manuscript_restructure/phase2_step5c/build_step5c_inflammation.py',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c/build_step5c_inflammation.py
+manuscript_restructure/phase2_step5d/build_step5d.py,90,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase2_step5d/build_step5d.py,213,read_csv,STEP5C / 'M0_M4_complete_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c/M0_M4_complete_results.csv
+manuscript_restructure/phase2_step5d/build_step5d.py,214,read_csv,STEP5A / 'M0_interaction_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5a/M0_interaction_results.csv
+manuscript_restructure/phase2_step5d/build_step5d.py,122,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase2_step5d/build_step5d.py,123,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,78,read_csv,RESULTS / 'interaction_models_all.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,110,read_csv,STEP2B / 'verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,304,read_csv,RESULTS / 'gene_set_coverage.csv',Staged basename; inspect the original path expression,results/gene_set_coverage.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,306,read_csv,DATA / 'scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,313,read_csv,STEP2B / 'extended_score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_score_correlations.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,314,read_csv,OUT.parent / 'phase1_step3/nonoverlap_severity_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step3/nonoverlap_severity_correlations.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,318,read_csv,RESULTS / 'jak_stat_v1/agentA/r1_H1_partial_correlations.csv',Staged basename; inspect the original path expression,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,309,read_csv,DATA / name,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,322,read_csv,DATA / f'{cohort}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,536,read_csv,OUT / 'signature_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/signature_correlations.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,112,read_csv,STEP2B / 'literature_signature_inventory.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/literature_signature_inventory.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,153,read_csv,RESULTS / 'signature_benchmark_v1/top3_vs_S1.csv',Staged basename; inspect the original path expression,results/signature_benchmark_v1/top3_vs_S1.csv
+manuscript_restructure/phase3_step6a/build_step6a_inventory.py,329,read_csv,DATA / f'{cohort}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step6b/build_step6b.py,26,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase3_step6b/build_step6b.py,41,read_csv,OUT / 'approved_signature_inventory.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6b/approved_signature_inventory.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,42,read_csv,STEP6A / 'verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,167,read_csv,MR / 'phase2_step5c/M0_M4_complete_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c/M0_M4_complete_results.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,312,read_csv,OUT / 'comparative_outcome_models.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6b/comparative_outcome_models.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,98,read_csv,MR / 'phase2_step5d/analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,99,read_csv,STEP6A / 'platform_coverage.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase1_step2/platform_coverage.csv | manuscript_restructure/phase3_step6a/platform_coverage.csv
+manuscript_restructure/phase3_step6b/build_step6b.py,166,read_csv,MR / 'phase2_step5a/M0_interaction_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5a/M0_interaction_results.csv
+manuscript_restructure/phase3_step7a/build_step7a.py,40,read_csv,ROOT / f'data/{cohort}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step7a/build_step7a.py,74,read_csv,STEP6A / 'verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase3_step7a/build_step7a.py,186,read_csv,OUT / 'scatterplot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step7a/build_step7a.py,187,read_csv,OUT / 'existing_score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step7a/existing_score_correlations.csv
+manuscript_restructure/phase3_step7a/build_step7a.py,44,read_csv,ROOT / f'data/{cohort}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step7a/build_step7a.py,80,read_csv,STEP6A / 'platform_coverage.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase1_step2/platform_coverage.csv | manuscript_restructure/phase3_step6a/platform_coverage.csv
+manuscript_restructure/phase3_step7a/build_step7a.py,81,read_csv,STEP6A / 'signature_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/signature_correlations.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,26,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase3_step7b/build_step7b.py,41,read_csv,STEP6B / 'comparative_outcome_models.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6b/comparative_outcome_models.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,52,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,248,read_csv,OUT / 'joint_vs_separate_estimates.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step7b/joint_vs_separate_estimates.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,352,read_csv,OUT / 'joint_vs_separate_estimates.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step7b/joint_vs_separate_estimates.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,60,read_csv,STEP7A / 'scatterplot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase3_step7b/build_step7b.py,180,read_csv,STEP6B / 'analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,244,read_csv,STEP6B / 'comparative_outcome_models.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6b/comparative_outcome_models.csv
+manuscript_restructure/phase3_step7b/build_step7b.py,245,read_csv,OUT / 'separate_model_reference.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step7b/separate_model_reference.csv
+manuscript_restructure/phase4_step8a/build_step8a.py,18,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase4_step8a/build_step8a.py,120,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase4_step8a/build_step8a.py,130,read_csv,MR / 'phase3_step6a/platform_coverage.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase1_step2/platform_coverage.csv | manuscript_restructure/phase3_step6a/platform_coverage.csv
+manuscript_restructure/phase4_step8a/build_step8a.py,150,read_csv,ROOT / 'results/fibroblast_characteristics_v1/score_associations.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,162,read_csv,ROOT / 'results/unifi_prior_tnf.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,45,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,246,read_csv,OUT / 'baseline_plot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,247,read_csv,OUT / 'baseline_score_distributions.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase4_step8a/baseline_score_distributions.csv
+manuscript_restructure/phase4_step8a/build_step8a.py,140,read_csv,ROOT / 'data/scores.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,134,read_csv,MR / 'phase3_step7a/scatterplot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8a/build_step8a.py,53,read_csv,ROOT / source,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase4_step8b/build_step8b.py,21,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase4_step8b/build_step8b.py,34,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase4_step8b/build_step8b.py,259,read_csv,OUT / 'stratified_m0_estimates.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase4_step8b/stratified_m0_estimates.csv
+manuscript_restructure/phase4_step8b/build_step8b.py,33,read_csv,STEP8A / 'baseline_plot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step8b/build_step8b.py,58,read_csv,STEP8A / 'outcome_availability.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase4_step8a/outcome_availability.csv
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,11,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,77,read_csv,MR / 'phase1_step2b/source_tables/GSE14580_sample_metadata.tsv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,161,read_csv,ROOT / src,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,287,read_csv,ROOT / 'results/longitudinal_change.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,300,read_csv,ROOT / 'results/certifi_longitudinal_v1/pairs.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,306,read_csv,ROOT / 'results/adalimumab_longitudinal.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9a/build_step9a_inventory.py,282,read_csv,ROOT / f'data/{cohort}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9b/build_step9b.py,20,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase4_step9b/build_step9b.py,119,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9b/build_step9b.py,120,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9b/build_step9b.py,236,read_csv,MR / 'phase4_step9a/paired_sample_inventory.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9b/build_step9b.py,237,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase4_step9b/build_step9b.py,238,read_csv,MR / 'phase3_step6a/platform_coverage.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase1_step2/platform_coverage.csv | manuscript_restructure/phase3_step6a/platform_coverage.csv
+manuscript_restructure/phase4_step9b/build_step9b.py,244,read_csv,MR / 'phase3_step7a/scatterplot_source_data.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9c/build_step9c.py,18,run_path,str(MR / 'phase4_step9b/build_step9b.py'),Staged basename; inspect the original path expression,manuscript_restructure/phase4_step9b/build_step9b.py
+manuscript_restructure/phase4_step9c/build_step9c.py,45,read_excel,path / 'GSE245890_Normalized_counts.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9c/build_step9c.py,136,read_csv,MR / 'phase4_step9a/paired_sample_inventory.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase4_step9c/build_step9c.py,137,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase4_step9c/build_step9c.py,368,read_csv,OUT / f'{name}.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase5_step10/build_step10.py,25,run_path,str(MR / 'technical_audit/run_technical_audit.py'),Staged basename; inspect the original path expression,manuscript_restructure/technical_audit/run_technical_audit.py
+manuscript_restructure/phase5_step10/build_step10.py,40,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase5_step10/build_step10.py,207,read_csv,MR / 'phase3_step6b/comparative_outcome_models.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6b/comparative_outcome_models.csv
+manuscript_restructure/phase5_step10/build_step10.py,59,read_csv,ROOT / f'data/{cohort}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase5_step10/build_step10.py,341,read_csv,OUT / 'gene_outcome_estimates.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase5_step10/gene_outcome_estimates.csv
+manuscript_restructure/phase5_step10/build_step10.py,162,read_csv,MR / 'phase3_step6b/analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/phase5_step10/build_step10.py,62,read_csv,ROOT / f'data/{cohort}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase5_step10/build_step10.py,168,read_csv,ROOT / f'data/{cohort}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,42,read_excel,RAW / 'supp_table1.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,185,read_csv,MR / 'phase3_step6a/verified_gene_membership.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase3_step6a/verified_gene_membership.csv
+manuscript_restructure/phase6_step11a/build_step11a2.py,255,read_csv,MR / 'phase4_step9a/paired_sample_inventory.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,83,File,path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase6_step11a/build_step11a2.py,191,File,whole,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase6_step11a/build_step11a2.py,191,File,stromal,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase6_step11a/build_step11a2.py,294,read_csv,path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/phase6_step11a/build_step11a2.py,296,read_csv,ROOT / f'data/oxford_posthoc/{file_kind}_pseudobulk.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,495,read_csv,OUT / f'{name}.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,40,read_csv,ROOT / 'data/oxford/samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,41,read_excel,RAW / 'supp_table1.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,132,read_csv,HIST / 'pb_taurus.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,133,read_csv,HIST / 'det_taurus.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,288,read_csv,directory / 'genes_used_POSTHOC.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,289,read_csv,directory / 'flow_POSTHOC.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/phase6_step11a/build_step11a2.py,253,read_csv,ROOT / 'results/adalimumab_longitudinal.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/supplementary_tables/build_supplementary_gene_tables.py,145,open,'w',Dynamic path or non-file expression; inspect code,
+manuscript_restructure/supplementary_tables/build_supplementary_gene_tables.py,412,ZipFile,OUT / (name + '.xlsx'),"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/supplementary_tables/build_supplementary_gene_tables.py,79,open,PROJECT / path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/supplementary_tables_final/build_supplementary_workbook.py,346,load_workbook,OUT / 'Supplementary_tables.xlsx',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/supplementary_tables_final/build_supplementary_workbook.py,246,open,'w',Dynamic path or non-file expression; inspect code,
+manuscript_restructure/supplementary_tables_final/build_supplementary_workbook.py,396,ZipFile,archive,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/supplementary_tables_final/build_supplementary_workbook.py,399,ZipFile,archive,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/technical_audit/run_technical_audit.py,106,read_csv,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/run_technical_audit.py,107,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/run_technical_audit.py,297,read_csv,MR / 'phase2_step4/analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,298,read_csv,MR / 'phase2_step5c/analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,299,read_csv,MR / 'phase2_step5d/analytical_population.csv',Multiple staged basename matches; confirm expression at runtime,manuscript_restructure/phase2_step4/analytical_population.csv | manuscript_restructure/phase2_step5c/analytical_population.csv | manuscript_restructure/phase2_step5d/analytical_population.csv | manuscript_restructure/phase3_step6b/analytical_population.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,317,read_csv,MR / 'phase1_step2b/verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,380,read_csv,MR / 'phase1_step2/overlap_and_score_concordance.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2/overlap_and_score_concordance.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,381,read_csv,MR / 'phase1_step2b/extended_score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_score_correlations.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,382,read_csv,MR / 'phase1_step2c/Figure2_source_tables/panelE_shared_gene_sensitivity.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelE_shared_gene_sensitivity.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,435,read_csv,MR / 'phase1_step3/signature_severity_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step3/signature_severity_correlations.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,436,read_csv,MR / 'phase1_step3/nonoverlap_severity_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step3/nonoverlap_severity_correlations.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,437,read_csv,MR / 'phase1_step3/severity_nested_models.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step3/severity_nested_models.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,495,read_csv,MR / 'phase2_step4/unadjusted_arm_associations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step4/unadjusted_arm_associations.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,534,read_csv,MR / 'phase2_step5a/M0_interaction_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5a/M0_interaction_results.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,583,read_csv,MR / 'phase2_step5b/M1_M2_adjusted_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5b/M1_M2_adjusted_results.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,584,read_csv,MR / 'phase2_step5c/M0_M4_complete_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c/M0_M4_complete_results.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,671,read_csv,MR / 'phase2_step5c_supplementary/targeted_models_ABCD.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c_supplementary/targeted_models_ABCD.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,672,read_csv,MR / 'phase2_step5c_supplementary/score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c_supplementary/score_correlations.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,725,read_csv,MR / 'phase2_step5d/coefficient_concordance.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/coefficient_concordance.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,726,read_csv,MR / 'phase2_step5d/validation_checks.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/validation_checks.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,727,read_csv,MR / 'phase2_step5d/percentile_summary.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/percentile_summary.csv
+manuscript_restructure/technical_audit/run_technical_audit.py,40,open,path,Dynamic path or non-file expression; inspect code,
+manuscript_restructure/technical_audit/run_technical_audit.py,174,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/run_technical_audit.py,175,open,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/run_technical_audit.py,195,read_csv,ROOT / f'raw/{add_file}',Dynamic path or non-file expression; inspect code,
+manuscript_restructure/technical_audit/test_audit_suite.py,37,read_csv,MR / 'phase1_step2b/verified_signature_gene_lists.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/verified_signature_gene_lists.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,84,read_csv,ROOT / 'data/UNIFI_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/test_audit_suite.py,96,read_csv,ROOT / 'data/PURSUIT_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/test_audit_suite.py,105,read_csv,ROOT / 'data/ACT1_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/test_audit_suite.py,142,read_csv,MR / 'phase1_step3/signature_severity_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step3/signature_severity_correlations.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,173,read_csv,MR / 'phase2_step4/unadjusted_arm_associations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step4/unadjusted_arm_associations.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,174,read_csv,MR / 'phase2_step5a/M0_interaction_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5a/M0_interaction_results.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,210,read_csv,MR / 'phase2_step5b/M1_M2_adjusted_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5b/M1_M2_adjusted_results.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,211,read_csv,MR / 'phase2_step5c/M0_M4_complete_results.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c/M0_M4_complete_results.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,248,read_csv,MR / 'phase2_step5d/coefficient_concordance.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/coefficient_concordance.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,249,read_csv,MR / 'phase2_step5d/validation_checks.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/validation_checks.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,250,read_csv,MR / 'phase2_step5d/percentile_summary.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5d/percentile_summary.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,276,read_csv,MR / 'phase1_step2/overlap_and_score_concordance.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2/overlap_and_score_concordance.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,277,read_csv,MR / 'phase1_step2b/extended_score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2b/extended_score_correlations.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,278,read_csv,MR / 'phase1_step2c/Figure2_source_tables/panelE_shared_gene_sensitivity.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase1_step2c/Figure2_source_tables/panelE_shared_gene_sensitivity.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,297,read_csv,MR / 'phase2_step5c_supplementary/targeted_models_ABCD.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c_supplementary/targeted_models_ABCD.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,298,read_csv,MR / 'phase2_step5c_supplementary/score_correlations.csv',Staged basename; inspect the original path expression,manuscript_restructure/phase2_step5c_supplementary/score_correlations.csv
+manuscript_restructure/technical_audit/test_audit_suite.py,61,read_csv,ROOT / f'data/{trial}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+manuscript_restructure/technical_audit/test_audit_suite.py,62,open,ROOT / f'data/{trial}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/01_load.py,34,read_csv,StringIO(''.join(lines)),Dynamic path or non-file expression; inspect code,
+scripts/01_load.py,7,open,path,Dynamic path or non-file expression; inspect code,
+scripts/01_load.py,31,open,path,Dynamic path or non-file expression; inspect code,
+scripts/01_load.py,58,read_csv,f'{RAW}/GSE206285_additional_sample_metadata.tsv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/02_scores.py,7,read_csv,f'{D}/{t}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/02_scores.py,7,read_csv,f'{D}/{t}_samples.csv',"Referenced name excluded, external, generated, or unresolved",
+scripts/02_scores.py,4,open,'scripts/gene_sets.json',Staged basename; inspect the original path expression,scripts/gene_sets.json
+scripts/04_singlearm.py,8,open,'scripts/gene_sets.json',Staged basename; inspect the original path expression,scripts/gene_sets.json
+scripts/04_singlearm.py,4,open,'scripts/01_load.py',Staged basename; inspect the original path expression,scripts/01_load.py
+scripts/04_singlearm.py,6,open,'scripts/03_models.py',"Referenced name excluded, external, generated, or unresolved",
+scripts/04_singlearm.py,7,open,'scripts/03_models.py',"Referenced name excluded, external, generated, or unresolved",
+scripts/07_cells.py,16,read_csv,f'{REF}/sc_ref_signature.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/07_cells.py,40,read_csv,'data/scores.csv',"Referenced name excluded, external, generated, or unresolved",
+scripts/07_cells.py,17,open,f'{REF}/sc_ref_markers.json',Staged basename; inspect the original path expression,data/reference/sc_ref_markers.json
+scripts/07_cells.py,43,read_csv,f'data/{t}_expr.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/07_cells.py,67,open,'scripts/03_models.py',"Referenced name excluded, external, generated, or unresolved",
+scripts/07_cells.py,133,open,'results/cell_qc.txt',Dynamic path or non-file expression; inspect code,
+scripts/07_cells.py,109,open,'scripts/gene_sets.json',Staged basename; inspect the original path expression,scripts/gene_sets.json
+scripts/07_cells.py,108,open,'scripts/04_singlearm.py',Staged basename; inspect the original path expression,scripts/04_singlearm.py
+scripts/07a_build_reference.py,43,read_csv,f'{SRC}/GSE214695_cell_annotation.csv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/07a_build_reference.py,48,read_csv,pre + '_features.tsv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/07a_build_reference.py,76,open,f'{OUT}/sc_ref_markers.json',Staged basename; inspect the original path expression,data/reference/sc_ref_markers.json
+scripts/07a_build_reference.py,49,read_csv,pre + '_barcodes.tsv.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,23,read_excel,f'{R}/supp_table1.xlsx',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,38,read_csv,f'{R}/UMAP_combined_objects.txt.gz',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,42,read_h5ad,f'{R}/fibperi_final.h5ad',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,18,open,'data/reference/iaf_core_markers.json',Staged basename; inspect the original path expression,data/reference/iaf_core_markers.json
+scripts/16a_prep_oxford.py,73,File,f'{R}/TAURUS_all.h5ad',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,24,read_excel,f'{R}/supp_table1.xlsx',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,25,read_excel,f'{R}/supp_table1.xlsx',"Referenced name excluded, external, generated, or unresolved",
+scripts/16a_prep_oxford.py,19,open,'scripts/gene_sets.json',Staged basename; inspect the original path expression,scripts/gene_sets.json
+scripts/16a_prep_oxford.py,33,open,f'{R}/geo_samples.txt',Dynamic path or non-file expression; inspect code,

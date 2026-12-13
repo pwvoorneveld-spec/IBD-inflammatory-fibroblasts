@@ -1,0 +1,9 @@
+file,change_type,scope
+manuscript_restructure/figures/build_Figure_5_combined.py,Input/output path configuration only,Read original numerical CSV layout from IBD_FIGURE_INPUT_DIR and write to IBD_FIGURE_OUTPUT_DIR; stop using review ZIP extraction or machine-specific staging paths. Plotting code unchanged.
+manuscript_restructure/figures/build_Figure_6_final.py,Input/output path configuration only,Read original numerical CSV layout from IBD_FIGURE_INPUT_DIR and write to IBD_FIGURE_OUTPUT_DIR; stop using review ZIP extraction or machine-specific staging paths. Plotting code unchanged.
+manuscript_restructure/figures/build_Figure_7.py,Input/output path configuration only,Read original numerical CSV layout from IBD_FIGURE_INPUT_DIR and write to IBD_FIGURE_OUTPUT_DIR; stop using review ZIP extraction or machine-specific staging paths. Plotting code unchanged.
+manuscript_restructure/technical_audit/audit_resolution_report.md,Documentation path,Replace author-machine file links with repository-relative targets.
+manuscript_restructure/technical_audit/technical_audit_report.md,Documentation path,Replace author-machine file links with repository-relative targets.
+manuscript_restructure/supplementary_tables/build_supplementary_gene_tables.py,Formatter dependency path only,Require the existing CODEX_SPREADSHEET_DEPENDENCIES setting instead of using a private home cache. Workbook content and validation logic unchanged.
+manuscript_restructure/phase1_step2b/build_step2b_inventory.py,Identical input path alias only,phase1_step2/score_correlations_long.csv → phase1_step2/overlap_and_score_concordance.csv. Existing source copies were byte-identical.
+manuscript_restructure/supplementary_tables_final/build_supplementary_workbook.py,Identical input path alias only,phase1_step2c/Figure2_source_tables/panelC_celltype_characterisation.csv → phase1_step2b/extended_celltype_specificity.csv. Existing source copies were byte-identical.

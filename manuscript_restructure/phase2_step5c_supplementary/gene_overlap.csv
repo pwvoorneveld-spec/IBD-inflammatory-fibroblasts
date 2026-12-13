@@ -1,0 +1,5 @@
+fibroblast,inflammation,n_fib,n_infl,overlap,overlap_genes
+S2,infl17,25,17,0,
+S2,infl20,25,20,3,"CHI3L1,MMP1,MMP3"
+S1,infl17,10,17,0,
+S1,infl20,10,20,1,MMP3

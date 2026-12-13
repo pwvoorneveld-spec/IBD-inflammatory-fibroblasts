@@ -1,0 +1,4 @@
+combination,cohort,endpoint,n,events,n_drug,events_drug,n_placebo,events_placebo,mayo_missing
+UNIFI_mucosal_healing,UNIFI,"Mucosal healing, week 8",542,83,358,56,184,27,0
+UNIFI_clinical_remission,UNIFI,"Clinical remission, week 8",550,63,364,49,186,14,0
+PURSUIT_clinical_response,PURSUIT,"Clinical response, week 6",87,43,59,32,28,11,0

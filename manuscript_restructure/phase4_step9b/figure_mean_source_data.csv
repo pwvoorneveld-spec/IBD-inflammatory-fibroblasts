@@ -1,0 +1,169 @@
+panel,arm,outcome,week,mean,ci_low,ci_high,n,source_scope,source_visit,source_value
+pursuit_baseline_to_week_6_s2_paired_trajectories_golimumab,Golimumab,,0,-0.05102202926603309,-0.34954767430148626,0.24750361576942007,42,By arm,W6,start_score_mean
+pursuit_baseline_to_week_6_s2_paired_trajectories_golimumab,Golimumab,,6,-0.4034806077846259,-0.7330698505740227,-0.07389136499522908,42,By arm,W6,end_score_mean
+pursuit_baseline_to_week_6_s2_paired_trajectories_placebo,Placebo,,0,0.0673037891721442,-0.3838877715919563,0.5184953499362447,23,By arm,W6,start_score_mean
+pursuit_baseline_to_week_6_s2_paired_trajectories_placebo,Placebo,,6,-0.3114888018405514,-0.7629104176538377,0.13993281397273488,23,By arm,W6,end_score_mean
+pursuit_baseline_to_week_6_s2_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm,Golimumab,,6,-0.35245857851859286,-0.5729264689084734,-0.1319906881287123,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_s2_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm,Placebo,,6,-0.37879259101269563,-0.6728286381763924,-0.08475654384899889,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_s1_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s1_change_by_arm,Golimumab,,6,-0.3437324520785034,-0.6002760630161266,-0.08718884114088021,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_s1_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s1_change_by_arm,Placebo,,6,-0.44108066521711214,-0.7864772612480327,-0.09568406918619154,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osm_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osm_change_by_arm,Golimumab,,6,-0.25818277914852855,-0.556849557108827,0.040483998811769895,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osm_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osm_change_by_arm,Placebo,,6,-0.28905580947601023,-0.6716840506174413,0.09357243166542084,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osmr_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osmr_change_by_arm,Golimumab,,6,-0.17170990878119166,-0.4432556226650356,0.09983580510265225,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osmr_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osmr_change_by_arm,Placebo,,6,-0.21263796239325963,-0.550771996559627,0.12549607177310781,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osm_axis_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osm_axis_change_by_arm,Golimumab,,6,-0.18016997630267081,-0.43619147106852174,0.07585151846318008,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_osm_axis_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_osm_axis_change_by_arm,Placebo,,6,-0.41315612163312426,-0.7268510083327695,-0.09946123493347903,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_fibroblast_identity_25_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_fibroblast_identity_25_change_by_arm,Golimumab,,6,0.6999040985164933,0.379712178106519,1.0200960189264676,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_fibroblast_identity_25_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_fibroblast_identity_25_change_by_arm,Placebo,,6,0.35551071636131837,-0.025192469829555142,0.7362139025521919,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_infl_nofib_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_infl_nofib_change_by_arm,Golimumab,,6,-0.9281345258400239,-1.3925223351822122,-0.4637467164978355,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_infl_nofib_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_infl_nofib_change_by_arm,Placebo,,6,-0.35078099339308233,-0.9818706900318112,0.2803087032456465,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_epithelial_differentiation_change_by_arm,Golimumab,,0,0.0,,,42,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_epithelial_differentiation_change_by_arm,Golimumab,,6,0.3920615689764727,0.09776029894035537,0.68636283901259,42,By arm,W6,mean_change
+pursuit_baseline_to_week_6_epithelial_differentiation_change_by_arm,Placebo,,0,0.0,,,23,By arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_epithelial_differentiation_change_by_arm,Placebo,,6,0.5490562998370492,0.08503593233356904,1.0130766673405294,23,By arm,W6,mean_change
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Golimumab,Unfavourable,0,0.0,,,18,By outcome within arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Golimumab,Unfavourable,6,-0.07558728053453656,-0.43778349720956566,0.28660893614049254,18,By outcome within arm,W6,mean_change
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Golimumab,Favourable,0,0.0,,,24,By outcome within arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Golimumab,Favourable,6,-0.560112052006635,-0.8255588917090837,-0.29466521230418635,24,By outcome within arm,W6,mean_change
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Placebo,Favourable,0,0.0,,,8,By outcome within arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Placebo,Favourable,6,-0.6836807004034192,-1.232972725880594,-0.1343886749262444,8,By outcome within arm,W6,mean_change
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Placebo,Unfavourable,0,0.0,,,15,By outcome within arm,W6,Change from own baseline
+pursuit_baseline_to_week_6_s2_change_by_arm_and_response,Placebo,Unfavourable,6,-0.2161855993376431,-0.5790061822879311,0.14663498361264493,15,By outcome within arm,W6,mean_change
+act1_baseline_to_week_8_s2_paired_trajectories_infliximab,Infliximab,,0,0.014120147759217341,-0.41541943695533723,0.4436597324737719,25,By arm,W8,start_score_mean
+act1_baseline_to_week_8_s2_paired_trajectories_infliximab,Infliximab,,8,-0.5194224352756991,-0.9627302391878109,-0.07611463136358732,25,By arm,W8,end_score_mean
+act1_baseline_to_week_8_s2_paired_trajectories_placebo,Placebo,,0,-0.12907629057666853,-1.2028343215648698,0.9446817404115329,8,By arm,W8,start_score_mean
+act1_baseline_to_week_8_s2_paired_trajectories_placebo,Placebo,,8,-0.3227430338865833,-1.4244630689309588,0.7789770011577921,8,By arm,W8,end_score_mean
+act1_baseline_to_week_8_s2_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm,Infliximab,,8,-0.5335425830349164,-0.9099786470690022,-0.1571065190008306,25,By arm,W8,mean_change
+act1_baseline_to_week_8_s2_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm,Placebo,,8,-0.19366674330991485,-0.9299124083484043,0.5425789217285746,8,By arm,W8,mean_change
+act1_baseline_to_week_8_s1_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_s1_change_by_arm,Infliximab,,8,-0.7275095159690799,-1.1486297846291913,-0.3063892473089685,25,By arm,W8,mean_change
+act1_baseline_to_week_8_s1_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_s1_change_by_arm,Placebo,,8,-0.11556206394611013,-1.0915305839315717,0.8604064560393513,8,By arm,W8,mean_change
+act1_baseline_to_week_8_osm_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osm_change_by_arm,Infliximab,,8,-0.924100333893731,-1.2480384799463615,-0.6001621878411005,25,By arm,W8,mean_change
+act1_baseline_to_week_8_osm_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osm_change_by_arm,Placebo,,8,0.3955119112875605,-1.1962327032272337,1.9872565258023547,8,By arm,W8,mean_change
+act1_baseline_to_week_8_osmr_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osmr_change_by_arm,Infliximab,,8,-0.6447467870180467,-1.0751780184166506,-0.21431555561944282,25,By arm,W8,mean_change
+act1_baseline_to_week_8_osmr_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osmr_change_by_arm,Placebo,,8,0.08466419034194234,-0.7933279274337337,0.9626563081176185,8,By arm,W8,mean_change
+act1_baseline_to_week_8_osm_axis_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osm_axis_change_by_arm,Infliximab,,8,-0.7753301870023023,-1.1250070071946887,-0.42565336680991583,25,By arm,W8,mean_change
+act1_baseline_to_week_8_osm_axis_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_osm_axis_change_by_arm,Placebo,,8,0.1605959518276318,-1.1493766151050115,1.4705685187602753,8,By arm,W8,mean_change
+act1_baseline_to_week_8_fibroblast_identity_25_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_fibroblast_identity_25_change_by_arm,Infliximab,,8,0.31352582952780095,-0.13750959700852372,0.7645612560641256,25,By arm,W8,mean_change
+act1_baseline_to_week_8_fibroblast_identity_25_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_fibroblast_identity_25_change_by_arm,Placebo,,8,-0.2621125251696369,-0.8834042433009376,0.3591791929616638,8,By arm,W8,mean_change
+act1_baseline_to_week_8_infl_nofib_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_infl_nofib_change_by_arm,Infliximab,,8,-1.3148719656778,-2.0058338565252116,-0.6239100748303883,25,By arm,W8,mean_change
+act1_baseline_to_week_8_infl_nofib_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_infl_nofib_change_by_arm,Placebo,,8,0.1371698616519486,-0.6440401905813951,0.9183799138852924,8,By arm,W8,mean_change
+act1_baseline_to_week_8_epithelial_differentiation_change_by_arm,Infliximab,,0,0.0,,,25,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_epithelial_differentiation_change_by_arm,Infliximab,,8,0.5819115452764365,0.125095861194588,1.038727229358285,25,By arm,W8,mean_change
+act1_baseline_to_week_8_epithelial_differentiation_change_by_arm,Placebo,,0,0.0,,,8,By arm,W8,Change from own baseline
+act1_baseline_to_week_8_epithelial_differentiation_change_by_arm,Placebo,,8,-0.3573867307407328,-1.3592642174637461,0.6444907559822806,8,By arm,W8,mean_change
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Infliximab,Unfavourable,0,0.0,,,7,By outcome within arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Infliximab,Unfavourable,8,-0.2664493406212866,-0.7584507199441592,0.22555203870158608,7,By outcome within arm,W8,mean_change
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Infliximab,Favourable,0,0.0,,,18,By outcome within arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Infliximab,Favourable,8,-0.6374121773068837,-1.1429432577077698,-0.13188109690599759,18,By outcome within arm,W8,mean_change
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Placebo,Favourable,0,0.0,,,3,By outcome within arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Placebo,Favourable,8,-0.6048893286549061,-3.0165540749393993,1.8067754176295874,3,By outcome within arm,W8,mean_change
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Placebo,Unfavourable,0,0.0,,,5,By outcome within arm,W8,Change from own baseline
+act1_baseline_to_week_8_s2_change_by_arm_and_response,Placebo,Unfavourable,8,0.05306680789707986,-0.9731223311449165,1.0792559469390763,5,By outcome within arm,W8,mean_change
+act1_baseline_to_week_30_s2_paired_trajectories_infliximab,Infliximab,,0,-0.13188827911436418,-0.6443530154386475,0.3805764572099192,19,By arm,W30,start_score_mean
+act1_baseline_to_week_30_s2_paired_trajectories_infliximab,Infliximab,,30,-1.1648739552747072,-1.6733823789829774,-0.656365531566437,19,By arm,W30,end_score_mean
+act1_baseline_to_week_30_s2_paired_trajectories_placebo,Placebo,,0,0.09388934786979078,-0.6811701422186194,0.8689488379582009,10,By arm,W30,start_score_mean
+act1_baseline_to_week_30_s2_paired_trajectories_placebo,Placebo,,30,-0.7059268877384489,-1.5108291224374018,0.09897534696050403,10,By arm,W30,end_score_mean
+act1_baseline_to_week_30_s2_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm,Infliximab,,30,-1.0329856761603426,-1.6334618068980662,-0.4325095454226191,19,By arm,W30,mean_change
+act1_baseline_to_week_30_s2_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm,Placebo,,30,-0.7998162356082398,-1.799085942557764,0.19945347134128444,10,By arm,W30,mean_change
+act1_baseline_to_week_30_s1_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_s1_change_by_arm,Infliximab,,30,-1.1973916920090184,-1.842690742495002,-0.5520926415230348,19,By arm,W30,mean_change
+act1_baseline_to_week_30_s1_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_s1_change_by_arm,Placebo,,30,-1.0277213258241553,-2.0151452174999105,-0.040297434148400035,10,By arm,W30,mean_change
+act1_baseline_to_week_30_osm_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osm_change_by_arm,Infliximab,,30,-1.1561635405944952,-1.7239127169808484,-0.5884143642081421,19,By arm,W30,mean_change
+act1_baseline_to_week_30_osm_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osm_change_by_arm,Placebo,,30,-0.6584996116215456,-1.446786291128512,0.12978706788542094,10,By arm,W30,mean_change
+act1_baseline_to_week_30_osmr_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osmr_change_by_arm,Infliximab,,30,-1.0100026204860157,-1.5393505594808907,-0.4806546814911409,19,By arm,W30,mean_change
+act1_baseline_to_week_30_osmr_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osmr_change_by_arm,Placebo,,30,-0.727642753294286,-1.7018605021114972,0.2465749955229254,10,By arm,W30,mean_change
+act1_baseline_to_week_30_osm_axis_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osm_axis_change_by_arm,Infliximab,,30,-1.1250843073443055,-1.6919583452198728,-0.5582102694687384,19,By arm,W30,mean_change
+act1_baseline_to_week_30_osm_axis_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_osm_axis_change_by_arm,Placebo,,30,-0.8618492577199701,-1.576608684016572,-0.14708983142336807,10,By arm,W30,mean_change
+act1_baseline_to_week_30_fibroblast_identity_25_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_fibroblast_identity_25_change_by_arm,Infliximab,,30,0.4842542305217525,-0.034549035765625014,1.00305749680913,19,By arm,W30,mean_change
+act1_baseline_to_week_30_fibroblast_identity_25_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_fibroblast_identity_25_change_by_arm,Placebo,,30,0.5213327508133505,-0.37898611655944126,1.4216516181861423,10,By arm,W30,mean_change
+act1_baseline_to_week_30_infl_nofib_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_infl_nofib_change_by_arm,Infliximab,,30,-2.2462132088240097,-3.32857075244116,-1.1638556652068595,19,By arm,W30,mean_change
+act1_baseline_to_week_30_infl_nofib_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_infl_nofib_change_by_arm,Placebo,,30,-1.255923304757983,-2.5648864936286175,0.05303988411265159,10,By arm,W30,mean_change
+act1_baseline_to_week_30_epithelial_differentiation_change_by_arm,Infliximab,,0,0.0,,,19,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_epithelial_differentiation_change_by_arm,Infliximab,,30,1.298349455016919,0.6972621468260479,1.89943676320779,19,By arm,W30,mean_change
+act1_baseline_to_week_30_epithelial_differentiation_change_by_arm,Placebo,,0,0.0,,,10,By arm,W30,Change from own baseline
+act1_baseline_to_week_30_epithelial_differentiation_change_by_arm,Placebo,,30,0.7349194342884774,-0.2943438606198291,1.7641827291967838,10,By arm,W30,mean_change
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Infliximab,Favourable,0,0.0,,,14,By outcome within arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Infliximab,Favourable,30,-1.3515577445605214,-1.9383914880197959,-0.7647240011012468,14,By outcome within arm,W30,mean_change
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Placebo,Unfavourable,0,0.0,,,6,By outcome within arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Placebo,Unfavourable,30,-1.1865283170094703,-2.7864788127310076,0.4134221787120673,6,By outcome within arm,W30,mean_change
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Infliximab,Unfavourable,0,0.0,,,5,By outcome within arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Infliximab,Unfavourable,30,-0.14098388463984252,-2.0148189186000045,1.7328511493203194,5,By outcome within arm,W30,mean_change
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Placebo,Favourable,0,0.0,,,4,By outcome within arm,W30,Change from own baseline
+act1_baseline_to_week_30_s2_change_by_arm_and_response,Placebo,Favourable,30,-0.21974811350639417,-1.986075127180705,1.5465789001679167,4,By outcome within arm,W30,mean_change
+act1_complete_three_visits_s2_infliximab,Infliximab,,0,-0.15113136898830562,-0.7544347299973385,0.45217199202072733,16,By arm,W8,start_score_mean
+act1_complete_three_visits_s2_infliximab,Infliximab,,8,-0.6982306871038519,-1.314748595736267,-0.08171277847143688,16,By arm,W8,end_score_mean
+act1_complete_three_visits_s2_infliximab,Infliximab,,30,-1.1172233929359137,-1.7249939910581236,-0.5094527948137039,16,By arm,W30,end_score_mean
+act1_complete_three_visits_osm_infliximab,Infliximab,,0,0.05910606990508761,-0.5168143311066502,0.6350264709168254,16,By arm,W8,start_score_mean
+act1_complete_three_visits_osm_infliximab,Infliximab,,8,-0.7978305225210218,-1.502043357954439,-0.09361768708760454,16,By arm,W8,end_score_mean
+act1_complete_three_visits_osm_infliximab,Infliximab,,30,-0.9760451686801759,-1.7113268325493236,-0.24076350481102815,16,By arm,W30,end_score_mean
+act1_complete_three_visits_osmr_infliximab,Infliximab,,0,-0.10759736989862152,-0.6616397437274499,0.44644500393020686,16,By arm,W8,start_score_mean
+act1_complete_three_visits_osmr_infliximab,Infliximab,,8,-0.9153264542801582,-1.6628286316362575,-0.167824276924059,16,By arm,W8,end_score_mean
+act1_complete_three_visits_osmr_infliximab,Infliximab,,30,-1.0394742745057153,-1.6975868887784489,-0.38136166023298157,16,By arm,W30,end_score_mean
+act1_complete_three_visits_infl_nofib_infliximab,Infliximab,,0,-0.13693060241170119,-0.7542159352445094,0.480354730421107,16,By arm,W8,start_score_mean
+act1_complete_three_visits_infl_nofib_infliximab,Infliximab,,8,-1.6933209429973464,-2.63980830856508,-0.7468335774296125,16,By arm,W8,end_score_mean
+act1_complete_three_visits_infl_nofib_infliximab,Infliximab,,30,-2.122172264036732,-3.2185435453037465,-1.0258009827697174,16,By arm,W30,end_score_mean
+act1_complete_three_visits_fibroblast_identity_25_infliximab,Infliximab,,0,0.36499954318703964,-0.12611846487343154,0.8561175512475108,16,By arm,W8,start_score_mean
+act1_complete_three_visits_fibroblast_identity_25_infliximab,Infliximab,,8,0.5173187351602172,0.0166195436098715,1.018017926710563,16,By arm,W8,end_score_mean
+act1_complete_three_visits_fibroblast_identity_25_infliximab,Infliximab,,30,0.792379861040159,0.2966319409097571,1.288127781170561,16,By arm,W30,end_score_mean
+act1_complete_three_visits_epithelial_differentiation_infliximab,Infliximab,,0,-0.108127604288631,-0.6593458909456885,0.4430906823684265,16,By arm,W8,start_score_mean
+act1_complete_three_visits_epithelial_differentiation_infliximab,Infliximab,,8,0.5751947935795982,-0.08870011399686983,1.2390897011560664,16,By arm,W8,end_score_mean
+act1_complete_three_visits_epithelial_differentiation_infliximab,Infliximab,,30,1.091922204726789,0.5355071080310932,1.6483373014224845,16,By arm,W30,end_score_mean
+act1_complete_three_visits_s2_placebo,Placebo,,0,0.12139398021563919,-1.3298152007830124,1.5726031612142908,6,By arm,W8,start_score_mean
+act1_complete_three_visits_s2_placebo,Placebo,,8,-0.2823627707519281,-1.880842633731416,1.3161170922275598,6,By arm,W8,end_score_mean
+act1_complete_three_visits_s2_placebo,Placebo,,30,-0.9985482107568844,-1.5759438971256134,-0.4211525243881552,6,By arm,W30,end_score_mean
+act1_complete_three_visits_osm_placebo,Placebo,,0,-0.05596126001016074,-1.144810877629849,1.0328883576095276,6,By arm,W8,start_score_mean
+act1_complete_three_visits_osm_placebo,Placebo,,8,-0.21940865893438252,-1.1346560835741404,0.6958387657053753,6,By arm,W8,end_score_mean
+act1_complete_three_visits_osm_placebo,Placebo,,30,-0.7591276233735472,-1.3681976121235977,-0.15005763462349675,6,By arm,W30,end_score_mean
+act1_complete_three_visits_osmr_placebo,Placebo,,0,-0.0907959416577222,-1.5789835415029803,1.3973916581875359,6,By arm,W8,start_score_mean
+act1_complete_three_visits_osmr_placebo,Placebo,,8,-0.3683261280768033,-1.6939479495025955,0.9572956933489889,6,By arm,W8,end_score_mean
+act1_complete_three_visits_osmr_placebo,Placebo,,30,-0.7489702335247763,-1.5647255261716078,0.06678505912205501,6,By arm,W30,end_score_mean
+act1_complete_three_visits_infl_nofib_placebo,Placebo,,0,-0.5120042914127357,-1.7681940042117552,0.7441854213862839,6,By arm,W8,start_score_mean
+act1_complete_three_visits_infl_nofib_placebo,Placebo,,8,-0.6177367915628953,-2.312761435190567,1.0772878520647766,6,By arm,W8,end_score_mean
+act1_complete_three_visits_infl_nofib_placebo,Placebo,,30,-1.1114649362578264,-2.4808662988413035,0.25793642632565095,6,By arm,W30,end_score_mean
+act1_complete_three_visits_fibroblast_identity_25_placebo,Placebo,,0,-0.08646526642210044,-0.5548183547359535,0.3818878218917527,6,By arm,W8,start_score_mean
+act1_complete_three_visits_fibroblast_identity_25_placebo,Placebo,,8,-0.3469900819165428,-1.032678195814643,0.33869803198155723,6,By arm,W8,end_score_mean
+act1_complete_three_visits_fibroblast_identity_25_placebo,Placebo,,30,-0.11168227387577044,-1.2417743587550987,1.018409811003558,6,By arm,W30,end_score_mean
+act1_complete_three_visits_epithelial_differentiation_placebo,Placebo,,0,0.7328715439940928,-0.42899091767075415,1.8947340056589397,6,By arm,W8,start_score_mean
+act1_complete_three_visits_epithelial_differentiation_placebo,Placebo,,8,0.36355541153160614,-0.7764057516260339,1.5035165746892463,6,By arm,W8,end_score_mean
+act1_complete_three_visits_epithelial_differentiation_placebo,Placebo,,30,1.0952945749375418,0.7967361253499601,1.3938530245251235,6,By arm,W30,end_score_mean

@@ -1,0 +1,22 @@
+platform,signature,n_defined,n_present,coverage_fraction,present_genes,missing_genes,multiple_probe_policy
+GPL13158,S1,10,10,1.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,S2,25,24,0.96,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2,AC093772.1,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,S3,32,32,1.0,MMP3;IL11;MMP1;MMP13;TNFRSF11B;WNT2;IL24;IL13RA2;CXCL6;CHI3L1;THBS2;GAS1;SBSN;DAB1;STEAP1;AOX1;CEMIP;COL7A1;COL8A1;POPDC3;WNT5A;CHI3L2;WISP1;SHC3;UCN2;MASP1;STEAP2;PTGES;TNC;COL12A1;TWIST1;CYP26B1,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,IL11,1,1,1.0,IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,Arijs-5,5,5,1.0,TNFRSF11B;STC1;PTGS2;IL13RA2;IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,Li-5,5,5,1.0,IL11;PI15;IL13RA2;TWIST1;TNFRSF11B,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL13158,S2_legacy_dynamic25,25,25,1.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11,,First 25 available genes in ranked top-50 list (legacy three-score implementation)
+GPL570,S1,10,10,1.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,S2,25,24,0.96,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2,AC093772.1,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,S3,32,32,1.0,MMP3;IL11;MMP1;MMP13;TNFRSF11B;WNT2;IL24;IL13RA2;CXCL6;CHI3L1;THBS2;GAS1;SBSN;DAB1;STEAP1;AOX1;CEMIP;COL7A1;COL8A1;POPDC3;WNT5A;CHI3L2;WISP1;SHC3;UCN2;MASP1;STEAP2;PTGES;TNC;COL12A1;TWIST1;CYP26B1,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,IL11,1,1,1.0,IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,Arijs-5,5,5,1.0,TNFRSF11B;STC1;PTGS2;IL13RA2;IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,Li-5,5,5,1.0,IL11;PI15;IL13RA2;TWIST1;TNFRSF11B,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL570,S2_legacy_dynamic25,25,25,1.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11,,First 25 available genes in ranked top-50 list (legacy three-score implementation)
+GPL6244,S1,10,10,1.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,S2,25,24,0.96,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2,AC093772.1,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,S3,32,32,1.0,MMP3;IL11;MMP1;MMP13;TNFRSF11B;WNT2;IL24;IL13RA2;CXCL6;CHI3L1;THBS2;GAS1;SBSN;DAB1;STEAP1;AOX1;CEMIP;COL7A1;COL8A1;POPDC3;WNT5A;CHI3L2;WISP1;SHC3;UCN2;MASP1;STEAP2;PTGES;TNC;COL12A1;TWIST1;CYP26B1,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,IL11,1,1,1.0,IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,Arijs-5,5,5,1.0,TNFRSF11B;STC1;PTGS2;IL13RA2;IL11,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,Li-5,5,5,1.0,IL11;PI15;IL13RA2;TWIST1;TNFRSF11B,,01_load.py collapse(): highest-mean unambiguous probe per gene
+GPL6244,S2_legacy_dynamic25,25,25,1.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11,,First 25 available genes in ranked top-50 list (legacy three-score implementation)

@@ -1,0 +1,11 @@
+# Dependency families observed in the staged analysis and validation code.
+# This is an environment inventory, not a tested or locked environment.
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+openpyxl
+h5py
+anndata
+pytest

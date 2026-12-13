@@ -1,0 +1,816 @@
+cohort,signature,reference,reference_feature,metric,status,n_samples,max_abs_difference,comparison_genes
+UNIFI,INFLAMMATION,data/scores.csv,INFLAMMATION,raw mean-z,matched,550,0.0,S100A8;S100A9;LCN2;CXCL1;CXCL5;CXCL8;IL1B;MMP1;MMP3;MMP7;DUOX2;DUOXA2;REG1A;REG1B;REG4;DMBT1;PI3;CHI3L1;TNIP3
+UNIFI,EPITHELIAL_DIFFERENTIATION,data/scores.csv,EPITHELIAL_DIFFERENTIATION,raw mean-z,matched,550,0.0,AQP8;CA1;SLC26A2;HMGCS2;ABCG2;PCK1;CLDN8;GUCA2B;MS4A12;CA2
+UNIFI,TNF_RESPONSE,data/scores.csv,TNF_RESPONSE,raw mean-z,matched,550,0.0,TNF;TNFAIP3;TNFAIP6;NFKBIA;NFKB1;RELB;BIRC3;ICAM1;CCL20;CXCL2;TNFRSF1B;IER3;SOD2
+UNIFI,IL23_TH17,data/scores.csv,IL23_TH17,raw mean-z,matched,550,0.0,IL23A;IL12B;IL23R;IL17A;IL17F;IL22;RORC;CCR6;IL26;IL21
+UNIFI,TH1_IL12,data/scores.csv,TH1_IL12,raw mean-z,matched,550,0.0,IFNG;TBX21;IL12RB2;CXCL9;CXCL10;CXCL11;STAT4
+UNIFI,OSM_AXIS,data/scores.csv,OSM_AXIS,raw mean-z,matched,550,0.0,OSM;OSMR;IL6;IL11;IL13RA2;LIF
+UNIFI,TREM1,data/scores.csv,TREM1,raw mean-z,matched,550,0.0,TREM1
+UNIFI,NEUTROPHIL,data/scores.csv,NEUTROPHIL,raw mean-z,matched,550,0.0,FCGR3B;CXCR1;CXCR2;CSF3R;FPR1;FPR2;S100A12;CD177;PROK2;AQP9
+UNIFI,IL1_AXIS,data/scores.csv,IL1_AXIS,raw mean-z,matched,550,0.0,IL1A;IL1B;IL1RN;IL1R2;IL1R1
+UNIFI,INTEGRIN_TRAFFICKING,data/scores.csv,INTEGRIN_TRAFFICKING,raw mean-z,matched,550,0.0,ITGA4;ITGB7;MADCAM1;CCR9;CCL25;VCAM1
+UNIFI,PLASMA_CELL,data/scores.csv,PLASMA_CELL,raw mean-z,matched,550,0.0,MZB1;JCHAIN;SDC1;TNFRSF17;CD38;XBP1;PRDM1;POU2AF1
+UNIFI,IFN_TYPE1,data/scores.csv,IFN_TYPE1,raw mean-z,matched,550,0.0,ISG15;IFI44L;IFIT1;IFIT3;MX1;OAS1;RSAD2;IFI6
+UNIFI,JAK_STAT,data/scores.csv,JAK_STAT,raw mean-z,matched,550,0.0,SOCS1;SOCS3;STAT1;STAT3;JAK2;PIM1;IRF1
+UNIFI,STROMAL_ECM,data/scores.csv,STROMAL_ECM,raw mean-z,matched,550,0.0,COL1A1;COL1A2;COL3A1;COL5A1;FN1;SPARC;TIMP1;MMP2;POSTN;LUM
+UNIFI,TH2_EOSINOPHIL,data/scores.csv,TH2_EOSINOPHIL,raw mean-z,matched,550,0.0,CLC;CCR3;IL5RA;IL13;IL4;CCL11;CCL26;ALOX15
+UNIFI,S1,data/scores.csv,INFLAMMATORY_FIBROBLAST,raw mean-z,matched,550,0.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6
+UNIFI,cell_Colonocyte,data/cell_scores.csv,cell_Colonocyte,historical raw mean-z,matched,550,0.0,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12;CKB;AKR1C3;CDKN2B-AS1;TLDC2;ZNF575;CMBL;OPLAH;HMGCS2;ETHE1;MT1F;LPIN3;CHP2;FRRS1L;ABCC3;GFER
+UNIFI,cell_Colonocyte,data/cell_scores.csv,cell_Colonocyte,raw mean-z,different fixed vs measured-first membership,550,0.09091532125193569,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12;CKB;AKR1C3;CDKN2B-AS1;TLDC2;ZNF575;CMBL;OPLAH;HMGCS2;ETHE1;MT1F;LPIN3;CHP2;FRRS1L;ABCC3
+UNIFI,cell_Colonocyte,data/cell_scores_top10.csv,cell_Colonocyte,historical raw mean-z,matched,550,0.0,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12
+UNIFI,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,550,0.0,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5;MGAM2;KRT17
+UNIFI,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,raw mean-z,different fixed vs measured-first membership,550,0.26649819493774685,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5
+UNIFI,cell_Inflammatory_colonocyte,data/cell_scores_top10.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,550,0.0,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20
+UNIFI,cell_Goblet,data/cell_scores.csv,cell_Goblet,historical raw mean-z,matched,550,0.0,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF;ATOH1;ANXA13;WFDC2
+UNIFI,cell_Goblet,data/cell_scores.csv,cell_Goblet,raw mean-z,different fixed vs measured-first membership,550,0.21804024080329532,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF
+UNIFI,cell_Goblet,data/cell_scores_top10.csv,cell_Goblet,historical raw mean-z,matched,550,0.0,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3
+UNIFI,cell_Cycling_TA,data/cell_scores.csv,cell_Cycling_TA,historical raw mean-z,matched,550,0.0,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14;KIF2C;KIF15;E2F8;POLQ;MELK;CDCA2;ASPM;PLK1;KIF4A;RECQL4;C21orf58;CHTF18;CLSPN;ATAD5;ESCO2
+UNIFI,cell_Cycling_TA,data/cell_scores_top10.csv,cell_Cycling_TA,historical raw mean-z,matched,550,0.0,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14
+UNIFI,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,historical raw mean-z,matched,550,0.0,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO;RDH10;COL4A5;MEG3
+UNIFI,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,raw mean-z,different fixed vs measured-first membership,550,0.25734280820913497,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO
+UNIFI,Fibroblast_identity_25,data/cell_scores_top10.csv,cell_Fibroblast,historical raw mean-z,matched,550,0.0,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6
+UNIFI,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,550,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,raw mean-z,different fixed vs measured-first membership,550,0.38506678252123194,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2
+UNIFI,S2,data/cell_scores_top10.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,550,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1
+UNIFI,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,550,0.0,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2;CES1
+UNIFI,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,raw mean-z,different fixed vs measured-first membership,550,0.13730138905391476,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2
+UNIFI,cell_Myofibroblast_pericyte,data/cell_scores_top10.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,550,0.0,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2
+UNIFI,cell_Endothelium,data/cell_scores.csv,cell_Endothelium,historical raw mean-z,matched,550,0.0,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34;MMRN2;ZNF385D;SELP;EXOC3L2;KDR;ROBO4;PALMD;MYCT1;PCDH17;MADCAM1;RAMP3;CYYR1;TM4SF18;TLL1;KANK3
+UNIFI,cell_Endothelium,data/cell_scores_top10.csv,cell_Endothelium,historical raw mean-z,matched,550,0.0,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34
+UNIFI,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,historical raw mean-z,matched,550,0.0,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3;VNN2;CSF3R;KATNBL1;FPR2;NSMAF;KCNJ15;NFE4;TNFRSF10C;CXCL8;CASS4
+UNIFI,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,raw mean-z,different fixed vs measured-first membership,550,0.4932712369184098,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3
+UNIFI,cell_Neutrophil,data/cell_scores_top10.csv,cell_Neutrophil,historical raw mean-z,matched,550,0.0,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM
+UNIFI,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,550,0.0,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP;RNASE2;SLAMF9;MMP19
+UNIFI,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,raw mean-z,different fixed vs measured-first membership,550,0.19683138028629688,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP
+UNIFI,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores_top10.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,550,0.0,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A
+UNIFI,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,historical raw mean-z,matched,550,0.0,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1;MSR1;MS4A4A
+UNIFI,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,raw mean-z,different fixed vs measured-first membership,550,0.2008539776115375,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1
+UNIFI,cell_Resident_macrophage,data/cell_scores_top10.csv,cell_Resident_macrophage,historical raw mean-z,matched,550,0.0,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB
+UNIFI,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,historical raw mean-z,matched,550,0.0,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45;CYP2S1;TOMM34;EBI3
+UNIFI,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,raw mean-z,different fixed vs measured-first membership,550,0.23784322833983318,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45
+UNIFI,cell_Dendritic_cell,data/cell_scores_top10.csv,cell_Dendritic_cell,historical raw mean-z,matched,550,0.0,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A
+UNIFI,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,historical raw mean-z,matched,550,0.0,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3;AMHR2;LTC4S;LEO1;GATA1;GATA2
+UNIFI,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,raw mean-z,different fixed vs measured-first membership,550,0.4918959182971392,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3
+UNIFI,cell_Mast_cell,data/cell_scores_top10.csv,cell_Mast_cell,historical raw mean-z,matched,550,0.0,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1
+UNIFI,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,historical raw mean-z,matched,550,0.0,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1;IGKV3-20;IGLV1-44;IGKV1-5;TNFRSF17;IGKV4-1
+UNIFI,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,raw mean-z,different fixed vs measured-first membership,550,0.45483835070311396,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1
+UNIFI,cell_Plasma_cell,data/cell_scores_top10.csv,cell_Plasma_cell,historical raw mean-z,matched,550,0.0,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1;IGKV3-20
+UNIFI,cell_B_cell,data/cell_scores.csv,cell_B_cell,historical raw mean-z,matched,550,0.0,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5;CD79B;FCRL2;STAG3;COL4A3;SNX22;CNR2;HRK
+UNIFI,cell_B_cell,data/cell_scores.csv,cell_B_cell,raw mean-z,different fixed vs measured-first membership,550,0.39924381635339046,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5
+UNIFI,cell_B_cell,data/cell_scores_top10.csv,cell_B_cell,historical raw mean-z,matched,550,0.0,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A
+UNIFI,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,historical raw mean-z,matched,550,0.0,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;RPL13;GIMAP2;PCNX2;RPLP1;RORA
+UNIFI,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,raw mean-z,different fixed vs measured-first membership,550,0.2293487181663545,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;RPL13;GIMAP2
+UNIFI,cell_CD4_T_cell,data/cell_scores_top10.csv,cell_CD4_T_cell,historical raw mean-z,matched,550,0.0,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C
+UNIFI,cell_Treg,data/cell_scores.csv,cell_Treg,historical raw mean-z,matched,550,0.0,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089;ICA1;CPA5;DLGAP1-AS1;ADAT2;CXCR6;DUSP16;CDKN2A;MCF2L2
+UNIFI,cell_Treg,data/cell_scores.csv,cell_Treg,raw mean-z,different fixed vs measured-first membership,550,0.5423269377886357,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089
+UNIFI,cell_Treg,data/cell_scores_top10.csv,cell_Treg,historical raw mean-z,matched,550,0.0,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1
+UNIFI,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,550,0.0,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5;CD101;SLF1;RNF166;RARRES3;CST7;GPR174;MTFP1;TSPYL2
+UNIFI,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,raw mean-z,different fixed vs measured-first membership,550,0.4888240322981475,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5
+UNIFI,cell_CD8_cytotoxic_T_cell,data/cell_scores_top10.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,550,0.0,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5
+UNIFI,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,historical raw mean-z,matched,550,0.0,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3;BCO2;LINC00598;INO80B;AREG
+UNIFI,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,raw mean-z,different fixed vs measured-first membership,550,0.2879262486000268,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3
+UNIFI,cell_NK_ILC,data/cell_scores_top10.csv,cell_NK_ILC,historical raw mean-z,matched,550,0.0,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,S2,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,3.469446951953614e-18,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,1.3877787807814457e-17,
+UNIFI,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,6.938893903907228e-18,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,1.3877787807814457e-17,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,550,2.220446049250313e-16,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,1.3877787807814457e-17,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,6.938893903907228e-18,
+UNIFI,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,6.938893903907228e-18,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S1,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S2,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,S3,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,IL11,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,1.1102230246251565e-16,
+UNIFI,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,6.938893903907228e-18,
+UNIFI,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,1.3877787807814457e-17,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,2.7755575615628914e-17,
+UNIFI,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,6.938893903907228e-18,
+UNIFI,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,550,0.0,
+UNIFI,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,550,5.551115123125783e-17,
+UNIFI,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,550,0.0,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,550,3.3306690738754696e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,550,5.551115123125783e-17,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,550,3.3306690738754696e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,550,0.0,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,
+UNIFI,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,550,0.0,
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,550,3.3306690738754696e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,550,1.6653345369377348e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,550,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,550,5.551115123125783e-17,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,550,5.551115123125783e-17,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,550,1.3877787807814457e-17,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,550,0.0,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,550,4.440892098500626e-16,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,550,0.0,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,550,0.0,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,550,5.551115123125783e-17,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,550,5.551115123125783e-17,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,550,1.1102230246251565e-16,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,550,2.220446049250313e-16,
+UNIFI,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,550,2.7755575615628914e-17,
+PURSUIT,INFLAMMATION,data/scores.csv,INFLAMMATION,raw mean-z,matched,87,0.0,S100A8;S100A9;LCN2;CXCL1;CXCL5;CXCL8;IL1B;MMP1;MMP3;MMP7;DUOX2;DUOXA2;REG1A;REG1B;REG4;DMBT1;PI3;CHI3L1;TNIP3
+PURSUIT,EPITHELIAL_DIFFERENTIATION,data/scores.csv,EPITHELIAL_DIFFERENTIATION,raw mean-z,matched,87,0.0,AQP8;CA1;SLC26A2;HMGCS2;ABCG2;PCK1;CLDN8;GUCA2B;MS4A12;CA2
+PURSUIT,TNF_RESPONSE,data/scores.csv,TNF_RESPONSE,raw mean-z,matched,87,0.0,TNF;TNFAIP3;TNFAIP6;NFKBIA;NFKB1;RELB;BIRC3;ICAM1;CCL20;CXCL2;TNFRSF1B;IER3;SOD2
+PURSUIT,IL23_TH17,data/scores.csv,IL23_TH17,raw mean-z,matched,87,0.0,IL23A;IL12B;IL23R;IL17A;IL17F;IL22;RORC;CCR6;IL26;IL21
+PURSUIT,TH1_IL12,data/scores.csv,TH1_IL12,raw mean-z,matched,87,0.0,IFNG;TBX21;IL12RB2;CXCL9;CXCL10;CXCL11;STAT4
+PURSUIT,OSM_AXIS,data/scores.csv,OSM_AXIS,raw mean-z,matched,87,0.0,OSM;OSMR;IL6;IL11;IL13RA2;LIF
+PURSUIT,TREM1,data/scores.csv,TREM1,raw mean-z,matched,87,0.0,TREM1
+PURSUIT,NEUTROPHIL,data/scores.csv,NEUTROPHIL,raw mean-z,matched,87,0.0,FCGR3B;CXCR1;CXCR2;CSF3R;FPR1;FPR2;S100A12;CD177;PROK2;AQP9
+PURSUIT,IL1_AXIS,data/scores.csv,IL1_AXIS,raw mean-z,matched,87,0.0,IL1A;IL1B;IL1RN;IL1R2;IL1R1
+PURSUIT,INTEGRIN_TRAFFICKING,data/scores.csv,INTEGRIN_TRAFFICKING,raw mean-z,matched,87,0.0,ITGA4;ITGB7;MADCAM1;CCR9;CCL25;VCAM1
+PURSUIT,PLASMA_CELL,data/scores.csv,PLASMA_CELL,raw mean-z,matched,87,0.0,MZB1;JCHAIN;SDC1;TNFRSF17;CD38;XBP1;PRDM1;POU2AF1
+PURSUIT,IFN_TYPE1,data/scores.csv,IFN_TYPE1,raw mean-z,matched,87,0.0,ISG15;IFI44L;IFIT1;IFIT3;MX1;OAS1;RSAD2;IFI6
+PURSUIT,JAK_STAT,data/scores.csv,JAK_STAT,raw mean-z,matched,87,0.0,SOCS1;SOCS3;STAT1;STAT3;JAK2;PIM1;IRF1
+PURSUIT,STROMAL_ECM,data/scores.csv,STROMAL_ECM,raw mean-z,matched,87,0.0,COL1A1;COL1A2;COL3A1;COL5A1;FN1;SPARC;TIMP1;MMP2;POSTN;LUM
+PURSUIT,TH2_EOSINOPHIL,data/scores.csv,TH2_EOSINOPHIL,raw mean-z,matched,87,0.0,CLC;CCR3;IL5RA;IL13;IL4;CCL11;CCL26;ALOX15
+PURSUIT,S1,data/scores.csv,INFLAMMATORY_FIBROBLAST,raw mean-z,matched,87,0.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6
+PURSUIT,cell_Colonocyte,data/cell_scores.csv,cell_Colonocyte,historical raw mean-z,matched,87,0.0,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12;CKB;AKR1C3;CDKN2B-AS1;TLDC2;ZNF575;CMBL;OPLAH;HMGCS2;ETHE1;MT1F;LPIN3;CHP2;FRRS1L;ABCC3;GFER
+PURSUIT,cell_Colonocyte,data/cell_scores.csv,cell_Colonocyte,raw mean-z,different fixed vs measured-first membership,87,0.11236266726865746,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12;CKB;AKR1C3;CDKN2B-AS1;TLDC2;ZNF575;CMBL;OPLAH;HMGCS2;ETHE1;MT1F;LPIN3;CHP2;FRRS1L;ABCC3
+PURSUIT,cell_Colonocyte,data/cell_scores_top10.csv,cell_Colonocyte,historical raw mean-z,matched,87,0.0,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12
+PURSUIT,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,87,0.0,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5;MGAM2;KRT17
+PURSUIT,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,raw mean-z,different fixed vs measured-first membership,87,0.21775436469260123,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5
+PURSUIT,cell_Inflammatory_colonocyte,data/cell_scores_top10.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,87,0.0,DEFB4A;DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20
+PURSUIT,cell_Goblet,data/cell_scores.csv,cell_Goblet,historical raw mean-z,matched,87,0.0,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF;ATOH1;ANXA13;WFDC2
+PURSUIT,cell_Goblet,data/cell_scores.csv,cell_Goblet,raw mean-z,different fixed vs measured-first membership,87,0.14052794078146713,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF
+PURSUIT,cell_Goblet,data/cell_scores_top10.csv,cell_Goblet,historical raw mean-z,matched,87,0.0,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3
+PURSUIT,cell_Cycling_TA,data/cell_scores.csv,cell_Cycling_TA,historical raw mean-z,matched,87,0.0,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14;KIF2C;KIF15;E2F8;POLQ;MELK;CDCA2;ASPM;PLK1;KIF4A;RECQL4;C21orf58;CHTF18;CLSPN;ATAD5;ESCO2
+PURSUIT,cell_Cycling_TA,data/cell_scores_top10.csv,cell_Cycling_TA,historical raw mean-z,matched,87,0.0,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14
+PURSUIT,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,historical raw mean-z,matched,87,0.0,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO;RDH10;COL4A5;MEG3
+PURSUIT,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,raw mean-z,different fixed vs measured-first membership,87,0.1532414435147904,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO
+PURSUIT,Fibroblast_identity_25,data/cell_scores_top10.csv,cell_Fibroblast,historical raw mean-z,matched,87,0.0,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6
+PURSUIT,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,raw mean-z,different fixed vs measured-first membership,87,0.19361152038790186,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2
+PURSUIT,S2,data/cell_scores_top10.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1
+PURSUIT,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,87,0.0,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2;CES1
+PURSUIT,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,raw mean-z,different fixed vs measured-first membership,87,0.10443194875385606,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2
+PURSUIT,cell_Myofibroblast_pericyte,data/cell_scores_top10.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,87,0.0,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2
+PURSUIT,cell_Endothelium,data/cell_scores.csv,cell_Endothelium,historical raw mean-z,matched,87,0.0,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34;MMRN2;ZNF385D;SELP;EXOC3L2;KDR;ROBO4;PALMD;MYCT1;PCDH17;MADCAM1;RAMP3;CYYR1;TM4SF18;TLL1;KANK3
+PURSUIT,cell_Endothelium,data/cell_scores_top10.csv,cell_Endothelium,historical raw mean-z,matched,87,0.0,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34
+PURSUIT,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,historical raw mean-z,matched,87,0.0,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3;VNN2;CSF3R;KATNBL1;FPR2;NSMAF;KCNJ15;NFE4;TNFRSF10C;CXCL8;CASS4
+PURSUIT,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,raw mean-z,different fixed vs measured-first membership,87,0.23726304890243277,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3
+PURSUIT,cell_Neutrophil,data/cell_scores_top10.csv,cell_Neutrophil,historical raw mean-z,matched,87,0.0,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM
+PURSUIT,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,87,0.0,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP;RNASE2;SLAMF9;MMP19
+PURSUIT,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,raw mean-z,different fixed vs measured-first membership,87,0.13296503200415044,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP
+PURSUIT,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores_top10.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,87,0.0,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A
+PURSUIT,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,historical raw mean-z,matched,87,0.0,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1;MSR1;MS4A4A
+PURSUIT,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,raw mean-z,different fixed vs measured-first membership,87,0.16691388666420953,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1
+PURSUIT,cell_Resident_macrophage,data/cell_scores_top10.csv,cell_Resident_macrophage,historical raw mean-z,matched,87,0.0,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB
+PURSUIT,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,historical raw mean-z,matched,87,0.0,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45;CYP2S1;TOMM34;EBI3
+PURSUIT,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,raw mean-z,different fixed vs measured-first membership,87,0.22589551934796892,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45
+PURSUIT,cell_Dendritic_cell,data/cell_scores_top10.csv,cell_Dendritic_cell,historical raw mean-z,matched,87,0.0,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A
+PURSUIT,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,historical raw mean-z,matched,87,0.0,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3;AMHR2;LTC4S;LEO1;GATA1;GATA2
+PURSUIT,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,raw mean-z,different fixed vs measured-first membership,87,0.34178409933507076,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3
+PURSUIT,cell_Mast_cell,data/cell_scores_top10.csv,cell_Mast_cell,historical raw mean-z,matched,87,0.0,TPSAB1;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1
+PURSUIT,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,historical raw mean-z,matched,87,0.0,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1;IGKV3-20;IGLV1-44;IGKV1-5;TNFRSF17;IGKV4-1
+PURSUIT,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,raw mean-z,different fixed vs measured-first membership,87,0.289326661267038,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1
+PURSUIT,cell_Plasma_cell,data/cell_scores_top10.csv,cell_Plasma_cell,historical raw mean-z,matched,87,0.0,JCHAIN;IGHG1;IGKC;IGLV6-57;IGHA1;DERL3;IGLV2-23;IGLV3-19;MZB1;IGKV3-20
+PURSUIT,cell_B_cell,data/cell_scores.csv,cell_B_cell,historical raw mean-z,matched,87,0.0,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5;CD79B;FCRL2;STAG3;COL4A3;SNX22;CNR2;HRK
+PURSUIT,cell_B_cell,data/cell_scores.csv,cell_B_cell,raw mean-z,different fixed vs measured-first membership,87,0.24576594220875614,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5
+PURSUIT,cell_B_cell,data/cell_scores_top10.csv,cell_B_cell,historical raw mean-z,matched,87,0.0,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A
+PURSUIT,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,historical raw mean-z,matched,87,0.0,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;RPL13;GIMAP2;PCNX2;RPLP1;RORA
+PURSUIT,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,raw mean-z,different fixed vs measured-first membership,87,0.2219417093582695,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;RPL13;GIMAP2
+PURSUIT,cell_CD4_T_cell,data/cell_scores_top10.csv,cell_CD4_T_cell,historical raw mean-z,matched,87,0.0,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C
+PURSUIT,cell_Treg,data/cell_scores.csv,cell_Treg,historical raw mean-z,matched,87,0.0,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089;ICA1;CPA5;DLGAP1-AS1;ADAT2;CXCR6;DUSP16;CDKN2A;MCF2L2
+PURSUIT,cell_Treg,data/cell_scores.csv,cell_Treg,raw mean-z,different fixed vs measured-first membership,87,0.28959725399451985,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089
+PURSUIT,cell_Treg,data/cell_scores_top10.csv,cell_Treg,historical raw mean-z,matched,87,0.0,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1
+PURSUIT,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,87,0.0,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5;CD101;SLF1;RNF166;RARRES3;CST7;GPR174;MTFP1;TSPYL2
+PURSUIT,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,raw mean-z,different fixed vs measured-first membership,87,0.3154305500331115,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5
+PURSUIT,cell_CD8_cytotoxic_T_cell,data/cell_scores_top10.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,87,0.0,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5
+PURSUIT,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,historical raw mean-z,matched,87,0.0,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3;BCO2;LINC00598;INO80B;AREG
+PURSUIT,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,raw mean-z,different fixed vs measured-first membership,87,0.18339589745401552,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3
+PURSUIT,cell_NK_ILC,data/cell_scores_top10.csv,cell_NK_ILC,historical raw mean-z,matched,87,0.0,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,S2,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,0.0,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,87,0.0,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,0.0,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,1.0842021724855044e-19,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,0.0,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,3.469446951953614e-18,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,3.469446951953614e-18,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,2.220446049250313e-16,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,0.0,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,87,0.0,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,87,0.0,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,6.938893903907228e-18,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,6.938893903907228e-18,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,6.938893903907228e-18,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,87,8.673617379884035e-19,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,3.469446951953614e-18,
+PURSUIT,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,87,3.469446951953614e-18,
+PURSUIT,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S2,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,IL11,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,8.673617379884035e-19,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,1.1102230246251565e-16,
+PURSUIT,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,1.3877787807814457e-17,
+PURSUIT,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,87,2.7755575615628914e-17,
+PURSUIT,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,87,5.551115123125783e-17,
+PURSUIT,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,87,0.0,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,87,2.220446049250313e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,87,3.3306690738754696e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,87,0.0,
+PURSUIT,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,87,2.0816681711721685e-17,
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,87,2.220446049250313e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,87,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,87,1.3877787807814457e-17,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,87,0.0,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,87,0.0,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,87,5.551115123125783e-17,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,87,1.1102230246251565e-16,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,87,0.0,
+PURSUIT,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,87,0.0,
+ACT1,INFLAMMATION,data/scores.csv,INFLAMMATION,raw mean-z,matched,44,0.0,S100A8;S100A9;LCN2;CXCL1;CXCL5;CXCL8;IL1B;MMP1;MMP3;MMP7;DUOX2;DUOXA2;REG1A;REG1B;REG4;DMBT1;PI3;CHI3L1;TNIP3
+ACT1,EPITHELIAL_DIFFERENTIATION,data/scores.csv,EPITHELIAL_DIFFERENTIATION,raw mean-z,matched,44,0.0,AQP8;CA1;SLC26A2;HMGCS2;ABCG2;PCK1;CLDN8;GUCA2B;MS4A12;CA2
+ACT1,TNF_RESPONSE,data/scores.csv,TNF_RESPONSE,raw mean-z,matched,44,0.0,TNF;TNFAIP3;TNFAIP6;NFKBIA;NFKB1;RELB;BIRC3;ICAM1;CCL20;CXCL2;TNFRSF1B;IER3;SOD2
+ACT1,IL23_TH17,data/scores.csv,IL23_TH17,raw mean-z,matched,44,0.0,IL23A;IL12B;IL23R;IL17A;IL17F;IL22;RORC;CCR6;IL26;IL21
+ACT1,TH1_IL12,data/scores.csv,TH1_IL12,raw mean-z,matched,44,0.0,IFNG;TBX21;IL12RB2;CXCL9;CXCL10;CXCL11;STAT4
+ACT1,OSM_AXIS,data/scores.csv,OSM_AXIS,raw mean-z,matched,44,0.0,OSM;OSMR;IL6;IL11;IL13RA2;LIF
+ACT1,TREM1,data/scores.csv,TREM1,raw mean-z,matched,44,0.0,TREM1
+ACT1,NEUTROPHIL,data/scores.csv,NEUTROPHIL,raw mean-z,matched,44,0.0,FCGR3B;CXCR1;CXCR2;CSF3R;FPR1;FPR2;S100A12;CD177;PROK2;AQP9
+ACT1,IL1_AXIS,data/scores.csv,IL1_AXIS,raw mean-z,matched,44,0.0,IL1A;IL1B;IL1RN;IL1R2;IL1R1
+ACT1,INTEGRIN_TRAFFICKING,data/scores.csv,INTEGRIN_TRAFFICKING,raw mean-z,matched,44,0.0,ITGA4;ITGB7;MADCAM1;CCR9;CCL25;VCAM1
+ACT1,PLASMA_CELL,data/scores.csv,PLASMA_CELL,raw mean-z,matched,44,0.0,MZB1;JCHAIN;SDC1;TNFRSF17;CD38;XBP1;PRDM1;POU2AF1
+ACT1,IFN_TYPE1,data/scores.csv,IFN_TYPE1,raw mean-z,matched,44,0.0,ISG15;IFI44L;IFIT1;IFIT3;MX1;OAS1;RSAD2;IFI6
+ACT1,JAK_STAT,data/scores.csv,JAK_STAT,raw mean-z,matched,44,0.0,SOCS1;SOCS3;STAT1;STAT3;JAK2;PIM1;IRF1
+ACT1,STROMAL_ECM,data/scores.csv,STROMAL_ECM,raw mean-z,matched,44,0.0,COL1A1;COL1A2;COL3A1;COL5A1;FN1;SPARC;TIMP1;MMP2;POSTN;LUM
+ACT1,TH2_EOSINOPHIL,data/scores.csv,TH2_EOSINOPHIL,raw mean-z,matched,44,0.0,CLC;CCR3;IL5RA;IL13;IL4;CCL11;CCL26;ALOX15
+ACT1,S1,data/scores.csv,INFLAMMATORY_FIBROBLAST,raw mean-z,matched,44,0.0,IL11;IL13RA2;TNFRSF11B;PDPN;FAP;IL24;CXCL6;IL1R1;MMP3;TNFAIP6
+ACT1,cell_Colonocyte,data/cell_scores.csv,cell_Colonocyte,historical raw mean-z,matched,44,4.440892098500626e-16,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12;CKB;AKR1C3;CDKN2B-AS1;TLDC2;ZNF575;CMBL;MT1H;OPLAH;HMGCS2;ETHE1;MT1F;LPIN3;CHP2;FRRS1L;ABCC3
+ACT1,cell_Colonocyte,data/cell_scores_top10.csv,cell_Colonocyte,historical raw mean-z,matched,44,6.661338147750939e-16,OTOP2;CA7;BEST4;MT1M;CLDN8;INPP5J;SLC22A18AS;SELENBP1;MT1G;CYP4F12
+ACT1,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,44,7.216449660063518e-16,DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5;MGAM2;CEACAM1;ACHE
+ACT1,cell_Inflammatory_colonocyte,data/cell_scores.csv,cell_Inflammatory_colonocyte,raw mean-z,different fixed vs measured-first membership,44,0.1461509361453509,DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5;XDH;HMCN2;PDZK1IP1;ENKUR;CLCA4;HK2;ASS1;SCNN1G;ALDOB;SLC9A3;CLIC5;SMIM5
+ACT1,cell_Inflammatory_colonocyte,data/cell_scores_top10.csv,cell_Inflammatory_colonocyte,historical raw mean-z,matched,44,1.3322676295501878e-15,DUOX2;DUOXA2;TRIM40;SLC6A14;ADGRF1;NOS2;C4BPA;CEACAM6;SLC6A20;CASP5
+ACT1,cell_Goblet,data/cell_scores.csv,cell_Goblet,historical raw mean-z,matched,44,4.440892098500626e-16,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF;ATOH1;ANXA13;WFDC2
+ACT1,cell_Goblet,data/cell_scores.csv,cell_Goblet,raw mean-z,different fixed vs measured-first membership,44,0.13874332797844238,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3;SCGB2A1;BEST2;TBX10;HEPACAM2;ANO7;REG4;SPINK4;CCDC60;DEFA6;LINC00261;RAP1GAP;SPDEF
+ACT1,cell_Goblet,data/cell_scores_top10.csv,cell_Goblet,historical raw mean-z,matched,44,8.881784197001252e-16,ZG16;RETNLB;MB;ITLN1;MUC2;KLK1;CAPN9;CLCA1;B3GNT6;TFF3
+ACT1,cell_Cycling_TA,data/cell_scores.csv,cell_Cycling_TA,historical raw mean-z,matched,44,6.661338147750939e-16,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14;KIF2C;KIF15;E2F8;POLQ;MELK;CDCA2;ASPM;PLK1;KIF4A;RECQL4;C21orf58;CHTF18;CLSPN;ATAD5;ESCO2
+ACT1,cell_Cycling_TA,data/cell_scores_top10.csv,cell_Cycling_TA,historical raw mean-z,matched,44,1.1102230246251565e-15,IQGAP3;MKI67;HJURP;GTSE1;CENPF;DIAPH3;HIST1H3G;TICRR;AURKB;KIF14
+ACT1,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,historical raw mean-z,matched,44,4.0245584642661925e-16,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO;NSG1;RDH10;COL4A5
+ACT1,Fibroblast_identity_25,data/cell_scores.csv,cell_Fibroblast,raw mean-z,different fixed vs measured-first membership,44,0.18030161727270583,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6;FABP4;DHRS7C;SFRP1;ADAMTSL3;HAPLN1;ADAMDEC1;SLIT2;COL4A6;BMP4;REEP2;RNF112;ENHO;NSG1
+ACT1,Fibroblast_identity_25,data/cell_scores_top10.csv,cell_Fibroblast,historical raw mean-z,matched,44,6.661338147750939e-16,NPY;VSTM2A;SEMA3E;CCL13;CCL8;CNTN1;PAPPA2;SFTA1P;ABCA8;SOX6
+ACT1,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,44,4.440892098500626e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,data/cell_scores.csv,cell_Inflammatory_fibroblast,raw mean-z,different fixed vs measured-first membership,44,0.11033917024552942,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2
+ACT1,S2,data/cell_scores_top10.csv,cell_Inflammatory_fibroblast,historical raw mean-z,matched,44,3.3306690738754696e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1
+ACT1,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,44,5.551115123125783e-16,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2;SYNPO2
+ACT1,cell_Myofibroblast_pericyte,data/cell_scores.csv,cell_Myofibroblast_pericyte,raw mean-z,different fixed vs measured-first membership,44,0.05927901097587984,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2;CDH6;FOXS1;MYOCD;MFAP5;ITGA7;CNN1;AVPR1A;ACTA2;LINGO1;NOTCH3;OR51E1;COX4I2;FAM162B;JPH2
+ACT1,cell_Myofibroblast_pericyte,data/cell_scores_top10.csv,cell_Myofibroblast_pericyte,historical raw mean-z,matched,44,6.661338147750939e-16,RERGL;SOSTDC1;C2orf40;MYH11;DES;HSD17B6;HHIP;PLN;NPNT;ACTG2
+ACT1,cell_Endothelium,data/cell_scores.csv,cell_Endothelium,historical raw mean-z,matched,44,4.440892098500626e-16,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34;MMRN2;ZNF385D;SELP;EXOC3L2;KDR;ROBO4;PALMD;MYCT1;PCDH17;MADCAM1;RAMP3;CYYR1;TM4SF18;TLL1;KANK3
+ACT1,cell_Endothelium,data/cell_scores_top10.csv,cell_Endothelium,historical raw mean-z,matched,44,7.216449660063518e-16,CLDN5;SELE;ACKR1;VWF;PLVAP;RAMP2;SOX18;PCAT19;SOX17;CD34
+ACT1,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,historical raw mean-z,matched,44,8.881784197001252e-16,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3;VNN2;CSF3R;KATNBL1;FPR2;NSMAF;KCNJ15;NFE4;TNFRSF10C;CXCL8;CASS4
+ACT1,cell_Neutrophil,data/cell_scores.csv,cell_Neutrophil,raw mean-z,different fixed vs measured-first membership,44,0.2895380024381742,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM;LINC01093;TGM3;CYP4F3;HRH4;VNN3
+ACT1,cell_Neutrophil,data/cell_scores_top10.csv,cell_Neutrophil,historical raw mean-z,matched,44,4.440892098500626e-16,FCGR3B;PROK2;CMTM2;CXCR2;HCAR3;CXCR1;KRT23;PGLYRP1;FFAR2;MGAM
+ACT1,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,44,4.440892098500626e-16,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP;RNASE2;SLAMF9;MMP19
+ACT1,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores.csv,cell_Inflammatory_monocyte_macrophage,raw mean-z,different fixed vs measured-first membership,44,0.12773986182285013,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A;EREG;SLC16A10;P2RX7;IL27;LILRA1;SLC39A8;LILRB2;SLC16A6;LILRB1;TMEM170B;KMO;HAMP
+ACT1,INFLAMMATORY_MONOCYTE_MACROPHAGE,data/cell_scores_top10.csv,cell_Inflammatory_monocyte_macrophage,historical raw mean-z,matched,44,4.440892098500626e-16,SERPINB2;PPBP;MARCO;RETN;MUCL1;ACOD1;FCN1;TNNT1;VSTM1;CLEC5A
+ACT1,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,historical raw mean-z,matched,44,8.326672684688674e-16,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1;MSR1;MS4A4A
+ACT1,cell_Resident_macrophage,data/cell_scores.csv,cell_Resident_macrophage,raw mean-z,different fixed vs measured-first membership,44,0.11051827253817886,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB;GATM;PKD2L1;LGMN;C1QB;ME1;C1QC;ADORA3;SLCO2B1;CCL18;CD209;C1QA;SIGLEC1;STAB1
+ACT1,cell_Resident_macrophage,data/cell_scores_top10.csv,cell_Resident_macrophage,historical raw mean-z,matched,44,6.661338147750939e-16,CD163L1;FOLR2;LILRB5;PLA2G2D;ATP6V0D2;CRHBP;RAB42;F13A1;FUCA1;GPNMB
+ACT1,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,historical raw mean-z,matched,44,4.996003610813204e-16,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45;CYP2S1;TOMM34;EBI3
+ACT1,cell_Dendritic_cell,data/cell_scores.csv,cell_Dendritic_cell,raw mean-z,different fixed vs measured-first membership,44,0.15043213260318777,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A;LAMP3;KRT5;GPR157;SLCO5A1;CD1E;CD1A;IDO2;UPK3A;NPFFR1;CD1C;IGLON5;C12orf45
+ACT1,cell_Dendritic_cell,data/cell_scores_top10.csv,cell_Dendritic_cell,historical raw mean-z,matched,44,8.881784197001252e-16,CCL22;CD207;TREML1;DEFA4;INSM1;FLT3;CCL17;XCR1;PTCRA;TVP23A
+ACT1,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,historical raw mean-z,matched,44,6.38378239159465e-16,TPSAB1;TPSB2;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3;AMHR2;LTC4S;LEO1;GATA1
+ACT1,cell_Mast_cell,data/cell_scores.csv,cell_Mast_cell,raw mean-z,different fixed vs measured-first membership,44,0.20964318865173892,TPSAB1;TPSB2;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2;CMA1;KRT1;IL1RL1;CALB2;TPSD1;GCSAML;CDK15;NTRK1;SVOPL;VWA5A;SLC45A3
+ACT1,cell_Mast_cell,data/cell_scores_top10.csv,cell_Mast_cell,historical raw mean-z,matched,44,5.551115123125783e-16,TPSAB1;TPSB2;CPA3;CTSG;MS4A2;ADCYAP1;HPGDS;HDC;IL13;SLC18A2
+ACT1,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,historical raw mean-z,matched,44,1.3322676295501878e-15,JCHAIN;IGLL5;IGHG1;IGKC;IGLV6-57;DERL3;MZB1;IGLV1-44;TNFRSF17
+ACT1,cell_Plasma_cell,data/cell_scores.csv,cell_Plasma_cell,raw mean-z,different fixed vs measured-first membership,44,0.15094758982700884,JCHAIN;IGLL5;IGHG1;IGKC;IGLV6-57;DERL3;MZB1
+ACT1,cell_Plasma_cell,data/cell_scores_top10.csv,cell_Plasma_cell,historical raw mean-z,matched,44,1.3322676295501878e-15,JCHAIN;IGLL5;IGHG1;IGKC;IGLV6-57;DERL3;MZB1;IGLV1-44;TNFRSF17
+ACT1,cell_B_cell,data/cell_scores.csv,cell_B_cell,historical raw mean-z,matched,44,6.661338147750939e-16,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5;CD79B;FCRL2;STAG3;COL4A3;SNX22;CNR2;HRK
+ACT1,cell_B_cell,data/cell_scores.csv,cell_B_cell,raw mean-z,different fixed vs measured-first membership,44,0.26592073623449963,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A;FCRLA;TCL1A;BLK;FCER2;LY9;AICDA;TNFRSF13B;CXCR5
+ACT1,cell_B_cell,data/cell_scores_top10.csv,cell_B_cell,historical raw mean-z,matched,44,8.881784197001252e-16,MS4A1;PAX5;VPREB3;TNFRSF13C;BANK1;FCRL1;CD19;CR2;LINC00926;HTR3A
+ACT1,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,historical raw mean-z,matched,44,1.1379786002407855e-15,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;GIMAP2;PCNX2;RPLP1;RORA;ABRACL
+ACT1,cell_CD4_T_cell,data/cell_scores.csv,cell_CD4_T_cell,raw mean-z,different fixed vs measured-first membership,44,0.15315343937935533,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C;NCDN;CMTM8;MGAT4A;PGAP1;CDC14A;LRRC8D;KIAA0319L;CD6;PBX4;FLT3LG;GIMAP2
+ACT1,cell_CD4_T_cell,data/cell_scores_top10.csv,cell_CD4_T_cell,historical raw mean-z,matched,44,3.3306690738754696e-16,IL17A;CD40LG;IL2;IL17F;TNFSF8;KIF5C;AP3M2;IL7R;IL26;TTC39C
+ACT1,cell_Treg,data/cell_scores.csv,cell_Treg,historical raw mean-z,matched,44,6.661338147750939e-16,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089;ICA1;CPA5;DLGAP1-AS1;ADAT2;CXCR6;DUSP16;CDKN2A;MCF2L2
+ACT1,cell_Treg,data/cell_scores.csv,cell_Treg,raw mean-z,different fixed vs measured-first membership,44,0.5316292233782429,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1;IKZF2;CTLA4;ANKS1B;GPR19;CD27;IPCEF1;LINC01089
+ACT1,cell_Treg,data/cell_scores_top10.csv,cell_Treg,historical raw mean-z,matched,44,4.996003610813204e-16,FOXP3;RTKN2;CCR8;FANK1;PRG4;LAIR2;GNG8;BATF;FAM184A;MAGEH1
+ACT1,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,44,1.582067810090848e-15,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TRG-AS1;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5;CD101;SLF1;RNF166;RARRES3;CST7;GPR174;MTFP1
+ACT1,cell_CD8_cytotoxic_T_cell,data/cell_scores.csv,cell_CD8_cytotoxic_T_cell,raw mean-z,different fixed vs measured-first membership,44,0.279540373517687,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5;TRG-AS1;TNFSF9;GZMM;PTPN4;TUBA4A;CD244;SRSF7;AKAP5
+ACT1,cell_CD8_cytotoxic_T_cell,data/cell_scores_top10.csv,cell_CD8_cytotoxic_T_cell,historical raw mean-z,matched,44,1.1102230246251565e-15,CD8B;CD8A;ZNF683;TPRG1;KLRC4;FGFBP2;GZMH;LYAR;DTHD1;CCL5
+ACT1,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,historical raw mean-z,matched,44,4.996003610813204e-16,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3;BCO2;LINC00598;INO80B;AREG
+ACT1,cell_NK_ILC,data/cell_scores.csv,cell_NK_ILC,raw mean-z,different fixed vs measured-first membership,44,0.23218977979645633,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7;B3GNT7;IL22;TKTL1;SH2D1B;LINC01146;NCR1;PCDH9;SRGAP3;TXK;ALDOC;CASP3
+ACT1,cell_NK_ILC,data/cell_scores_top10.csv,cell_NK_ILC,historical raw mean-z,matched,44,3.608224830031759e-16,LINC00299;KLRF1;SPTSSB;TNFSF4;KRT81;GNLY;SPINK2;XCL1;MLC1;FXYD7
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,S2,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,1.734723475976807e-18,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,S1,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,S3,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,3.469446951953614e-18,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,8.673617379884035e-19,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,IL11,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,3.469446951953614e-18,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S3,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Arijs-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,3.469446951953614e-18,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,IL11,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Li-5,Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,2.168404344971009e-19,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Fibroblast_identity_25,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M4,Spearman rho,matched,44,6.938893903907228e-18,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Fibroblast_identity_25,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Friedrich_M5,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Friedrich_M4,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Spearman rho,matched,44,6.938893903907228e-18,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,6.938893903907228e-18,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_CCL19pos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_C3hi_RSPO3pos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,3.469446951953614e-18,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_Myofibroblast,Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_SOX6pos_POSTNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Thomas_UC_Myofibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,1.0842021724855044e-19,
+ACT1,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step2b/extended_score_correlations.csv,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,S1,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,S2,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,S2,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,S3,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,S3,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,IL11,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,IL11,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Arijs-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Li-5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Fibroblast_identity_25,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M4,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Friedrich_M5,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,1.1102230246251565e-16,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,8.673617379884035e-19,
+ACT1,Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_CCL19pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,2.7755575615628914e-17,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_C3hi_RSPO3pos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,5.551115123125783e-17,
+ACT1,Thomas_UC_Myofibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_SOX6pos_POSTNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFL_NOFIB_17,Full-score Spearman rho,matched,44,0.0,
+ACT1,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,INFLAMMATION_20,Full-score Spearman rho,matched,44,1.0842021724855044e-19,
+ACT1,Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,phase1_step3/nonoverlap_severity_correlations.csv,EPITHELIAL_DIFFERENTIATION_10,Full-score Spearman rho,matched,44,1.3877787807814457e-17,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,44,2.220446049250313e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,44,5.551115123125783e-17,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,44,2.220446049250313e-16,
+ACT1,S1,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,44,2.220446049250313e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,44,5.551115123125783e-17,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S2,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,44,0.0,MMP3;IL11;MMP1;MMP13;PTPRN;TNFRSF11B;WNT2;IL24;IL13RA2;FMO1;CXCL6;CHI3L1;THBS2;GAS1;COL10A1;SBSN;DAB1;STEAP1;FDCSP;ACKR4;AOX1;CEMIP;COL7A1;CRABP2;SOX11
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_CUR,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_LIG,historical unadjusted Pearson r,matched,44,3.3306690738754696e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,GP130_REC,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT3_TGT,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT3_noIFN,historical unadjusted Pearson r,matched,44,2.220446049250313e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT1_CUR,historical unadjusted Pearson r,matched,44,1.6653345369377348e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNG_noSTAT3,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_IFNA_noSTAT3,historical unadjusted Pearson r,matched,44,5.551115123125783e-17,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT4_TH1,historical unadjusted Pearson r,matched,44,0.0,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,H_STAT5,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,
+ACT1,S3,results/jak_stat_v1/agentA/r1_H1_partial_correlations.csv,STAT6_TH2,historical unadjusted Pearson r,matched,44,1.1102230246251565e-16,

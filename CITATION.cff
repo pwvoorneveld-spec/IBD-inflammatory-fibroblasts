@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Repository citation draft. Use the approved v7 author list and manuscript citation when those bibliographic details are available for public release."
+title: "IBD inflammatory fibroblasts: reproducibility materials"
+type: software
+authors:
+  - name: "IBD inflammatory fibroblast manuscript team (provisional)"
+version: "1.0.0"
+date-released: "2026-12-13"

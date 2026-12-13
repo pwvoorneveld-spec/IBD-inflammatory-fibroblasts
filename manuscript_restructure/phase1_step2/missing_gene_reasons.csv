@@ -1,0 +1,4 @@
+platform,signature,gene,n_unambiguous_probes,unambiguous_probe_ids,n_ambiguous_probes,ambiguous_probe_ids,reason
+GPL13158,S2,AC093772.1,0,,0,,No exact gene-symbol annotation on platform
+GPL570,S2,AC093772.1,0,,0,,No exact gene-symbol annotation on platform
+GPL6244,S2,AC093772.1,0,,0,,No exact gene-symbol annotation on platform

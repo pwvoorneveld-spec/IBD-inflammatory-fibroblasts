@@ -1,0 +1,349 @@
+panel,dataset,visit,signature,scope,series,n_patients,week,mean,ci_low,ci_high
+gse73661_vedolizumab_week_12_paired_s2_trajectories,GSE73661 vedolizumab,W12,S2,Visit overall,Paired mean,13,0,0.037562492703804226,-0.5884848981019181,0.6636098835095264
+gse73661_vedolizumab_week_12_paired_s2_trajectories,GSE73661 vedolizumab,W12,S2,Visit overall,Paired mean,13,12,-0.04270492890970122,-0.9117583682338383,0.8263485104144358
+gse73661_vedolizumab_week_12_s2_molecular_change,GSE73661 vedolizumab,W12,S2,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_s2_molecular_change,GSE73661 vedolizumab,W12,S2,By treatment sequence,vdz4w,13,12,-0.08026742161350547,-0.6529815656865585,0.4924467224595476
+gse73661_vedolizumab_week_12_s1_molecular_change,GSE73661 vedolizumab,W12,S1,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_s1_molecular_change,GSE73661 vedolizumab,W12,S1,By treatment sequence,vdz4w,13,12,-0.14798910036918478,-0.6670630186024074,0.3710848178640378
+gse73661_vedolizumab_week_12_osm_molecular_change,GSE73661 vedolizumab,W12,OSM,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_osm_molecular_change,GSE73661 vedolizumab,W12,OSM,By treatment sequence,vdz4w,13,12,-0.18558690034044123,-0.7731087665900237,0.40193496590914124
+gse73661_vedolizumab_week_12_osmr_molecular_change,GSE73661 vedolizumab,W12,OSMR,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_osmr_molecular_change,GSE73661 vedolizumab,W12,OSMR,By treatment sequence,vdz4w,13,12,-0.02187919438517539,-0.8533624388144441,0.8096040500440933
+gse73661_vedolizumab_week_12_osm_axis_molecular_change,GSE73661 vedolizumab,W12,OSM_AXIS,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_osm_axis_molecular_change,GSE73661 vedolizumab,W12,OSM_AXIS,By treatment sequence,vdz4w,13,12,-0.20379972967611223,-0.7253568142471342,0.31775735489490964
+gse73661_vedolizumab_week_12_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By treatment sequence,vdz4w,13,12,1.3712333886691648,0.3324465925586617,2.410020184779668
+gse73661_vedolizumab_week_12_infl_nofib_molecular_change,GSE73661 vedolizumab,W12,INFL_NOFIB,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_infl_nofib_molecular_change,GSE73661 vedolizumab,W12,INFL_NOFIB,By treatment sequence,vdz4w,13,12,-1.2679574529811082,-2.3444873433232543,-0.19142756263896188
+gse73661_vedolizumab_week_12_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz4w,13,0,0.0,,
+gse73661_vedolizumab_week_12_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz4w,13,12,0.28556824421460253,-0.7307012910234549,1.30183777945266
+gse73661_vedolizumab_week_12_s2_change_by_outcome,GSE73661 vedolizumab,W12,S2,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_s2_change_by_outcome,GSE73661 vedolizumab,W12,S2,By outcome,Unfavourable,10,12,0.16652398698510212,-0.4659261738418186,0.7989741478120229
+gse73661_vedolizumab_week_12_s2_change_by_outcome,GSE73661 vedolizumab,W12,S2,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_s2_change_by_outcome,GSE73661 vedolizumab,W12,S2,By outcome,Favourable,3,12,-0.9029054502755308,-2.7489816325680123,0.9431707320169508
+gse73661_vedolizumab_week_12_s1_change_by_outcome,GSE73661 vedolizumab,W12,S1,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_s1_change_by_outcome,GSE73661 vedolizumab,W12,S1,By outcome,Unfavourable,10,12,0.050974439701713684,-0.543091208106005,0.6450400875094323
+gse73661_vedolizumab_week_12_s1_change_by_outcome,GSE73661 vedolizumab,W12,S1,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_s1_change_by_outcome,GSE73661 vedolizumab,W12,S1,By outcome,Favourable,3,12,-0.8112009006055131,-2.506874741831449,0.8844729406204227
+gse73661_vedolizumab_week_12_osm_change_by_outcome,GSE73661 vedolizumab,W12,OSM,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_osm_change_by_outcome,GSE73661 vedolizumab,W12,OSM,By outcome,Unfavourable,10,12,-0.1931427868664822,-0.9794911762587387,0.5932056025257743
+gse73661_vedolizumab_week_12_osm_change_by_outcome,GSE73661 vedolizumab,W12,OSM,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_osm_change_by_outcome,GSE73661 vedolizumab,W12,OSM,By outcome,Favourable,3,12,-0.16040061192030472,-1.3591242537600539,1.0383230299194444
+gse73661_vedolizumab_week_12_osmr_change_by_outcome,GSE73661 vedolizumab,W12,OSMR,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_osmr_change_by_outcome,GSE73661 vedolizumab,W12,OSMR,By outcome,Unfavourable,10,12,0.28386428390890595,-0.6387213583643114,1.2064499261821233
+gse73661_vedolizumab_week_12_osmr_change_by_outcome,GSE73661 vedolizumab,W12,OSMR,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_osmr_change_by_outcome,GSE73661 vedolizumab,W12,OSMR,By outcome,Favourable,3,12,-1.0410241220321133,-4.4192541401308825,2.3372058960666555
+gse73661_vedolizumab_week_12_osm_axis_change_by_outcome,GSE73661 vedolizumab,W12,OSM_AXIS,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_osm_axis_change_by_outcome,GSE73661 vedolizumab,W12,OSM_AXIS,By outcome,Unfavourable,10,12,-0.06910253766850347,-0.6987523386643284,0.5605472633273214
+gse73661_vedolizumab_week_12_osm_axis_change_by_outcome,GSE73661 vedolizumab,W12,OSM_AXIS,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_osm_axis_change_by_outcome,GSE73661 vedolizumab,W12,OSM_AXIS,By outcome,Favourable,3,12,-0.6527903697014749,-2.5610327780239497,1.2554520386209997
+gse73661_vedolizumab_week_12_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By outcome,Unfavourable,10,12,0.6328381638739637,-0.18556546535178886,1.4512417930997163
+gse73661_vedolizumab_week_12_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W12,Fibroblast_identity_25,By outcome,Favourable,3,12,3.832550804653169,3.4253467156137445,4.239754893692593
+gse73661_vedolizumab_week_12_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W12,INFL_NOFIB,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W12,INFL_NOFIB,By outcome,Unfavourable,10,12,-0.8838229703607517,-2.0703986401151586,0.30275269939365523
+gse73661_vedolizumab_week_12_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W12,INFL_NOFIB,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W12,INFL_NOFIB,By outcome,Favourable,3,12,-2.548405728382297,-7.171555494640796,2.074744037876202
+gse73661_vedolizumab_week_12_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,10,0,0.0,,
+gse73661_vedolizumab_week_12_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,10,12,-0.12897126940043047,-1.208441574405935,0.9504990356050741
+gse73661_vedolizumab_week_12_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,3,0,0.0,,
+gse73661_vedolizumab_week_12_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W12,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,3,12,1.667366622931379,-2.6349777136096995,5.969710959472457
+gse73661_vedolizumab_week_52_paired_s2_trajectories,GSE73661 vedolizumab,W52,S2,Visit overall,Paired mean,19,0,-0.20547962907760559,-0.6778006994082781,0.26684144125306697
+gse73661_vedolizumab_week_52_paired_s2_trajectories,GSE73661 vedolizumab,W52,S2,Visit overall,Paired mean,19,52,-0.9560823909754564,-1.3936814268592463,-0.5184833550916665
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz4w,8,52,-0.7994593929702488,-2.0303034034267373,0.4313846174862396
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_vdz8w,1,52,-1.686104004365879,,
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_vdz4w,8,52,-0.7057819384950197,-1.189834498936827,-0.2217293780532124
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_s2_molecular_change,GSE73661 vedolizumab,W52,S2,By treatment sequence,vdz_plac,2,52,-0.2667089099855695,-5.856095778178352,5.322677958207214
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz4w,8,52,-0.7761589863163797,-2.0916673175522487,0.5393493449194894
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_vdz8w,1,52,-1.3986462611214487,,
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_vdz4w,8,52,-0.8761551801971812,-1.5095790430127327,-0.24273131738162967
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_s1_molecular_change,GSE73661 vedolizumab,W52,S1,By treatment sequence,vdz_plac,2,52,-0.10763604639666108,-9.834116071553918,9.618843978760594
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz4w,8,52,-0.4595382720327352,-1.4430755694742872,0.5239990254088169
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_vdz8w,1,52,-0.5377374948920859,,
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_vdz4w,8,52,-0.6556469094838838,-1.3607609061097414,0.0494670871419739
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_osm_molecular_change,GSE73661 vedolizumab,W52,OSM,By treatment sequence,vdz_plac,2,52,-0.303243918291501,-2.224587075129114,1.6180992385461122
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz4w,8,52,-1.1335281812559372,-2.864130889997459,0.5970745274855849
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_vdz8w,1,52,-4.544812102201089,,
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_vdz4w,8,52,-2.1159871842287137,-3.319885709201779,-0.9120886592556485
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_molecular_change,GSE73661 vedolizumab,W52,OSMR,By treatment sequence,vdz_plac,2,52,-1.4294211840362105,-16.279766333567178,13.420923965494756
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz4w,8,52,-0.8151228714311096,-2.323300612661871,0.6930548697996521
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_vdz8w,1,52,-1.3372687402508505,,
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_vdz4w,8,52,-0.943163425797686,-1.5845354534528167,-0.3017913981425553
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_molecular_change,GSE73661 vedolizumab,W52,OSM_AXIS,By treatment sequence,vdz_plac,2,52,-0.6960647113194736,-2.638836318907498,1.2467068962685512
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz4w,8,52,0.4596770164182456,-1.2478702421126868,2.167224274949178
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_vdz8w,1,52,0.7576989520424177,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_vdz4w,8,52,1.8600755474952115,0.5764707454528526,3.1436803495375703
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By treatment sequence,vdz_plac,2,52,1.0449360044441467,-21.12337891574221,23.213250924630504
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz4w,8,52,-1.4041009582283155,-3.9476522276397845,1.1394503111831535
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_vdz8w,1,52,-4.081497520377283,,
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_vdz4w,8,52,-3.1916795077658016,-4.744151932404467,-1.6392070831271364
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_molecular_change,GSE73661 vedolizumab,W52,INFL_NOFIB,By treatment sequence,vdz_plac,2,52,-3.1762476367268055,-31.623608996856525,25.271113723402912
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz4w,8,52,1.485945501845472,-0.33377310359021206,3.3056641072811557
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz8w,1,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz8w,1,52,3.741725500556857,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz4w,8,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz4w,8,52,1.9725512375173961,1.2786230472742441,2.666479427760548
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_plac,2,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_plac,2,52,2.186689777236879,-6.368109634948995,10.741489189422753
+gse73661_vedolizumab_week_52_s2_change_by_outcome,GSE73661 vedolizumab,W52,S2,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_s2_change_by_outcome,GSE73661 vedolizumab,W52,S2,By outcome,Unfavourable,6,52,-0.006002359447262555,-1.2386107862564293,1.2266060673619044
+gse73661_vedolizumab_week_52_s2_change_by_outcome,GSE73661 vedolizumab,W52,S2,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_s2_change_by_outcome,GSE73661 vedolizumab,W52,S2,By outcome,Favourable,13,52,-1.0942644861058148,-1.5728139333416236,-0.6157150388700061
+gse73661_vedolizumab_week_52_s1_change_by_outcome,GSE73661 vedolizumab,W52,S1,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_s1_change_by_outcome,GSE73661 vedolizumab,W52,S1,By outcome,Unfavourable,6,52,0.0771867237739109,-1.105403920260502,1.259777367808324
+gse73661_vedolizumab_week_52_s1_change_by_outcome,GSE73661 vedolizumab,W52,S1,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_s1_change_by_outcome,GSE73661 vedolizumab,W52,S1,By outcome,Favourable,13,52,-1.1765809252820554,-1.7572710096428494,-0.5958908409212614
+gse73661_vedolizumab_week_52_osm_change_by_outcome,GSE73661 vedolizumab,W52,OSM,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_osm_change_by_outcome,GSE73661 vedolizumab,W52,OSM,By outcome,Unfavourable,6,52,-0.18368067792294182,-1.5081088395943945,1.1407474837485108
+gse73661_vedolizumab_week_52_osm_change_by_outcome,GSE73661 vedolizumab,W52,OSM,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_osm_change_by_outcome,GSE73661 vedolizumab,W52,OSM,By outcome,Favourable,13,52,-0.6895094396977223,-1.1156783146937985,-0.26334056470164596
+gse73661_vedolizumab_week_52_osmr_change_by_outcome,GSE73661 vedolizumab,W52,OSMR,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_change_by_outcome,GSE73661 vedolizumab,W52,OSMR,By outcome,Unfavourable,6,52,0.1430810215539051,-1.1760305542303913,1.4621925973382015
+gse73661_vedolizumab_week_52_osmr_change_by_outcome,GSE73661 vedolizumab,W52,OSMR,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_osmr_change_by_outcome,GSE73661 vedolizumab,W52,OSMR,By outcome,Favourable,13,52,-2.635251040267242,-3.411122806417255,-1.8593792741172295
+gse73661_vedolizumab_week_52_osm_axis_change_by_outcome,GSE73661 vedolizumab,W52,OSM_AXIS,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_change_by_outcome,GSE73661 vedolizumab,W52,OSM_AXIS,By outcome,Unfavourable,6,52,-0.19141012468861787,-1.675731642134489,1.292911392757253
+gse73661_vedolizumab_week_52_osm_axis_change_by_outcome,GSE73661 vedolizumab,W52,OSM_AXIS,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_osm_axis_change_by_outcome,GSE73661 vedolizumab,W52,OSM_AXIS,By outcome,Favourable,13,52,-1.203632907122189,-1.8345488242139019,-0.572716990030476
+gse73661_vedolizumab_week_52_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By outcome,Unfavourable,6,52,-0.8856720076711051,-2.251837084884559,0.4804930695423486
+gse73661_vedolizumab_week_52_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W52,Fibroblast_identity_25,By outcome,Favourable,13,52,2.0553556552511534,1.3615079823298242,2.7492033281724826
+gse73661_vedolizumab_week_52_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W52,INFL_NOFIB,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W52,INFL_NOFIB,By outcome,Unfavourable,6,52,0.5906452495527912,-1.0054341945911833,2.1867246936967657
+gse73661_vedolizumab_week_52_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W52,INFL_NOFIB,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W52,INFL_NOFIB,By outcome,Favourable,13,52,-3.903392924546198,-4.709023590700303,-3.097762258392093
+gse73661_vedolizumab_week_52_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,6,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,6,52,0.5557800037739037,-0.9004468687858981,2.0120068763337056
+gse73661_vedolizumab_week_52_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,13,0,0.0,,
+gse73661_vedolizumab_week_52_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W52,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,13,52,2.4960306882530876,1.7401336885257028,3.2519276879804724
+gse73661_vedolizumab_week_6_paired_s2_trajectories,GSE73661 vedolizumab,W6,S2,Visit overall,Paired mean,27,0,-0.005974016974888926,-0.40905358698757543,0.3971055530377976
+gse73661_vedolizumab_week_6_paired_s2_trajectories,GSE73661 vedolizumab,W6,S2,Visit overall,Paired mean,27,6,-0.2546266352945731,-0.6553935051818336,0.1461402345926875
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_vdz8w,4,6,-0.7880217435953366,-1.3417004261079035,-0.2343430610827697
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_vdz4w,20,6,-0.06437211450545051,-0.6466950451327923,0.5179508161218912
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_s2_molecular_change,GSE73661 vedolizumab,W6,S2,By treatment sequence,vdz_plac,3,6,-0.7580304767137052,-1.156668921840383,-0.35939203158702726
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_vdz8w,4,6,-0.9639074702193555,-2.186939017683773,0.2591240772450618
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_vdz4w,20,6,-0.09341159862439577,-0.6163330457263559,0.42950984847756446
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_s1_molecular_change,GSE73661 vedolizumab,W6,S1,By treatment sequence,vdz_plac,3,6,-0.5427085786148382,-0.953192529476481,-0.13222462775319543
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_vdz8w,4,6,-0.2003174139069699,-0.6569766102343397,0.25634178242039996
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_vdz4w,20,6,-0.2951969320462244,-0.9589726661289559,0.3685788020365071
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_osm_molecular_change,GSE73661 vedolizumab,W6,OSM,By treatment sequence,vdz_plac,3,6,-0.41617288126979163,-1.1769553532061254,0.34460959066654223
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_vdz8w,4,6,-1.2477019593352172,-3.3718379591844885,0.876434040514054
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_vdz4w,20,6,-0.28419915237973087,-0.7866034598004381,0.21820515504097632
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_osmr_molecular_change,GSE73661 vedolizumab,W6,OSMR,By treatment sequence,vdz_plac,3,6,-0.98464548410109,-3.648191352053303,1.6789003838511234
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_vdz8w,4,6,-0.6609355157509568,-1.7768576138345735,0.4549865823326601
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_vdz4w,20,6,-0.27570437952507365,-0.7761461692682589,0.22473741021811156
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_osm_axis_molecular_change,GSE73661 vedolizumab,W6,OSM_AXIS,By treatment sequence,vdz_plac,3,6,-0.5220941564255891,-0.7865591252135803,-0.2576291876375979
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_vdz8w,4,6,0.5461715737760597,0.161160452201133,0.9311826953509865
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_vdz4w,20,6,0.860328391028963,0.13688234390898057,1.5837744381489454
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_fibroblast_identity_25_molecular_change,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By treatment sequence,vdz_plac,3,6,0.21357486414857316,-3.661019902342026,4.088169630639173
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_vdz8w,4,6,-0.833380898499288,-2.1955879785372083,0.5288261815386323
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_vdz4w,20,6,-0.9230242546734159,-1.7312920031568217,-0.11475650619000988
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_infl_nofib_molecular_change,GSE73661 vedolizumab,W6,INFL_NOFIB,By treatment sequence,vdz_plac,3,6,-1.730509671771746,-5.873255083195598,2.4122357396521057
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz8w,4,0,0.0,,
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz8w,4,6,0.6886210456069557,-0.14755219923865537,1.5247942904525669
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz4w,20,0,0.0,,
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_vdz4w,20,6,0.27347910831095723,-0.12889354200640368,0.6758517586283181
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_plac,3,0,0.0,,
+gse73661_vedolizumab_week_6_epithelial_differentiation_molecular_change,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By treatment sequence,vdz_plac,3,6,1.0898108347436726,-0.7377118756280947,2.91733354511544
+gse73661_vedolizumab_week_6_s2_change_by_outcome,GSE73661 vedolizumab,W6,S2,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_s2_change_by_outcome,GSE73661 vedolizumab,W6,S2,By outcome,Unfavourable,21,6,-0.17617451811084106,-0.7451508170871792,0.3928017808654971
+gse73661_vedolizumab_week_6_s2_change_by_outcome,GSE73661 vedolizumab,W6,S2,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_s2_change_by_outcome,GSE73661 vedolizumab,W6,S2,By outcome,Favourable,6,6,-0.502325969050635,-0.8966751868015239,-0.10797675129974599
+gse73661_vedolizumab_week_6_s1_change_by_outcome,GSE73661 vedolizumab,W6,S1,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_s1_change_by_outcome,GSE73661 vedolizumab,W6,S1,By outcome,Unfavourable,21,6,-0.23220464617170608,-0.7682581798337874,0.3038488874903752
+gse73661_vedolizumab_week_6_s1_change_by_outcome,GSE73661 vedolizumab,W6,S1,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_s1_change_by_outcome,GSE73661 vedolizumab,W6,S1,By outcome,Favourable,6,6,-0.4126150032673375,-0.7206479696529584,-0.10458203688171663
+gse73661_vedolizumab_week_6_osm_change_by_outcome,GSE73661 vedolizumab,W6,OSM,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_osm_change_by_outcome,GSE73661 vedolizumab,W6,OSM,By outcome,Unfavourable,21,6,-0.25601584715415765,-0.8818751081009966,0.3698434137926812
+gse73661_vedolizumab_week_6_osm_change_by_outcome,GSE73661 vedolizumab,W6,OSM,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_osm_change_by_outcome,GSE73661 vedolizumab,W6,OSM,By outcome,Favourable,6,6,-0.4295656916874051,-0.8452285166639604,-0.013902866710849782
+gse73661_vedolizumab_week_6_osmr_change_by_outcome,GSE73661 vedolizumab,W6,OSMR,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_osmr_change_by_outcome,GSE73661 vedolizumab,W6,OSMR,By outcome,Unfavourable,21,6,-0.2686905246767675,-0.7646633651162568,0.22728231576272173
+gse73661_vedolizumab_week_6_osmr_change_by_outcome,GSE73661 vedolizumab,W6,OSMR,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_osmr_change_by_outcome,GSE73661 vedolizumab,W6,OSMR,By outcome,Favourable,6,6,-1.3310377198377734,-2.315626130314004,-0.3464493093615427
+gse73661_vedolizumab_week_6_osm_axis_change_by_outcome,GSE73661 vedolizumab,W6,OSM_AXIS,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_osm_axis_change_by_outcome,GSE73661 vedolizumab,W6,OSM_AXIS,By outcome,Unfavourable,21,6,-0.30639939555590584,-0.7970016507822937,0.18420285967048206
+gse73661_vedolizumab_week_6_osm_axis_change_by_outcome,GSE73661 vedolizumab,W6,OSM_AXIS,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_osm_axis_change_by_outcome,GSE73661 vedolizumab,W6,OSM_AXIS,By outcome,Favourable,6,6,-0.5482874693513408,-0.8053213942951144,-0.2912535444075671
+gse73661_vedolizumab_week_6_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By outcome,Unfavourable,21,6,0.6328295357520917,0.037944160035601304,1.2277149114685821
+gse73661_vedolizumab_week_6_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_fibroblast_identity_25_change_by_outcome,GSE73661 vedolizumab,W6,Fibroblast_identity_25,By outcome,Favourable,6,6,1.123759742889215,-0.7784654742822013,3.0259849600606312
+gse73661_vedolizumab_week_6_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W6,INFL_NOFIB,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W6,INFL_NOFIB,By outcome,Unfavourable,21,6,-0.6659505049948418,-1.2964454772385836,-0.035455532751099916
+gse73661_vedolizumab_week_6_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W6,INFL_NOFIB,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_infl_nofib_change_by_outcome,GSE73661 vedolizumab,W6,INFL_NOFIB,By outcome,Favourable,6,6,-2.1667628496481712,-4.123242547297478,-0.21028315199886416
+gse73661_vedolizumab_week_6_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,21,0,0.0,,
+gse73661_vedolizumab_week_6_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,21,6,0.22971604099817503,-0.12544970460580138,0.5848817866021514
+gse73661_vedolizumab_week_6_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,6,0,0.0,,
+gse73661_vedolizumab_week_6_epithelial_differentiation_change_by_outcome,GSE73661 vedolizumab,W6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,6,6,1.1115769986527184,0.4134089971076841,1.8097450001977529
+gse245890_tofacitinib_week_24_paired_s2_trajectories,Tofacitinib bulk,W24,S2,Visit overall,Paired mean,12,0,-0.11139245243937879,-0.8133590894389963,0.5905741845602387
+gse245890_tofacitinib_week_24_paired_s2_trajectories,Tofacitinib bulk,W24,S2,Visit overall,Paired mean,12,24,-0.5837117923597837,-1.2260288430930752,0.05860525837350805
+gse245890_tofacitinib_week_24_s2_molecular_change,Tofacitinib bulk,W24,S2,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_s2_molecular_change,Tofacitinib bulk,W24,S2,Visit overall,Paired mean,12,24,-0.47231933992040487,-1.3934680089585703,0.4488293291177604
+gse245890_tofacitinib_week_24_s1_molecular_change,Tofacitinib bulk,W24,S1,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_s1_molecular_change,Tofacitinib bulk,W24,S1,Visit overall,Paired mean,12,24,-0.2347707094356789,-1.0663437871741013,0.5968023683027436
+gse245890_tofacitinib_week_24_osm_molecular_change,Tofacitinib bulk,W24,OSM,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_osm_molecular_change,Tofacitinib bulk,W24,OSM,Visit overall,Paired mean,12,24,-0.21821933597330126,-0.9345942863848745,0.49815561443827205
+gse245890_tofacitinib_week_24_osmr_molecular_change,Tofacitinib bulk,W24,OSMR,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_osmr_molecular_change,Tofacitinib bulk,W24,OSMR,Visit overall,Paired mean,12,24,0.04924599099866228,-0.7123990363883008,0.8108910183856255
+gse245890_tofacitinib_week_24_osm_axis_molecular_change,Tofacitinib bulk,W24,OSM_AXIS,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_osm_axis_molecular_change,Tofacitinib bulk,W24,OSM_AXIS,Visit overall,Paired mean,12,24,-0.3192015814613182,-1.0532735861021325,0.41487042317949613
+gse245890_tofacitinib_week_24_fibroblast_identity_25_molecular_change,Tofacitinib bulk,W24,Fibroblast_identity_25,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_fibroblast_identity_25_molecular_change,Tofacitinib bulk,W24,Fibroblast_identity_25,Visit overall,Paired mean,12,24,1.0954621129301507,0.2437178523372997,1.9472063735230019
+gse245890_tofacitinib_week_24_infl_nofib_molecular_change,Tofacitinib bulk,W24,INFL_NOFIB,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_infl_nofib_molecular_change,Tofacitinib bulk,W24,INFL_NOFIB,Visit overall,Paired mean,12,24,-0.8548439394627824,-1.7590331758992672,0.0493452969737026
+gse245890_tofacitinib_week_24_epithelial_differentiation_molecular_change,Tofacitinib bulk,W24,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,12,0,0.0,,
+gse245890_tofacitinib_week_24_epithelial_differentiation_molecular_change,Tofacitinib bulk,W24,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,12,24,0.22223172749833445,-0.45014636106949546,0.8946098160661643
+gse16879_infliximab_week_4_to_6_paired_s2_trajectories,Leuven UC,W4–6,S2,Visit overall,Paired mean,24,0,-1.850371707708594e-17,-0.4222629665043184,0.4222629665043184
+gse16879_infliximab_week_4_to_6_paired_s2_trajectories,Leuven UC,W4–6,S2,Visit overall,Paired mean,24,5,-0.8730253573592915,-1.3784651460641637,-0.3675855686544195
+gse16879_infliximab_week_4_to_6_s2_molecular_change,Leuven UC,W4–6,S2,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_s2_molecular_change,Leuven UC,W4–6,S2,Visit overall,Paired mean,24,5,-0.8730253573592915,-1.4657442944294772,-0.280306420289106
+gse16879_infliximab_week_4_to_6_s1_molecular_change,Leuven UC,W4–6,S1,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_s1_molecular_change,Leuven UC,W4–6,S1,Visit overall,Paired mean,24,5,-0.9325133277188624,-1.489812446543698,-0.3752142088940269
+gse16879_infliximab_week_4_to_6_osm_molecular_change,Leuven UC,W4–6,OSM,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_molecular_change,Leuven UC,W4–6,OSM,Visit overall,Paired mean,24,5,-0.8121670400014401,-1.3379540671179426,-0.28638001288493764
+gse16879_infliximab_week_4_to_6_osmr_molecular_change,Leuven UC,W4–6,OSMR,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_osmr_molecular_change,Leuven UC,W4–6,OSMR,Visit overall,Paired mean,24,5,-1.0497241118656635,-1.7161646566028512,-0.38328356712847567
+gse16879_infliximab_week_4_to_6_osm_axis_molecular_change,Leuven UC,W4–6,OSM_AXIS,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_axis_molecular_change,Leuven UC,W4–6,OSM_AXIS,Visit overall,Paired mean,24,5,-0.7976772303213603,-1.2708814725715514,-0.3244729880711691
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_molecular_change,Leuven UC,W4–6,Fibroblast_identity_25,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_molecular_change,Leuven UC,W4–6,Fibroblast_identity_25,Visit overall,Paired mean,24,5,0.9499016732906403,0.1728135874851201,1.7269897590961607
+gse16879_infliximab_week_4_to_6_infl_nofib_molecular_change,Leuven UC,W4–6,INFL_NOFIB,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_infl_nofib_molecular_change,Leuven UC,W4–6,INFL_NOFIB,Visit overall,Paired mean,24,5,-4.1821753666687655,-5.901810613708514,-2.4625401196290175
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_molecular_change,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,24,0,0.0,,
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_molecular_change,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,24,5,1.536380498040604,0.7234346014354316,2.349326394645776
+gse16879_infliximab_week_4_to_6_s2_change_by_outcome,Leuven UC,W4–6,S2,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_s2_change_by_outcome,Leuven UC,W4–6,S2,By outcome,Favourable,8,5,-1.146539768652887,-1.6379657108208676,-0.6551138264849066
+gse16879_infliximab_week_4_to_6_s2_change_by_outcome,Leuven UC,W4–6,S2,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_s2_change_by_outcome,Leuven UC,W4–6,S2,By outcome,Unfavourable,16,5,-0.7362681517124937,-1.6279218506818607,0.15538554725687326
+gse16879_infliximab_week_4_to_6_s1_change_by_outcome,Leuven UC,W4–6,S1,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_s1_change_by_outcome,Leuven UC,W4–6,S1,By outcome,Favourable,8,5,-1.1634447517972872,-1.6389682836714554,-0.687921219923119
+gse16879_infliximab_week_4_to_6_s1_change_by_outcome,Leuven UC,W4–6,S1,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_s1_change_by_outcome,Leuven UC,W4–6,S1,By outcome,Unfavourable,16,5,-0.8170476156796499,-1.6557252831824578,0.021630051823157914
+gse16879_infliximab_week_4_to_6_osm_change_by_outcome,Leuven UC,W4–6,OSM,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_change_by_outcome,Leuven UC,W4–6,OSM,By outcome,Favourable,8,5,-1.1310207849213492,-1.6537048796724356,-0.6083366901702627
+gse16879_infliximab_week_4_to_6_osm_change_by_outcome,Leuven UC,W4–6,OSM,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_change_by_outcome,Leuven UC,W4–6,OSM,By outcome,Unfavourable,16,5,-0.6527401675414857,-1.4274255900726263,0.1219452549896548
+gse16879_infliximab_week_4_to_6_osmr_change_by_outcome,Leuven UC,W4–6,OSMR,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_osmr_change_by_outcome,Leuven UC,W4–6,OSMR,By outcome,Favourable,8,5,-1.7906253148156672,-2.265870098110252,-1.3153805315210825
+gse16879_infliximab_week_4_to_6_osmr_change_by_outcome,Leuven UC,W4–6,OSMR,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_osmr_change_by_outcome,Leuven UC,W4–6,OSMR,By outcome,Unfavourable,16,5,-0.6792735103906617,-1.6368607315677857,0.27831371078646217
+gse16879_infliximab_week_4_to_6_osm_axis_change_by_outcome,Leuven UC,W4–6,OSM_AXIS,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_axis_change_by_outcome,Leuven UC,W4–6,OSM_AXIS,By outcome,Favourable,8,5,-0.919434576682042,-1.4030718651041274,-0.4357972882599566
+gse16879_infliximab_week_4_to_6_osm_axis_change_by_outcome,Leuven UC,W4–6,OSM_AXIS,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_osm_axis_change_by_outcome,Leuven UC,W4–6,OSM_AXIS,By outcome,Unfavourable,16,5,-0.7367985571410195,-1.443232769406321,-0.03036434487571804
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,Leuven UC,W4–6,Fibroblast_identity_25,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,Leuven UC,W4–6,Fibroblast_identity_25,By outcome,Favourable,8,5,2.0215804161084248,0.34943858784855175,3.6937222443682978
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,Leuven UC,W4–6,Fibroblast_identity_25,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,Leuven UC,W4–6,Fibroblast_identity_25,By outcome,Unfavourable,16,5,0.4140623018817482,-0.4126865828322782,1.2408111865957747
+gse16879_infliximab_week_4_to_6_infl_nofib_change_by_outcome,Leuven UC,W4–6,INFL_NOFIB,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_infl_nofib_change_by_outcome,Leuven UC,W4–6,INFL_NOFIB,By outcome,Favourable,8,5,-7.405494971819194,-9.028193267999715,-5.782796675638673
+gse16879_infliximab_week_4_to_6_infl_nofib_change_by_outcome,Leuven UC,W4–6,INFL_NOFIB,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_infl_nofib_change_by_outcome,Leuven UC,W4–6,INFL_NOFIB,By outcome,Unfavourable,16,5,-2.570515564093551,-4.658892191513456,-0.4821389366736457
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,8,0,0.0,,
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,8,5,2.955724593070289,1.875176752921298,4.036272433219279
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,16,0,0.0,,
+gse16879_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,Leuven UC,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,16,5,0.8267084505257616,-0.1401104710268326,1.7935273720783558
+gse73661_infliximab_week_4_to_6_paired_s2_trajectories,GSE73661 IFX,W4–6,S2,Visit overall,Paired mean,23,0,-4.827056628805028e-17,-0.43243242758275596,0.43243242758275585
+gse73661_infliximab_week_4_to_6_paired_s2_trajectories,GSE73661 IFX,W4–6,S2,Visit overall,Paired mean,23,5,-0.8073728693412541,-1.2959573388844785,-0.31878839979802964
+gse73661_infliximab_week_4_to_6_s2_molecular_change,GSE73661 IFX,W4–6,S2,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_s2_molecular_change,GSE73661 IFX,W4–6,S2,Visit overall,Paired mean,23,5,-0.8073728693412541,-1.4100468171522254,-0.20469892153028268
+gse73661_infliximab_week_4_to_6_s1_molecular_change,GSE73661 IFX,W4–6,S1,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_s1_molecular_change,GSE73661 IFX,W4–6,S1,Visit overall,Paired mean,23,5,-0.9337457034475567,-1.5312943841386542,-0.33619702275645935
+gse73661_infliximab_week_4_to_6_osm_molecular_change,GSE73661 IFX,W4–6,OSM,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_molecular_change,GSE73661 IFX,W4–6,OSM,Visit overall,Paired mean,23,5,-0.7985291406801787,-1.348698398719066,-0.24835988264129127
+gse73661_infliximab_week_4_to_6_osmr_molecular_change,GSE73661 IFX,W4–6,OSMR,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_osmr_molecular_change,GSE73661 IFX,W4–6,OSMR,Visit overall,Paired mean,23,5,-1.1368027922999109,-1.9276731533911802,-0.3459324312086415
+gse73661_infliximab_week_4_to_6_osm_axis_molecular_change,GSE73661 IFX,W4–6,OSM_AXIS,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_axis_molecular_change,GSE73661 IFX,W4–6,OSM_AXIS,Visit overall,Paired mean,23,5,-0.8498325656201662,-1.3922533725367994,-0.307411758703533
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_molecular_change,GSE73661 IFX,W4–6,Fibroblast_identity_25,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_molecular_change,GSE73661 IFX,W4–6,Fibroblast_identity_25,Visit overall,Paired mean,23,5,0.7123076480379175,-0.05749594787740597,1.482111243953241
+gse73661_infliximab_week_4_to_6_infl_nofib_molecular_change,GSE73661 IFX,W4–6,INFL_NOFIB,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_infl_nofib_molecular_change,GSE73661 IFX,W4–6,INFL_NOFIB,Visit overall,Paired mean,23,5,-3.8446495046020717,-5.570826783506679,-2.118472225697464
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_molecular_change,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,23,0,0.0,,
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_molecular_change,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,Visit overall,Paired mean,23,5,2.233609381822219,1.0513545483312834,3.415864215313155
+gse73661_infliximab_week_4_to_6_s2_change_by_outcome,GSE73661 IFX,W4–6,S2,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_s2_change_by_outcome,GSE73661 IFX,W4–6,S2,By outcome,Unfavourable,15,5,-0.5742219588612367,-1.462529543467991,0.31408562574551746
+gse73661_infliximab_week_4_to_6_s2_change_by_outcome,GSE73661 IFX,W4–6,S2,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_s2_change_by_outcome,GSE73661 IFX,W4–6,S2,By outcome,Favourable,8,5,-1.2445308264912864,-1.904685387527989,-0.5843762654545838
+gse73661_infliximab_week_4_to_6_s1_change_by_outcome,GSE73661 IFX,W4–6,S1,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_s1_change_by_outcome,GSE73661 IFX,W4–6,S1,By outcome,Unfavourable,15,5,-0.758420888559694,-1.6689103942668018,0.1520686171474136
+gse73661_infliximab_week_4_to_6_s1_change_by_outcome,GSE73661 IFX,W4–6,S1,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_s1_change_by_outcome,GSE73661 IFX,W4–6,S1,By outcome,Favourable,8,5,-1.2624797313622995,-1.7948127889667305,-0.7301466737578685
+gse73661_infliximab_week_4_to_6_osm_change_by_outcome,GSE73661 IFX,W4–6,OSM,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_change_by_outcome,GSE73661 IFX,W4–6,OSM,By outcome,Unfavourable,15,5,-0.5292857438506399,-1.2991692905383596,0.24059780283708
+gse73661_infliximab_week_4_to_6_osm_change_by_outcome,GSE73661 IFX,W4–6,OSM,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_change_by_outcome,GSE73661 IFX,W4–6,OSM,By outcome,Favourable,8,5,-1.3033605097355643,-2.0394118566261965,-0.567309162844932
+gse73661_infliximab_week_4_to_6_osmr_change_by_outcome,GSE73661 IFX,W4–6,OSMR,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_osmr_change_by_outcome,GSE73661 IFX,W4–6,OSMR,By outcome,Unfavourable,15,5,-0.5953764967366364,-1.675567713715148,0.4848147202418751
+gse73661_infliximab_week_4_to_6_osmr_change_by_outcome,GSE73661 IFX,W4–6,OSMR,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_osmr_change_by_outcome,GSE73661 IFX,W4–6,OSMR,By outcome,Favourable,8,5,-2.1519770964810507,-3.0275622687263564,-1.2763919242357449
+gse73661_infliximab_week_4_to_6_osm_axis_change_by_outcome,GSE73661 IFX,W4–6,OSM_AXIS,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_axis_change_by_outcome,GSE73661 IFX,W4–6,OSM_AXIS,By outcome,Unfavourable,15,5,-0.6550061923440963,-1.4519022663499235,0.1418898816617309
+gse73661_infliximab_week_4_to_6_osm_axis_change_by_outcome,GSE73661 IFX,W4–6,OSM_AXIS,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_osm_axis_change_by_outcome,GSE73661 IFX,W4–6,OSM_AXIS,By outcome,Favourable,8,5,-1.2151320155127974,-1.8460954003898422,-0.5841686306357524
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,GSE73661 IFX,W4–6,Fibroblast_identity_25,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,GSE73661 IFX,W4–6,Fibroblast_identity_25,By outcome,Unfavourable,15,5,0.11833426352762183,-0.5724213842099428,0.8090899112651864
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,GSE73661 IFX,W4–6,Fibroblast_identity_25,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_fibroblast_identity_25_change_by_outcome,GSE73661 IFX,W4–6,Fibroblast_identity_25,By outcome,Favourable,8,5,1.8260077439947215,0.018484324017724818,3.6335311639717185
+gse73661_infliximab_week_4_to_6_infl_nofib_change_by_outcome,GSE73661 IFX,W4–6,INFL_NOFIB,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_infl_nofib_change_by_outcome,GSE73661 IFX,W4–6,INFL_NOFIB,By outcome,Unfavourable,15,5,-1.8940019008570166,-3.623531599790376,-0.1644722019236573
+gse73661_infliximab_week_4_to_6_infl_nofib_change_by_outcome,GSE73661 IFX,W4–6,INFL_NOFIB,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_infl_nofib_change_by_outcome,GSE73661 IFX,W4–6,INFL_NOFIB,By outcome,Favourable,8,5,-7.50211376162405,-9.73444047072659,-5.26978705252151
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,15,0,0.0,,
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Unfavourable,15,5,0.9047623253295499,-0.44328498168251473,2.2528096323416147
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,8,0,0.0,,
+gse73661_infliximab_week_4_to_6_epithelial_differentiation_change_by_outcome,GSE73661 IFX,W4–6,EPITHELIAL_DIFFERENTIATION,By outcome,Favourable,8,5,4.725197612745974,3.9956771620716243,5.454718063420323

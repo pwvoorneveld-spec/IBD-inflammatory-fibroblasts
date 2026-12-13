@@ -1,0 +1,45 @@
+level,programme,population,measure,n_donors,median,q1,q3
+Broad lineage,S2,B_cell,score,21,-0.39057083200593273,-0.43270196478987333,-0.31363995206402007
+Broad lineage,S2,CD4_cytotoxic_lo_T_cell,score,21,-0.2887241996571968,-0.31748736892526813,-0.20415841146444244
+Broad lineage,S2,CD8_cytotoxic_hi_T_cell_NK,score,21,-0.2555620722388795,-0.37610947068755207,-0.21020450487188302
+Broad lineage,S2,Epithelium_non_ileal,score,20,0.011180654082932756,-0.07384823640657984,0.11718416668368084
+Broad lineage,S2,Myeloid,score,19,-0.2672702571496093,-0.3772937616549091,-0.11488996836945253
+Broad lineage,S2,Plasma_cell,score,21,-0.39030631238740837,-0.42306345312965815,-0.34552683339990364
+Broad lineage,S2,Stroma,score,21,1.4962099575381638,1.1459016505589938,1.8223948259095306
+Broad lineage,S2,ILC,score,1,-0.5436137245194971,-0.5436137245194971,-0.5436137245194971
+Published fibroblast/perivascular state,S2,ABCA8pos WNT2Bpos FOShi fibroblast,score,16,1.3751913352605454,0.8724383982620536,2.2294529552636044
+Published fibroblast/perivascular state,S2,ABCA8pos WNT2Bpos FOSlo fibroblast,score,17,1.3431387183429622,0.8814579342758049,2.429469091342697
+Published fibroblast/perivascular state,S2,Myofibroblast,score,11,1.251751980027531,0.6389960396702101,1.4550910887452089
+Published fibroblast/perivascular state,S2,NOTCH3hi TNClo pericyte,score,18,0.17084676318891526,-0.03025323708651078,0.2596289696346953
+Published fibroblast/perivascular state,S2,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,score,11,1.8112297209306214,1.4151372026759819,2.364112971121878
+Published fibroblast/perivascular state,S2,SOX6pos POSTNpos fibroblast,score,16,1.0901918734680875,0.8978679584317131,1.515850045677445
+Published fibroblast/perivascular state,S2,CD74hi HLADRB1hi arterial pericyte,score,19,0.19837052030771304,-0.034763444959493385,0.36720201197730906
+Published fibroblast/perivascular state,S2,NOTCH3hi MYH11pos pericyte,score,13,-0.02929187160081838,-0.11594647029806035,0.043268726679412006
+Published fibroblast/perivascular state,S2,NOTCH3hi TNChi LOXL2pos pericyte,score,12,0.6815006802531539,0.43010899627427207,0.9072329502796475
+Published fibroblast/perivascular state,S2,NOTCH3hi TNCint CCL19pos pericyte,score,12,0.06896018842266916,-0.08209178214563113,0.369711126135325
+Published fibroblast/perivascular state,S2,THY1pos FAPpos PDPNpos fibroblast,score,8,3.482022410867933,3.137323938819829,4.1584768396117
+Published fibroblast/perivascular state,S2,C3hi CCL19pos fibroblast,score,7,1.848537280676818,1.063912413231059,2.5129634721383827
+Published fibroblast/perivascular state,S2,C3hi RSPO3pos fibroblast,score,11,1.5181836252080145,0.8690397244960776,2.0864789677333295
+Published fibroblast/perivascular state,S2,CD74hi HLADRB1hi venous pericyte,score,3,0.16230495820371243,0.11324389307460606,0.6206631096261684
+Broad lineage,Fibroblast_identity_25,B_cell,score,21,-0.44331733974648785,-0.4719312268172365,-0.3921479330341762
+Broad lineage,Fibroblast_identity_25,CD4_cytotoxic_lo_T_cell,score,21,-0.22798371682785912,-0.29698181667714274,-0.20222216519708375
+Broad lineage,Fibroblast_identity_25,CD8_cytotoxic_hi_T_cell_NK,score,21,-0.29905142867133255,-0.3357465947056105,-0.23322239998290872
+Broad lineage,Fibroblast_identity_25,Epithelium_non_ileal,score,20,-0.19904113314476307,-0.2822685674915583,-0.1495247256155974
+Broad lineage,Fibroblast_identity_25,Myeloid,score,19,-0.19919489094922688,-0.24311435600177694,-0.15782430617404616
+Broad lineage,Fibroblast_identity_25,Plasma_cell,score,21,-0.4369833112925056,-0.46199707029737724,-0.3820541004634322
+Broad lineage,Fibroblast_identity_25,Stroma,score,21,1.7110213443614588,1.1665924448677614,2.478884357915399
+Broad lineage,Fibroblast_identity_25,ILC,score,1,-0.4394487220258783,-0.4394487220258783,-0.4394487220258783
+Published fibroblast/perivascular state,Fibroblast_identity_25,ABCA8pos WNT2Bpos FOShi fibroblast,score,16,1.7207913844593379,1.3815319332134621,2.3291177632663485
+Published fibroblast/perivascular state,Fibroblast_identity_25,ABCA8pos WNT2Bpos FOSlo fibroblast,score,17,2.4799659104641965,1.9085499817975813,2.6741652464334855
+Published fibroblast/perivascular state,Fibroblast_identity_25,Myofibroblast,score,11,1.4826266748553747,1.0864057818773691,1.624736171995469
+Published fibroblast/perivascular state,Fibroblast_identity_25,NOTCH3hi TNClo pericyte,score,18,0.3932957320294522,0.29318245588682135,0.49757110410975125
+Published fibroblast/perivascular state,Fibroblast_identity_25,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,score,11,2.6824758631506143,1.910026325105575,2.9185571512438697
+Published fibroblast/perivascular state,Fibroblast_identity_25,SOX6pos POSTNpos fibroblast,score,16,2.471707638354922,2.155131816766536,2.810566448893105
+Published fibroblast/perivascular state,Fibroblast_identity_25,CD74hi HLADRB1hi arterial pericyte,score,19,0.2982328736173434,0.18768623682377,0.46276200142878965
+Published fibroblast/perivascular state,Fibroblast_identity_25,NOTCH3hi MYH11pos pericyte,score,13,0.31604959087166296,0.1262690867647396,0.4869974847789313
+Published fibroblast/perivascular state,Fibroblast_identity_25,NOTCH3hi TNChi LOXL2pos pericyte,score,12,0.4458363726750555,0.25010320699108957,0.6487232943353981
+Published fibroblast/perivascular state,Fibroblast_identity_25,NOTCH3hi TNCint CCL19pos pericyte,score,12,0.5923523897160017,0.35354625757348773,0.8748420889140095
+Published fibroblast/perivascular state,Fibroblast_identity_25,THY1pos FAPpos PDPNpos fibroblast,score,8,1.6840908583959142,1.3426155787535115,1.816569573919133
+Published fibroblast/perivascular state,Fibroblast_identity_25,C3hi CCL19pos fibroblast,score,7,1.4350137608483093,1.0688438731154601,1.7762592253470273
+Published fibroblast/perivascular state,Fibroblast_identity_25,C3hi RSPO3pos fibroblast,score,11,1.856601106852108,1.5186079694482868,2.4389665119162967
+Published fibroblast/perivascular state,Fibroblast_identity_25,CD74hi HLADRB1hi venous pericyte,score,3,0.681738961279591,0.4412428446021521,0.8048885896204312

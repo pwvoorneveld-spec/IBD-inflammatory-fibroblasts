@@ -1,0 +1,15 @@
+source_path,reason,evidence
+manuscript_restructure/phase4_step9b/baseline_concordance.csv,Potential linkage cell,line 3
+raw/,Original third-party inputs not cleared,Use accession links and retrieve independently
+data/*_expr.csv.gz; data/*_samples.csv; data/scores.csv; data/oxford/,Linked expression and clinical records,No redistribution approval in project inventory
+phase3_step6a/historical_hallmark_source.gmt,Third-party pathway collection,Obtain authorized exact copy and document version
+phase3_step7a/scatterplot_source_data.csv,Individual score pairs,Figure 6 assembly requires authorized input
+phase4_step9a/paired_sample_inventory.csv and phase4_step9b/figure_individual_s2_source_data.csv,Pairing and individual trajectories,Access and linkage review required for Figure 7 and S9
+phase6_step11a/oxford_programme_expression.csv and donor-level inputs,Subject-level expression data,S10 requires authorized data or approved aggregate panels
+publication_assets_v5 figures and full workbook/CSV mirrors,File-level redistribution review pending,Frozen assets remain in the project archive
+source-package ZIPs and private v4/v5 review packages,Duplicate assets and potentially restricted member files,Use verified ledgers or approved extracted input files
+"phase3_spatial_OSM, phase6_step11b, unrelated exploratory scripts and superseded builders",Different release scope,Leave in analytical archive
+temporary nomenclature and PDF scripts,Temporary paths and provenance not maintained,Use approved mapping/audits and release-input instructions
+manuscript_restructure/phase4_step9c/tofacitinib_p38_exclusion_sensitivity.csv,Aggregate sensitivity table includes an explicit excluded-subject field,Preserved in analytical archive with frozen values.
+manuscript_restructure/phase1_step2/score_correlations_long.csv,Exact duplicate,Staged canonical copy: manuscript_restructure/phase1_step2/overlap_and_score_concordance.csv
+manuscript_restructure/phase1_step2c/Figure2_source_tables/panelC_celltype_characterisation.csv,Exact duplicate,Staged canonical copy: manuscript_restructure/phase1_step2b/extended_celltype_specificity.csv

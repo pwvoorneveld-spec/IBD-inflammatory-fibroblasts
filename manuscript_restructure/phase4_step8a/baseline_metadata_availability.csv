@@ -1,0 +1,31 @@
+cohort,group,field,n_group,n_observed,n_missing,q1,median,q3
+UNIFI,All randomized baseline patients,mayo,550,550,0,8.0,9.0,10.0
+UNIFI,All randomized baseline patients,CRP,550,544,6,1.3975,4.640000000000001,11.525
+UNIFI,All randomized baseline patients,Calprotectin,550,512,38,562.0,1309.5,2584.0
+UNIFI,All randomized baseline patients,Disease_duration,550,550,0,2.9219712525999997,6.032854209450001,11.533880903250001
+UNIFI,All randomized baseline patients,Neutrophils_LP,550,493,57,1.0,1.0,2.0
+UNIFI,All randomized baseline patients,Neutrophils_Epithelium,550,493,57,1.0,2.0,2.0
+UNIFI,Exposed,mayo,281,281,0,8.0,9.0,10.0
+UNIFI,Exposed,CRP,281,281,0,1.63,5.39,13.1
+UNIFI,Exposed,Calprotectin,281,263,18,740.5,1512.0,2576.5
+UNIFI,Exposed,Disease_duration,281,281,0,3.7700205339,7.0718685832,12.993839836
+UNIFI,Exposed,Neutrophils_LP,281,246,35,1.0,1.0,2.0
+UNIFI,Exposed,Neutrophils_Epithelium,281,246,35,1.0,2.0,2.0
+UNIFI,Unexposed,mayo,269,269,0,8.0,9.0,10.0
+UNIFI,Unexposed,CRP,269,263,6,1.19,3.94,9.025
+UNIFI,Unexposed,Calprotectin,269,249,20,435.0,1197.0,2599.0
+UNIFI,Unexposed,Disease_duration,269,269,0,1.9822039699,5.1608487337,9.9520876112
+UNIFI,Unexposed,Neutrophils_LP,269,247,22,1.0,1.0,1.0
+UNIFI,Unexposed,Neutrophils_Epithelium,269,247,22,1.0,2.0,2.0
+PURSUIT,All randomized baseline patients,mayo,87,87,0,7.0,8.0,10.0
+PURSUIT,All randomized baseline patients,CRP,87,0,87,,,
+PURSUIT,All randomized baseline patients,Calprotectin,87,0,87,,,
+PURSUIT,All randomized baseline patients,Disease_duration,87,0,87,,,
+PURSUIT,All randomized baseline patients,Neutrophils_LP,87,0,87,,,
+PURSUIT,All randomized baseline patients,Neutrophils_Epithelium,87,0,87,,,
+ACT1,All randomized baseline patients,mayo,44,0,44,,,
+ACT1,All randomized baseline patients,CRP,44,0,44,,,
+ACT1,All randomized baseline patients,Calprotectin,44,0,44,,,
+ACT1,All randomized baseline patients,Disease_duration,44,0,44,,,
+ACT1,All randomized baseline patients,Neutrophils_LP,44,0,44,,,
+ACT1,All randomized baseline patients,Neutrophils_Epithelium,44,0,44,,,

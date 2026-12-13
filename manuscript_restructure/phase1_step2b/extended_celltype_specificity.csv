@@ -1,0 +1,305 @@
+signature,cell_type,mean_gene_z,n_genes_defined,n_genes_in_reference,n_cells_pooled,project_scoring_note,reference_unit,rank_within_signature
+S1,Colonocyte,-0.488743951081749,10,10,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+S1,Inflammatory colonocyte,-0.36154735434439644,10,10,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+S1,Goblet,-0.36966155786523147,10,10,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+S1,Cycling TA,-0.4837610587125253,10,10,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+S1,Fibroblast,1.0046503846239943,10,10,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+S1,Inflammatory fibroblast,3.0043343857077636,10,10,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+S1,Myofibroblast/pericyte,0.6600740417364213,10,10,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+S1,Endothelium,0.30663765068992416,10,10,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+S1,Neutrophil,0.16155180868613694,10,10,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+S1,Inflammatory monocyte/macrophage,0.2249303573334922,10,10,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+S1,Resident macrophage,-0.3087816077215973,10,10,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+S1,Dendritic cell,-0.21880941295628098,10,10,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+S1,Mast cell,-0.5857907330325081,10,10,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,18.0
+S1,Plasma cell,-0.5969805529823398,10,10,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,19.0
+S1,B cell,-0.5079468247754229,10,10,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+S1,CD4 T cell,-0.3620259607926567,10,10,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+S1,Treg,-0.22329069269859989,10,10,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+S1,CD8/cytotoxic T cell,-0.47953838481180544,10,10,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+S1,NK/ILC,-0.3753005370026195,10,10,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+S2,Colonocyte,-0.27435329650721835,25,25,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+S2,Inflammatory colonocyte,-0.26763920147170045,25,25,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+S2,Goblet,-0.20248329769254425,25,25,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+S2,Cycling TA,-0.24312078267557571,25,25,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+S2,Fibroblast,0.727530637123002,25,25,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+S2,Inflammatory fibroblast,3.6447683882337047,25,25,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+S2,Myofibroblast/pericyte,0.36309619971605067,25,25,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+S2,Endothelium,-0.07180675126069304,25,25,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+S2,Neutrophil,-0.30633615932652347,25,25,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+S2,Inflammatory monocyte/macrophage,-0.06301062743927371,25,25,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+S2,Resident macrophage,-0.3400910312082162,25,25,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+S2,Dendritic cell,-0.2530514108512881,25,25,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+S2,Mast cell,-0.4373347035833626,25,25,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,18.0
+S2,Plasma cell,-0.4119614274209498,25,25,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+S2,B cell,-0.34768023269258513,25,25,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+S2,CD4 T cell,-0.35351606771425337,25,25,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+S2,Treg,-0.3504024186969773,25,25,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+S2,CD8/cytotoxic T cell,-0.35163410893564057,25,25,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+S2,NK/ILC,-0.46097370759595546,25,25,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,19.0
+S3,Colonocyte,-0.3160728781505655,32,32,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+S3,Inflammatory colonocyte,-0.29964804991889393,32,32,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+S3,Goblet,-0.29106545505973136,32,32,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+S3,Cycling TA,-0.2793528907737727,32,32,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+S3,Fibroblast,0.9545663944366524,32,32,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+S3,Inflammatory fibroblast,3.3642375761543213,32,32,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+S3,Myofibroblast/pericyte,0.7805653658819086,32,32,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+S3,Endothelium,-0.0797559760819421,32,32,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+S3,Neutrophil,-0.3348057135946364,32,32,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+S3,Inflammatory monocyte/macrophage,-0.13312979176762318,32,32,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+S3,Resident macrophage,-0.35887124842494117,32,32,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+S3,Dendritic cell,-0.2927271815621184,32,32,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+S3,Mast cell,-0.44919695180752306,32,32,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,18.0
+S3,Plasma cell,-0.46618085239299,32,32,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,19.0
+S3,B cell,-0.3846642209776182,32,32,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+S3,CD4 T cell,-0.3413144931855505,32,32,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+S3,Treg,-0.2905778894163888,32,32,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+S3,CD8/cytotoxic T cell,-0.35811788839090486,32,32,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+S3,NK/ILC,-0.4238878549676818,32,32,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+IL11,Colonocyte,-0.34300971458530305,1,1,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,Inflammatory colonocyte,-0.34300971458530305,1,1,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,Goblet,-0.28654737412036024,1,1,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+IL11,Cycling TA,-0.19434359234217774,1,1,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+IL11,Fibroblast,0.7121938723766933,1,1,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+IL11,Inflammatory fibroblast,4.0058908544432255,1,1,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+IL11,Myofibroblast/pericyte,-0.03975391820868383,1,1,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+IL11,Endothelium,-0.34300971458530305,1,1,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,Neutrophil,-0.34300971458530305,1,1,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,Inflammatory monocyte/macrophage,-0.2576899636446885,1,1,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+IL11,Resident macrophage,-0.28676352770421143,1,1,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+IL11,Dendritic cell,-0.34300971458530305,1,1,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,Mast cell,-0.08399272235866158,1,1,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+IL11,Plasma cell,-0.2870679734679995,1,1,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+IL11,B cell,-0.34300971458530305,1,1,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,CD4 T cell,-0.27823506947815935,1,1,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+IL11,Treg,-0.34300971458530305,1,1,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+IL11,CD8/cytotoxic T cell,-0.2596128688125529,1,1,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+IL11,NK/ILC,-0.34300971458530305,1,1,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+Arijs-5,Colonocyte,-0.29661193306780465,5,5,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+Arijs-5,Inflammatory colonocyte,-0.32627144056127666,5,5,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+Arijs-5,Goblet,-0.16121414262394215,5,5,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+Arijs-5,Cycling TA,-0.22912559725588025,5,5,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+Arijs-5,Fibroblast,0.8475541458748401,5,5,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+Arijs-5,Inflammatory fibroblast,2.9841871854200903,5,5,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+Arijs-5,Myofibroblast/pericyte,0.176426727144286,5,5,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+Arijs-5,Endothelium,0.6371237304801843,5,5,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+Arijs-5,Neutrophil,0.04892273728552758,5,5,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+Arijs-5,Inflammatory monocyte/macrophage,-0.04841735797321193,5,5,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+Arijs-5,Resident macrophage,-0.23879214109016206,5,5,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+Arijs-5,Dendritic cell,-0.0333949788175633,5,5,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+Arijs-5,Mast cell,-0.14779209662504808,5,5,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+Arijs-5,Plasma cell,-0.5882315266799465,5,5,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+Arijs-5,B cell,-0.6008347846174684,5,5,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,18.0
+Arijs-5,CD4 T cell,-0.5752279045720761,5,5,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+Arijs-5,Treg,-0.6049878505906869,5,5,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,19.0
+Arijs-5,CD8/cytotoxic T cell,-0.5478598083301902,5,5,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+Arijs-5,NK/ILC,-0.29545296339967114,5,5,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+Li-5,Colonocyte,-0.3053157885976556,5,5,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+Li-5,Inflammatory colonocyte,-0.19308363519807514,5,5,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+Li-5,Goblet,-0.13079386387650266,5,5,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+Li-5,Cycling TA,-0.16395981915435834,5,5,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+Li-5,Fibroblast,0.802712297294393,5,5,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+Li-5,Inflammatory fibroblast,3.3135013121604038,5,5,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+Li-5,Myofibroblast/pericyte,0.9204941078690376,5,5,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+Li-5,Endothelium,0.004520902914817215,5,5,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+Li-5,Neutrophil,-0.4889618481686204,5,5,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+Li-5,Inflammatory monocyte/macrophage,-0.40370066546841465,5,5,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+Li-5,Resident macrophage,-0.47771261079240207,5,5,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+Li-5,Dendritic cell,-0.1628922268320307,5,5,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+Li-5,Mast cell,-0.4371584497232922,5,5,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+Li-5,Plasma cell,-0.47324659524065815,5,5,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+Li-5,B cell,-0.4889618481686204,5,5,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+Li-5,CD4 T cell,-0.22997129174146594,5,5,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+Li-5,Treg,-0.18261600378646412,5,5,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+Li-5,CD8/cytotoxic T cell,-0.4138921253214704,5,5,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+Li-5,NK/ILC,-0.4889618481686204,5,5,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+Fibroblast_identity_25,Colonocyte,-0.2308157657206073,25,25,4830,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,7.0
+Fibroblast_identity_25,Inflammatory colonocyte,-0.39696391042548657,25,25,1024,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,14.0
+Fibroblast_identity_25,Goblet,-0.27552966606953455,25,25,2803,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,8.0
+Fibroblast_identity_25,Cycling TA,-0.19433186736571487,25,25,839,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,5.0
+Fibroblast_identity_25,Fibroblast,3.396916017361032,25,25,1633,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,1.0
+Fibroblast_identity_25,Inflammatory fibroblast,0.815515869504459,25,25,207,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,3.0
+Fibroblast_identity_25,Myofibroblast/pericyte,0.9640362764454008,25,25,217,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,2.0
+Fibroblast_identity_25,Endothelium,0.006098742056934943,25,25,344,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,4.0
+Fibroblast_identity_25,Neutrophil,-0.5212064318528479,25,25,741,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,19.0
+Fibroblast_identity_25,Inflammatory monocyte/macrophage,-0.32506678920341064,25,25,997,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,11.0
+Fibroblast_identity_25,Resident macrophage,-0.1952611580342883,25,25,692,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,6.0
+Fibroblast_identity_25,Dendritic cell,-0.33208929754593874,25,25,161,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,12.0
+Fibroblast_identity_25,Mast cell,-0.40751651961286356,25,25,551,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,15.0
+Fibroblast_identity_25,Plasma cell,-0.4507233389753299,25,25,12766,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,18.0
+Fibroblast_identity_25,B cell,-0.4149051987996551,25,25,1867,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,16.0
+Fibroblast_identity_25,CD4 T cell,-0.31605951500395824,25,25,5150,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,9.0
+Fibroblast_identity_25,Treg,-0.4270959576718543,25,25,1106,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,17.0
+Fibroblast_identity_25,CD8/cytotoxic T cell,-0.3161883573872395,25,25,4278,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,10.0
+Fibroblast_identity_25,NK/ILC,-0.3788131316990978,25,25,257,Unweighted mean of within-cohort gene z-scores,pooled mean CPM per cell group; not donor-level,13.0
+Friedrich_M4,Colonocyte,-0.4402142265487646,45,44,4830,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,14.0
+Friedrich_M4,Inflammatory colonocyte,-0.4712852236693626,45,44,1024,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,16.0
+Friedrich_M4,Goblet,-0.5099587766438265,45,44,2803,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,18.0
+Friedrich_M4,Cycling TA,-0.39425118479954635,45,44,839,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,10.0
+Friedrich_M4,Fibroblast,0.9668197099260073,45,44,1633,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,3.0
+Friedrich_M4,Inflammatory fibroblast,1.7690944797370636,45,44,207,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,1.0
+Friedrich_M4,Myofibroblast/pericyte,0.9958743631157542,45,44,217,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,2.0
+Friedrich_M4,Endothelium,0.5061877828554785,45,44,344,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,4.0
+Friedrich_M4,Neutrophil,-0.0014403448577427933,45,44,741,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,8.0
+Friedrich_M4,Inflammatory monocyte/macrophage,0.480469105438018,45,44,997,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,5.0
+Friedrich_M4,Resident macrophage,0.025279169445425912,45,44,692,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,6.0
+Friedrich_M4,Dendritic cell,0.011477249768817548,45,44,161,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,7.0
+Friedrich_M4,Mast cell,-0.1335983015904337,45,44,551,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,9.0
+Friedrich_M4,Plasma cell,-0.6344955921973778,45,44,12766,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,19.0
+Friedrich_M4,B cell,-0.4634504885428987,45,44,1867,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,15.0
+Friedrich_M4,CD4 T cell,-0.39893024349249334,45,44,5150,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,11.0
+Friedrich_M4,Treg,-0.40283864745091374,45,44,1106,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,12.0
+Friedrich_M4,CD8/cytotoxic T cell,-0.47927766531650173,45,44,4278,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,17.0
+Friedrich_M4,NK/ILC,-0.4254611651767026,45,44,257,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,13.0
+Friedrich_M5,Colonocyte,-0.5513218902657311,66,66,4830,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,18.0
+Friedrich_M5,Inflammatory colonocyte,-0.34261364062654803,66,66,1024,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,12.0
+Friedrich_M5,Goblet,-0.5080407801931658,66,66,2803,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,16.0
+Friedrich_M5,Cycling TA,-0.5198573967037717,66,66,839,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,17.0
+Friedrich_M5,Fibroblast,-0.11386974490145997,66,66,1633,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,7.0
+Friedrich_M5,Inflammatory fibroblast,0.31133117511380065,66,66,207,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,5.0
+Friedrich_M5,Myofibroblast/pericyte,-0.13211312238788325,66,66,217,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,8.0
+Friedrich_M5,Endothelium,0.05343030685731198,66,66,344,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,6.0
+Friedrich_M5,Neutrophil,1.7457374099105303,66,66,741,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,1.0
+Friedrich_M5,Inflammatory monocyte/macrophage,1.4306060367449893,66,66,997,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,2.0
+Friedrich_M5,Resident macrophage,0.633269870989209,66,66,692,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,3.0
+Friedrich_M5,Dendritic cell,0.6299565572719765,66,66,161,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,4.0
+Friedrich_M5,Mast cell,-0.3328305688325123,66,66,551,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,10.0
+Friedrich_M5,Plasma cell,-0.5537726043948079,66,66,12766,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,19.0
+Friedrich_M5,B cell,-0.33449930620386525,66,66,1867,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,11.0
+Friedrich_M5,CD4 T cell,-0.37725568034708434,66,66,5150,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,15.0
+Friedrich_M5,Treg,-0.36567704804888124,66,66,1106,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,13.0
+Friedrich_M5,CD8/cytotoxic T cell,-0.37371179680432043,66,66,4278,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,14.0
+Friedrich_M5,NK/ILC,-0.2987677771777867,66,66,257,Unweighted mean of within-cohort gene z-scores; not the original eigengene,pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Colonocyte,-0.21294466230396944,3,3,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Inflammatory colonocyte,-0.8336884176853828,3,3,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Goblet,-0.11351089635776435,3,3,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Cycling TA,-0.623319237904126,3,3,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Fibroblast,1.019099549594027,3,3,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Inflammatory fibroblast,1.3478601759343534,3,3,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Myofibroblast/pericyte,0.9849001230981723,3,3,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Endothelium,0.27496187867918176,3,3,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Neutrophil,-0.8616098373269859,3,3,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Inflammatory monocyte/macrophage,0.5795984751158408,3,3,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Resident macrophage,0.5359834657381728,3,3,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Dendritic cell,-0.23650300586043316,3,3,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Mast cell,0.131370178592339,3,3,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Plasma cell,-1.2699796500804277,3,3,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,B cell,-0.6074916193717753,3,3,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,CD4 T cell,-0.04971851689683952,3,3,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,Treg,0.24085416226117096,3,3,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,CD8/cytotoxic T cell,-0.013474371640212812,3,3,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOShi_fibroblast,NK/ILC,-0.29238779358533323,3,3,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Colonocyte,-0.8950398283470601,15,15,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Inflammatory colonocyte,-1.4307106705956198,15,15,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Goblet,-0.3474624050636915,15,15,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Cycling TA,-0.6387020911035186,15,15,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Fibroblast,0.7973186353584789,15,15,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Inflammatory fibroblast,0.8864098531734615,15,15,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Myofibroblast/pericyte,0.7072257269398977,15,15,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Endothelium,0.3789326288410539,15,15,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Neutrophil,-1.2050081320847255,15,15,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Inflammatory monocyte/macrophage,0.26564987956001124,15,15,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Resident macrophage,0.5130244704276156,15,15,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Dendritic cell,0.25950177286449455,15,15,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Mast cell,0.5297836816703974,15,15,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Plasma cell,-0.788954227809361,15,15,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,B cell,0.18964241870771212,15,15,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,CD4 T cell,0.32747607207716356,15,15,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,Treg,0.3169426113887927,15,15,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,CD8/cytotoxic T cell,0.023986620541954655,15,15,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_ABCA8pos_WNT2Bpos_FOSlo_fibroblast,NK/ILC,0.10998298345293772,15,15,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Colonocyte,0.4065287170527405,1,1,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Inflammatory colonocyte,0.6006700845955045,1,1,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Goblet,-0.21396448983935235,1,1,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Cycling TA,0.5440249911220663,1,1,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Fibroblast,0.6727294403837186,1,1,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Inflammatory fibroblast,-0.5112238475741853,1,1,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Myofibroblast/pericyte,0.8298700328582923,1,1,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Endothelium,0.5638043549588132,1,1,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Neutrophil,-2.4213254834471702,1,1,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Inflammatory monocyte/macrophage,-0.059820098606868516,1,1,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Resident macrophage,-1.00266980103804,1,1,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Dendritic cell,0.008363833244691445,1,1,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Mast cell,-0.17110149743341796,1,1,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Plasma cell,-2.519180410191353,1,1,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,B cell,0.6660009976602842,1,1,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,CD4 T cell,0.57072120793078,1,1,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,Treg,0.7668762830428237,1,1,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,CD8/cytotoxic T cell,0.6561879588226855,1,1,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_C3hi_CCL19pos_fibroblast,NK/ILC,0.6135077264579839,1,1,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Colonocyte,-0.6110987950139437,23,23,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Inflammatory colonocyte,-1.064220122825237,23,23,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Goblet,-0.42159467840850423,23,23,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Cycling TA,-0.48852080870028664,23,23,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Fibroblast,0.8945448753091895,23,23,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Inflammatory fibroblast,0.8886812200289683,23,23,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Myofibroblast/pericyte,0.9062786501806225,23,23,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Endothelium,0.565781559336507,23,23,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Neutrophil,-0.8361367476926115,23,23,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Inflammatory monocyte/macrophage,0.10045800760323653,23,23,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Resident macrophage,0.17474943359310888,23,23,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Dendritic cell,0.04167834380229949,23,23,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Mast cell,0.14834437110274157,23,23,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Plasma cell,-1.0832466794668805,23,23,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,B cell,0.06611907462831848,23,23,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,CD4 T cell,0.18839842681531502,23,23,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,Treg,0.19114493955541442,23,23,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,CD8/cytotoxic T cell,0.16432700328960834,23,23,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_C3hi_RSPO3pos_fibroblast,NK/ILC,0.17431192686214103,23,23,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_Myofibroblast,Colonocyte,-0.5440369606127392,5,5,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_Myofibroblast,Inflammatory colonocyte,-0.9252683679822417,5,5,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_Myofibroblast,Goblet,-0.26435414575146804,5,5,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_Myofibroblast,Cycling TA,-0.3317992465131715,5,5,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_Myofibroblast,Fibroblast,0.9543674202964759,5,5,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_Myofibroblast,Inflammatory fibroblast,1.258718669184789,5,5,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_Myofibroblast,Myofibroblast/pericyte,1.037119632125852,5,5,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_Myofibroblast,Endothelium,0.7714317236570443,5,5,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_Myofibroblast,Neutrophil,-1.4456079151454855,5,5,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_Myofibroblast,Inflammatory monocyte/macrophage,-0.24801448184740785,5,5,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_Myofibroblast,Resident macrophage,0.06089018149740324,5,5,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_Myofibroblast,Dendritic cell,0.04443670038895796,5,5,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_Myofibroblast,Mast cell,0.329985564479678,5,5,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_Myofibroblast,Plasma cell,-0.7407823634141149,5,5,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_Myofibroblast,B cell,0.2832350941294954,5,5,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_Myofibroblast,CD4 T cell,0.03523431283861265,5,5,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_Myofibroblast,Treg,0.032612999582891614,5,5,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_Myofibroblast,CD8/cytotoxic T cell,-0.10613119327562366,5,5,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_Myofibroblast,NK/ILC,-0.20203762363894465,5,5,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Colonocyte,-0.37427620909373815,1,1,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Inflammatory colonocyte,-0.5082994383838599,1,1,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Goblet,-0.4316970522413616,1,1,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Cycling TA,-0.4465141441804789,1,1,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Fibroblast,2.551627913368757,1,1,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Inflammatory fibroblast,2.009137986505299,1,1,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Myofibroblast/pericyte,1.9722348272343433,1,1,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Endothelium,0.33854417179937507,1,1,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Neutrophil,-0.601509883753501,1,1,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Inflammatory monocyte/macrophage,-0.33898886370952935,1,1,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Resident macrophage,-0.46570689303792984,1,1,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Dendritic cell,-0.4612995480943069,1,1,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Mast cell,-0.04719153256843952,1,1,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Plasma cell,-0.5868490905862304,1,1,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,B cell,-0.601509883753501,1,1,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,CD4 T cell,-0.4325308673307073,1,1,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,Treg,-0.601509883753501,1,1,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,CD8/cytotoxic T cell,-0.3721517246671911,1,1,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_SOX6pos_POSTNpos_fibroblast,NK/ILC,-0.601509883753501,1,1,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Colonocyte,0.24086582271030227,2,2,4830,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,7.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Inflammatory colonocyte,0.011151578983134985,2,2,1024,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,11.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Goblet,0.14150857004332645,2,2,2803,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,10.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Cycling TA,0.3034327554909469,2,2,839,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,6.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Fibroblast,1.5932516829861751,2,2,1633,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,1.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Inflammatory fibroblast,0.9306998785720783,2,2,207,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,4.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Myofibroblast/pericyte,1.2110193553956363,2,2,217,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,2.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Endothelium,1.0357498499131743,2,2,344,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,3.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Neutrophil,-0.8450493382114943,2,2,741,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,16.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Inflammatory monocyte/macrophage,0.2264953493367531,2,2,997,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,8.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Resident macrophage,0.3603669781631781,2,2,692,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,5.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Dendritic cell,0.14605771340520846,2,2,161,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,9.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Mast cell,-1.7089511885025164,2,2,551,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,19.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Plasma cell,-0.9187560009394109,2,2,12766,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,17.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,B cell,-0.6709776368762335,2,2,1867,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,15.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,CD4 T cell,-0.5355447923674603,2,2,5150,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,14.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,Treg,-0.9466730371685856,2,2,1106,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,18.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,CD8/cytotoxic T cell,-0.2885058632425498,2,2,4278,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,13.0
+Thomas_UC_THY1pos_FAPpos_PDPNpos_fibroblast,NK/ILC,-0.2861416776916613,2,2,257,"Unweighted mean of within-cohort gene z-scores, descriptive only",pooled mean CPM per cell group; not donor-level,12.0

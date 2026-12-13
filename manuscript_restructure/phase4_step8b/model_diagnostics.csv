@@ -1,0 +1,17 @@
+outcome_column,endpoint,exposure_group,feature,model,n,events,n_drug,events_drug,n_placebo,events_placebo,separation_drug,separation_placebo,design_rank,condition_number,converged,fit_warnings,fit_status,iterations,max_abs_score_equation,max_abs_beta_difference,max_abs_covariance_difference
+outcome,"Mucosal healing, week 8",Unexposed,S2,M0,264,56,171,35,93,21,None detected,None detected,4,3.8136393291563473,True,,OK,7,3.9968028886505635e-15,2.220446049250313e-16,2.7755575615628914e-16
+outcome,"Mucosal healing, week 8",Unexposed,OSM,M0,264,56,171,35,93,21,None detected,None detected,4,3.2678769466726663,True,,OK,6,5.329070518200751e-15,3.3306690738754696e-16,1.6653345369377348e-16
+outcome,"Mucosal healing, week 8",Unexposed,OSMR,M0,264,56,171,35,93,21,None detected,None detected,4,3.64853108303735,True,,OK,6,3.552713678800501e-15,1.942890293094024e-16,2.636779683484747e-16
+outcome,"Mucosal healing, week 8",Unexposed,OSM_AXIS,M0,264,56,171,35,93,21,None detected,None detected,4,3.4818801003590996,True,,OK,6,2.220446049250313e-15,2.220446049250313e-16,5.551115123125783e-17
+outcome,"Mucosal healing, week 8",Exposed,S2,M0,278,27,187,21,91,6,None detected,None detected,4,3.573154046651944,True,,OK,9,2.6645352591003757e-15,1.3322676295501878e-15,2.3314683517128287e-14
+outcome,"Mucosal healing, week 8",Exposed,OSM,M0,278,27,187,21,91,6,None detected,None detected,4,3.344617345756327,True,,OK,10,1.0658141036401503e-14,1.4210854715202004e-14,1.8474111129762605e-13
+outcome,"Mucosal healing, week 8",Exposed,OSMR,M0,278,27,187,21,91,6,None detected,None detected,4,3.824148132844693,True,,OK,7,4.440892098500626e-15,4.440892098500626e-16,1.1657341758564144e-15
+outcome,"Mucosal healing, week 8",Exposed,OSM_AXIS,M0,278,27,187,21,91,6,None detected,None detected,4,3.6660700159867643,True,,OK,9,3.9968028886505635e-15,8.881784197001252e-16,1.7985612998927536e-14
+outcome2,"Clinical remission, week 8",Unexposed,S2,M0,269,40,174,28,95,12,None detected,None detected,4,3.8290842416677973,True,,OK,7,8.382183835919932e-15,1.3322676295501878e-15,9.71445146547012e-16
+outcome2,"Clinical remission, week 8",Unexposed,OSM,M0,269,40,174,28,95,12,None detected,None detected,4,3.287585093657688,True,,OK,7,1.304512053934559e-15,1.4224732503009818e-16,2.7755575615628914e-16
+outcome2,"Clinical remission, week 8",Unexposed,OSMR,M0,269,40,174,28,95,12,None detected,None detected,4,3.685002302773128,True,,OK,6,8.548717289613705e-15,2.220446049250313e-16,2.220446049250313e-16
+outcome2,"Clinical remission, week 8",Unexposed,OSM_AXIS,M0,269,40,174,28,95,12,None detected,None detected,4,3.5133298383052587,True,,OK,7,5.800915303666443e-15,9.159339953157541e-16,1.1102230246251565e-16
+outcome2,"Clinical remission, week 8",Exposed,S2,M0,281,23,190,21,91,2,None detected,None detected,4,3.5806372558589006,True,,OK,9,1.7763568394002505e-15,2.4424906541753444e-15,4.218847493575595e-15
+outcome2,"Clinical remission, week 8",Exposed,OSM,M0,281,23,190,21,91,2,None detected,None detected,4,3.3715898976671483,True,,OK,11,7.105427357601002e-15,2.1316282072803006e-14,2.3803181647963356e-13
+outcome2,"Clinical remission, week 8",Exposed,OSMR,M0,281,23,190,21,91,2,None detected,None detected,4,3.8364318209367707,True,,OK,8,9.769962616701378e-15,2.220446049250313e-15,3.9968028886505635e-15
+outcome2,"Clinical remission, week 8",Exposed,OSM_AXIS,M0,281,23,190,21,91,2,None detected,None detected,4,3.6637179288899184,True,,OK,9,2.6645352591003757e-15,4.440892098500626e-15,2.6645352591003757e-15

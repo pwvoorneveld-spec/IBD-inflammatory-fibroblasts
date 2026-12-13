@@ -1,0 +1,2 @@
+# Preserve the byte-level checksums of frozen CSV payloads on every platform.
+*.csv -text whitespace=cr-at-eol

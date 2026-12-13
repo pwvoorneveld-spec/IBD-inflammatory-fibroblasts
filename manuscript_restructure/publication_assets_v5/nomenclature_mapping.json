@@ -1,0 +1,19 @@
+{
+  "approved_display_labels": {
+    "S1": "iFib-10",
+    "S2": "iFib-25",
+    "S3": "iFib-32",
+    "Generic fibroblast identity": "genFib",
+    "IL11": "IL11",
+    "Arijs-5": "Arijs-5",
+    "Li-5": "Li-5"
+  },
+  "verified_figure_2_display_aliases": {
+    "Generic FB": "genFib"
+  },
+  "preserve": [
+    "Supplementary figure identifiers",
+    "Internal analytical identifiers",
+    "All Figure 4A text and artwork"
+  ]
+}

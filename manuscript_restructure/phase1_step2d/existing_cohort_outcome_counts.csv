@@ -1,0 +1,11 @@
+trial,accession,registration,registered_trial_enrollment,endpoint,assessment_time,arm,baseline_transcriptomic_n,endpoint_complete_n,responders,nonresponders_or_no_event,missing_outcome,source
+UNIFI,GSE206285,NCT02407236,961,week-8 mucosal healing (deposited label),week 8,ustekinumab,364,358,56,302,6,data/UNIFI_samples.csv; results/biopsy_site_and_epithelium_v1/cohort_endpoint_table.csv
+UNIFI,GSE206285,NCT02407236,961,week-8 mucosal healing (deposited label),week 8,placebo,186,184,27,157,2,data/UNIFI_samples.csv; results/biopsy_site_and_epithelium_v1/cohort_endpoint_table.csv
+UNIFI,GSE206285,NCT02407236,961,week-8 clinical remission,week 8,ustekinumab,364,364,49,315,0,data/UNIFI_samples.csv
+UNIFI,GSE206285,NCT02407236,961,week-8 clinical remission,week 8,placebo,186,186,14,172,0,data/UNIFI_samples.csv
+PURSUIT,GSE92415,NCT00487539,1065,clinical response,week 6,drug (golimumab),59,59,32,27,0,data/PURSUIT_samples.csv
+PURSUIT,GSE92415,NCT00487539,1065,clinical response,week 6,placebo,28,28,11,17,0,data/PURSUIT_samples.csv
+ACT1,GSE23597,NCT00036439,364,clinical response,week 8,infliximab,31,31,24,7,0,data/ACT1_samples.csv
+ACT1,GSE23597,NCT00036439,364,clinical response,week 8,placebo,13,13,5,8,0,data/ACT1_samples.csv
+ACT1,GSE23597,NCT00036439,364,clinical response,week 30,infliximab,31,31,17,14,0,data/ACT1_samples.csv
+ACT1,GSE23597,NCT00036439,364,clinical response,week 30,placebo,13,13,5,8,0,data/ACT1_samples.csv

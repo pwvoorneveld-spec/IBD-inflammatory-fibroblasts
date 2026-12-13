@@ -1,0 +1,7 @@
+cohort,arm,arm_label,endpoint,assessment_time,unique_patients_with_expression,outcome_observed,outcome_missing,favourable_outcome_events,non_events,event_fraction,step2d_expected_complete_n,step2d_expected_responders,matches_step2d
+UNIFI,drug,Ustekinumab,"Mucosal healing, week 8 (deposited label)",week 8,364,358,6,56,302,0.1564245810055866,358,56,True
+UNIFI,placebo,Placebo,"Mucosal healing, week 8 (deposited label)",week 8,186,184,2,27,157,0.14673913043478262,184,27,True
+PURSUIT,drug,Golimumab,"Clinical response, week 6",week 6,59,59,0,32,27,0.5423728813559322,59,32,True
+PURSUIT,placebo,Placebo,"Clinical response, week 6",week 6,28,28,0,11,17,0.39285714285714285,28,11,True
+ACT1,drug,Infliximab,"Clinical response, week 8",week 8,31,31,0,24,7,0.7741935483870968,31,24,True
+ACT1,placebo,Placebo,"Clinical response, week 8",week 8,13,13,0,5,8,0.38461538461538464,13,5,True

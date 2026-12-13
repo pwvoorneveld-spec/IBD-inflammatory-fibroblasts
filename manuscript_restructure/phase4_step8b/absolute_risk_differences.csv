@@ -1,0 +1,5 @@
+outcome_column,endpoint,exposure_group,active_events,active_n,placebo_events,placebo_n,risk_difference,ci_low,ci_high,method
+outcome,"Mucosal healing, week 8",Unexposed,35,171,21,93,-0.021128089039803816,-0.13011515148439864,0.07779480621644494,Newcombe hybrid score with Wilson component intervals
+outcome,"Mucosal healing, week 8",Exposed,21,187,6,91,0.04636539930657578,-0.03359271728078414,0.11031084450867237,Newcombe hybrid score with Wilson component intervals
+outcome2,"Clinical remission, week 8",Unexposed,28,174,12,95,0.03460375075620084,-0.05965658646701644,0.11574993291131196,Newcombe hybrid score with Wilson component intervals
+outcome2,"Clinical remission, week 8",Exposed,21,190,2,91,0.0885482938114517,0.022497363056083422,0.1434380586112755,Newcombe hybrid score with Wilson component intervals

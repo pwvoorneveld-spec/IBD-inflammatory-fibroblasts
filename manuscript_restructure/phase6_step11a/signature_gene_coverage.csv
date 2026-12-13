@@ -1,0 +1,100 @@
+dataset,feature_scope,signature,n_defined,n_symbols_available,missing_symbols,status
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",S2,25,25.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",S1,10,10.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",S3,32,32.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",Li-5,5,5.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",Fibroblast_identity_25,25,25.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",OSM,1,1.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",OSMR,1,1.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",OSM_AXIS,6,6.0,,Header coverage only
+Garrido-Trigo,"Six UC count-matrix feature lists, intersection",INFL_NOFIB,17,17.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,S2,25,25.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,S1,10,10.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,S3,32,32.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,Li-5,5,5.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,Fibroblast_identity_25,25,25.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,OSM,1,1.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,OSMR,1,1.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,OSM_AXIS,6,6.0,,Header coverage only
+Garrido-Trigo,Pooled reference with nonzero expression somewhere,INFL_NOFIB,17,17.0,,Header coverage only
+Smillie,Matrix and feature index unavailable locally,S2,25,,,Unverified
+Smillie,Matrix and feature index unavailable locally,S1,10,,,Unverified
+Smillie,Matrix and feature index unavailable locally,S3,32,,,Unverified
+Smillie,Matrix and feature index unavailable locally,Li-5,5,,,Unverified
+Smillie,Matrix and feature index unavailable locally,Fibroblast_identity_25,25,,,Unverified
+Smillie,Matrix and feature index unavailable locally,OSM,1,,,Unverified
+Smillie,Matrix and feature index unavailable locally,OSMR,1,,,Unverified
+Smillie,Matrix and feature index unavailable locally,OSM_AXIS,6,,,Unverified
+Smillie,Matrix and feature index unavailable locally,INFL_NOFIB,17,,,Unverified
+Oxford,TAURUS all-cell H5AD gene symbols,S2,25,25.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,S1,10,10.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,S3,32,32.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,Li-5,5,5.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,Fibroblast_identity_25,25,25.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,OSM,1,1.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,OSMR,1,1.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,TAURUS all-cell H5AD gene symbols,INFL_NOFIB,17,17.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,S2,25,25.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,S1,10,10.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,S3,32,32.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,Li-5,5,5.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,Fibroblast_identity_25,25,25.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,OSM,1,1.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,OSMR,1,1.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,Fibroblast/pericyte H5AD gene symbols,INFL_NOFIB,17,17.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,S2,25,18.0,AC093772.1;ACKR4;COL10A1;CRABP2;FDCSP;FMO1;PTPRN,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,S1,10,10.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,S3,32,32.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,Li-5,5,4.0,PI15,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,Fibroblast_identity_25,25,0.0,ABCA8;ADAMDEC1;ADAMTSL3;AL603756.1;BMP4;CCL13;CCL8;CNTN1;COL4A6;DHRS7C;ENHO;FABP4;HAPLN1;NPY;NSG1;PAPPA2;REEP2;RNF112;SEMA3E;SFRP1;SFTA1P;SLIT2;SOX6;TARID;VSTM2A,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,OSM,1,1.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,OSMR,1,1.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,Historical compact fibroblast pseudobulk columns,INFL_NOFIB,17,17.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,S2,25,18.0,AC093772.1;ACKR4;COL10A1;CRABP2;FDCSP;FMO1;PTPRN,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,S1,10,10.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,S3,32,32.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,Li-5,5,4.0,PI15,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,Fibroblast_identity_25,25,0.0,ABCA8;ADAMDEC1;ADAMTSL3;AL603756.1;BMP4;CCL13;CCL8;CNTN1;COL4A6;DHRS7C;ENHO;FABP4;HAPLN1;NPY;NSG1;PAPPA2;REEP2;RNF112;SEMA3E;SFRP1;SFTA1P;SLIT2;SOX6;TARID;VSTM2A,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,OSM,1,1.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,OSMR,1,1.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,Historical compact whole-tissue pseudobulk columns,INFL_NOFIB,17,17.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",S2,25,25.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",S1,10,10.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",S3,32,32.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",Li-5,5,5.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",Fibroblast_identity_25,25,25.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",OSM,1,1.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",OSMR,1,1.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",OSM_AXIS,6,6.0,,Header coverage only
+Barcelona,"23 matrix feature lists, intersection",INFL_NOFIB,17,17.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,S2,25,25.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,S1,10,10.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,S3,32,32.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,Li-5,5,5.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,Fibroblast_identity_25,25,25.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,OSM,1,1.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,OSMR,1,1.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,OSM_AXIS,6,6.0,,Header coverage only
+Barcelona,Historical compact pseudobulk columns,INFL_NOFIB,17,17.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,S2,25,24.0,AC093772.1,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,S1,10,10.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,S3,32,32.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,Li-5,5,4.0,PI15,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,Fibroblast_identity_25,25,0.0,ABCA8;ADAMDEC1;ADAMTSL3;AL603756.1;BMP4;CCL13;CCL8;CNTN1;COL4A6;DHRS7C;ENHO;FABP4;HAPLN1;NPY;NSG1;PAPPA2;REEP2;RNF112;SEMA3E;SFRP1;SFTA1P;SLIT2;SOX6;TARID;VSTM2A,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,OSM,1,1.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,OSMR,1,1.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,Historical post-hoc allcells pseudobulk header,INFL_NOFIB,17,17.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,S2,25,24.0,AC093772.1,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,S1,10,10.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,S3,32,32.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,Li-5,5,4.0,PI15,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,Fibroblast_identity_25,25,0.0,ABCA8;ADAMDEC1;ADAMTSL3;AL603756.1;BMP4;CCL13;CCL8;CNTN1;COL4A6;DHRS7C;ENHO;FABP4;HAPLN1;NPY;NSG1;PAPPA2;REEP2;RNF112;SEMA3E;SFRP1;SFTA1P;SLIT2;SOX6;TARID;VSTM2A,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,OSM,1,1.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,OSMR,1,1.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,OSM_AXIS,6,6.0,,Header coverage only
+Oxford,Historical post-hoc stromal pseudobulk header,INFL_NOFIB,17,17.0,,Header coverage only

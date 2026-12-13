@@ -1,0 +1,8 @@
+step,arm,OR_per_SD,CI_low,CI_high
+"maximum likelihood, separate arms, standardized over all 550 baseline patients (Step 4)",drug,0.394,0.269,0.578
+"maximum likelihood, separate arms, standardized over all 550 baseline patients (Step 4)",placebo,0.415,0.243,0.709
+"maximum likelihood, separate arms, standardized over the 542 complete cases (historical)",drug,0.393,0.268,0.577
+"maximum likelihood, separate arms, standardized over the 542 complete cases (historical)",placebo,0.414,0.242,0.708
+"Firth, joint model with arm interaction, no covariates (historical model a)",placebo,0.43,0.255,0.725
+"Firth, joint model with arm interaction, no covariates (historical model a)",drug,0.4,0.274,0.584
+"Firth, joint model with arm interaction, no covariates (historical model a)",interaction,0.93,0.488,1.773

@@ -1,0 +1,20 @@
+group,labels,n_cells
+Colonocyte,Colonocyte 1; Colonocyte 2; PLCG2 colonocytes; Laminin colonocytes; BEST4 OTOP2,4830
+Inflammatory colonocyte,Inflammatory colonocyte,1024
+Goblet,Goblet; Mature goblet; Secretory progenitor,2803
+Cycling TA,Cycling TA,839
+Fibroblast,S1; S1.2; S2a; S2b; S3; IER fibroblasts; MT fibroblasts; FRCs,1633
+Inflammatory fibroblast,Inflammatory fibroblasts,207
+Myofibroblast/pericyte,Myofibroblasts; Pericytes,217
+Endothelium,Endothelium; Activated endothelium; Lymphatic endothelium,344
+Neutrophil,Neutrophil 1; Neutrophil 2; Neutrophil 3,741
+Inflammatory monocyte/macrophage,Inflammatory monocytes; M1 ACOD1; M1 CXCL5; IDA macrophage,997
+Resident macrophage,M0; M2; M2.2,692
+Dendritic cell,DCs CD1c; DCs CCL22,161
+Mast cell,Mast 1; Mast 2,551
+Plasma cell,PC IgA 1; PC IgA 2; PC IgA 3; PC IgA 4; PC IgA IgM; PC IgA heat shock 1; PC IgA heat shock 2; PC IgG 1; PC IgG 2; PC IgA Lambda 1; PC IGLL5; PC  immediate early response; Plasmablast IgA Lambda 2; Plasmablast IgG Lambda; Plasmablast IgG,12766
+B cell,B cell; Naïve B cell; Memory B cell; GC B cell,1867
+CD4 T cell,CD4 naïve; CD4 ANXA1; ThF; T cells CCL20,5150
+Treg,Tregs,1106
+CD8/cytotoxic T cell,CD8 CTL; CD8 CTL TRM; CD8 FGFBP2; gd IEL; MAIT; DN TNF; DN EOMES,4278
+NK/ILC,NK; ILC3,257

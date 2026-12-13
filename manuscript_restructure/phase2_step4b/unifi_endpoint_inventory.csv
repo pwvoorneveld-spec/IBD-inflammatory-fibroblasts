@@ -1,0 +1,17 @@
+outcome,availability,metadata_column,deposited_definition,coding,time_point,grouping,group,events,non_events,missing,n_with_outcome,event_percent
+"Mucosal healing, week 8",deposited in GSE206285 characteristics,mucosal healing at week 8,not given in the GEO record,Y / N / NA,week 8,arm,drug,56.0,302.0,0.0,358.0,15.6
+"Mucosal healing, week 8",deposited in GSE206285 characteristics,mucosal healing at week 8,not given in the GEO record,Y / N / NA,week 8,arm,placebo,27.0,157.0,0.0,184.0,14.7
+"Mucosal healing, week 8",deposited in GSE206285 characteristics,mucosal healing at week 8,not given in the GEO record,Y / N / NA,week 8,dose,placebo,27.0,157.0,0.0,184.0,14.7
+"Mucosal healing, week 8",deposited in GSE206285 characteristics,mucosal healing at week 8,not given in the GEO record,Y / N / NA,week 8,dose,ustekinumab 130 mg,31.0,145.0,0.0,176.0,17.6
+"Mucosal healing, week 8",deposited in GSE206285 characteristics,mucosal healing at week 8,not given in the GEO record,Y / N / NA,week 8,dose,ustekinumab 6 mg/kg,25.0,157.0,0.0,182.0,13.7
+"Clinical remission, week 8",deposited in GSE206285 characteristics,clinical remission at week 8,not given in the GEO record,Y / N / NA,week 8,arm,drug,49.0,315.0,0.0,364.0,13.5
+"Clinical remission, week 8",deposited in GSE206285 characteristics,clinical remission at week 8,not given in the GEO record,Y / N / NA,week 8,arm,placebo,14.0,172.0,0.0,186.0,7.5
+"Clinical remission, week 8",deposited in GSE206285 characteristics,clinical remission at week 8,not given in the GEO record,Y / N / NA,week 8,dose,placebo,14.0,172.0,0.0,186.0,7.5
+"Clinical remission, week 8",deposited in GSE206285 characteristics,clinical remission at week 8,not given in the GEO record,Y / N / NA,week 8,dose,ustekinumab 130 mg,24.0,156.0,0.0,180.0,13.3
+"Clinical remission, week 8",deposited in GSE206285 characteristics,clinical remission at week 8,not given in the GEO record,Y / N / NA,week 8,dose,ustekinumab 6 mg/kg,25.0,159.0,0.0,184.0,13.6
+"Clinical response, week 8",not deposited,,,,week 8,,,,,,,
+"Endoscopic improvement, week 8",not deposited,,,,week 8,,,,,,,
+"Endoscopic remission / normalization, week 8",not deposited,,,,week 8,,,,,,,
+"Histological improvement, week 8",not deposited,,,,week 8,,,,,,,
+"Histological remission, week 8",not deposited,,,,week 8,,,,,,,
+"Histo-endoscopic mucosal healing, week 8",not deposited,,,,week 8,,,,,,,

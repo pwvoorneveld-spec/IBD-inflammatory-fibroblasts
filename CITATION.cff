@@ -1,8 +1,17 @@
 cff-version: 1.2.0
-message: "Repository citation draft. Use the approved v7 author list and manuscript citation when those bibliographic details are available for public release."
-title: "IBD inflammatory fibroblasts: reproducibility materials"
+message: "If you use this software, please cite the manuscript below and identify the repository version."
+title: "Disentangling prognostic and treatment-specific associations of inflammatory fibroblast programmes in ulcerative colitis"
 type: software
 authors:
-  - name: "IBD inflammatory fibroblast manuscript team (provisional)"
+  - family-names: "Voorneveld"
+    given-names: "Philip W."
 version: "1.0.0"
-date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/pwvoorneveld-spec/IBD-inflammatory-fibroblasts"
+preferred-citation:
+  type: article
+  title: "Disentangling prognostic and treatment-specific associations of inflammatory fibroblast programmes in ulcerative colitis"
+  authors:
+    - family-names: "Voorneveld"
+      given-names: "Philip W."
+  year: 2026

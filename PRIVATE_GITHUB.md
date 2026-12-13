@@ -15,4 +15,4 @@ git push -u origin main
 git push origin v1.0.0
 ```
 
-These commands were prepared for handoff. No remote has been configured.
+The private remote is already configured and main tracks origin/main. The release tag remains local pending authorization. The commands above are retained for setup on another machine and future release.

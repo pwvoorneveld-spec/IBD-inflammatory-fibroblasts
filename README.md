@@ -20,4 +20,8 @@ The scripts directory holds acquisition, preprocessing and required historical h
 
 **This repository has undergone static validation and has not been independently reproduced end to end.** Review [known limitations](KNOWN_LIMITATIONS.md) before running code. A full run requires authorized inputs and historical dependencies. The release tree contains no bundled individual-level data or patient-linked expression profiles. The full review workbook, final figure binaries and manuscript remain in the project archive. Figure-layout notes and export proofs in this repository describe the archived v5 assets. They do not claim to verify the author's final v7 typography.
 
-Version v1.0.0 identifies this local code and aggregate-data snapshot. The [file manifest](Repository_file_manifest.csv) records the version's payload checksums. The [license proposal](LICENSE) is awaiting approval before public distribution.
+Version v1.0.0 identifies this reproducibility snapshot. The [file manifest](Repository_file_manifest.csv) records its payload checksums. See [CITATION.cff](CITATION.cff) for the manuscript citation.
+
+## Licence
+
+The repository’s original analytical code is licensed under the [MIT License](LICENSE). Third-party datasets, materials and derived content subject to third-party terms retain their own licences and access conditions. Confirm the copyright-holder attribution with the institution before public distribution.
